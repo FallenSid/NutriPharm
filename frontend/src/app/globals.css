@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #234b3a;
+  --color-forest-dark: #1a3a2d;
+  --color-sage: #8faf98;
+  --color-leaf: #c6d8c1;
+  --color-cream: #f7f8f4;
+  --color-ink: #26332d;
+  --color-muted: #78857c;
+  --color-line: #e2e7de;
+
+  --color-warn: #8a6414;
+  --color-warn-bg: #fbf4e3;
+  --color-warn-border: #e8d4a0;
+
+  --color-danger: #9b3b30;
+  --color-danger-bg: #f9eeeb;
+  --color-danger-border: #e6c4bc;
+
+  --color-nodata: #5b675f;
+  --color-nodata-bg: #f1f3ee;
+  --color-nodata-border: #d9dfd5;
+
+  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --shadow-soft: 0 1px 2px rgba(35, 75, 58, 0.04), 0 4px 16px rgba(35, 75, 58, 0.05);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-forest);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--color-leaf);
+}
+
+.scroll-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-leaf) transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
