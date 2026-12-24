@@ -14,7 +14,7 @@ import type { CompatibilityCheckResponse, FindingCategory } from "@/types";
 
 const ORDER: FindingCategory[] = ["known-interaction", "potential-finding", "insufficient-data"];
 
-const split = (v: string | null) => v?.split(",").filter(Boolean) ?? [];
+const split = (v: string | null) => [...new Set(v?.split(",").map((id) => id.trim()).filter(Boolean) ?? [])];
 
 function EmptyState({ message }: { message: string }) {
   return (
@@ -33,21 +33,25 @@ export function ResultsView() {
   const foodIds = useMemo(() => split(params.get("f")), [params]);
   const hasSelection = medicineIds.length > 0 && foodIds.length > 0;
 
-  const [data, setData] = useState<CompatibilityCheckResponse | null>(null);
-  const [error, setError] = useState<string | null>(null);
+  const [dataState, setDataState] = useState<{ key: string; value: CompatibilityCheckResponse } | null>(null);
+  const [errorState, setErrorState] = useState<{ key: string; value: string } | null>(null);
+  const requestKey = `${medicineIds.join(",")}|${foodIds.join(",")}`;
 
   useEffect(() => {
     if (!hasSelection) return;
     let cancelled = false;
     checkCompatibility({ medicineIds, foodIds })
-      .then((res) => !cancelled && setData(res))
-      .catch(() => !cancelled && setError(isApiMode
-        ? "Compatibility checking is not available from the connected API yet. Your selections are saved; return to demo mode to view prototype results."
-        : "We couldn't evaluate these combinations. Please go back and try again."));
+      .then((value) => !cancelled && setDataState({ key: requestKey, value }))
+      .catch(() => !cancelled && setErrorState({ key: requestKey, value: isApiMode
+        ? "The connected API could not evaluate these combinations. Your selections are saved; try again later."
+        : "We couldn't evaluate these combinations. Please go back and try again." }));
     return () => {
       cancelled = true;
     };
-  }, [hasSelection, medicineIds, foodIds]);
+  }, [hasSelection, medicineIds, foodIds, requestKey]);
+
+  const data = dataState?.key === requestKey ? dataState.value : null;
+  const error = errorState?.key === requestKey ? errorState.value : null;
 
   if (!hasSelection) return <EmptyState message="No medicines or foods were selected, so there is nothing to show yet." />;
   if (error) return <EmptyState message={error} />;
@@ -60,7 +64,8 @@ export function ResultsView() {
   }
   if (data.totalCombinations === 0) return <EmptyState message="None of the selected items could be found. Please select them again." />;
 
-  const editHref = `/checker?m=${medicineIds.join(",")}&f=${foodIds.join(",")}`;
+  const editParams = new URLSearchParams({ m: medicineIds.join(","), f: foodIds.join(",") });
+  const editHref = `/checker?${editParams}`;
 
   return (
     <div className="space-y-8">

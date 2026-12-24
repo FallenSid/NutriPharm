@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { BrainCircuit, Database, Layers, Pill, Salad, type LucideIcon } from "lucide-react";
+import { Database, Layers, Pill, Salad, ShieldCheck, type LucideIcon } from "lucide-react";
 import { PageHeader } from "@/components/shared/PageHeader";
 import { SafetyDisclaimer } from "@/components/shared/SafetyDisclaimer";
 import { findingStyles } from "@/lib/findingStyles";
@@ -29,9 +29,9 @@ const steps: { icon: LucideIcon; title: string; text: string }[] = [
     text: "Each pair is placed into one of three categories (see below) along with an evidence level, such as drug-label documented, published studies or limited evidence.",
   },
   {
-    icon: BrainCircuit,
-    title: "AI-assisted explanation",
-    text: "In a later version, AI will turn the database finding into a plain-language explanation. It explains the finding. It does not independently decide compatibility, and it cannot change a result's category.",
+    icon: ShieldCheck,
+    title: "No AI-based detection",
+    text: "Compatibility categories come only from deterministic rules backed by reviewed records. Demo mode has no reviewed interaction records and reports insufficient data for every pair.",
   },
 ];
 
@@ -72,9 +72,8 @@ export default function MethodologyPage() {
 
       <div className="mt-8 rounded-2xl border border-forest/20 bg-leaf/30 p-5 sm:p-6">
         <p className="text-sm leading-relaxed text-forest">
-          <strong className="font-semibold">AI explains findings. It does not determine compatibility.</strong> Whether a
-          combination is a known interaction, a potential finding or has insufficient data is decided only by the
-          database and its evidence classification.
+          <strong className="font-semibold">The checker does not use AI.</strong> Demo mode does not contain reviewed
+          interaction records. Every demo pair is reported as insufficient data, never as safe or as a clinical finding.
         </p>
       </div>
 
@@ -101,7 +100,7 @@ export default function MethodologyPage() {
         <h2 className="font-serif text-xl font-semibold text-forest">Limitations of this prototype</h2>
         <ul className="mt-3 list-inside list-disc space-y-1.5 text-sm text-ink/75">
           <li>The datasets are small, demonstration samples, not verified clinical databases.</li>
-          <li>Evidence references are placeholders and are labelled as such in results.</li>
+          <li>Unverified mock interaction examples are not used to produce results.</li>
           <li>Doses, timing, health conditions and other medicines are not considered.</li>
           <li>Results are educational and are not a substitute for professional advice.</li>
         </ul>

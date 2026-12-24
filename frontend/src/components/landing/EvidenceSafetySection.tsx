@@ -16,8 +16,8 @@ export function EvidenceSafetySection() {
         <div>
           <h2 className="font-serif text-3xl font-semibold tracking-tight text-forest">Evidence and safety first</h2>
           <p className="mt-4 text-base leading-relaxed text-ink/75">
-            Every result is labelled by how well it is supported. Findings come from a database, and AI is only used to
-            explain them in plain language, not to decide compatibility.
+            Every result is labelled by its evidence status. Demo mode uses catalog data only and reports insufficient
+            data for every combination; it does not generate interaction findings.
           </p>
           <Link href="/methodology" className="mt-5 inline-block text-sm font-medium text-forest underline-offset-4 hover:underline">
             Read the methodology

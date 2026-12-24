@@ -5,7 +5,6 @@ import { ChevronDown, FileText } from "lucide-react";
 import { findingStyles } from "@/lib/findingStyles";
 import { DataStatusBadge, EvidenceBadge } from "@/components/shared/EvidenceBadge";
 import { PrecautionPanel } from "./PrecautionPanel";
-import { AIExplanationCard } from "./AIExplanationCard";
 import type { PairResult } from "@/types";
 
 interface Props {
@@ -87,8 +86,6 @@ export function InteractionCard({ result, defaultOpen = false }: Props) {
               </ul>
             )}
           </section>
-
-          <AIExplanationCard />
         </div>
       )}
     </article>

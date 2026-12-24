@@ -39,6 +39,7 @@ export function CheckerWorkspace() {
   const [loadingFoods, setLoadingFoods] = useState(true);
   const [foodsError, setFoodsError] = useState<string | null>(null);
   const [errors, setErrors] = useState<string[]>([]);
+  const [restoreWarning, setRestoreWarning] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
 
   const applyIds = useCallback(async (medicineIds: string[], foodIds: string[], catalogue: Food[]) => {
@@ -52,6 +53,8 @@ export function CheckerWorkspace() {
     ]);
     setMedicines(restoredMedicines);
     setSelectedFoods(restoredFoods.filter((food): food is Food => food !== null));
+    const missingCount = medicineIds.length - restoredMedicines.length + restoredFoods.filter((food) => food === null).length;
+    setRestoreWarning(missingCount > 0 ? `${missingCount} saved item${missingCount === 1 ? " was" : "s were"} not found and could not be restored.` : null);
   }, []);
 
   // Load the food catalogue and restore a previous selection from the URL (?m=...&f=...).
@@ -65,8 +68,8 @@ export function CheckerWorkspace() {
         setCategories(catalogue.categories);
 
         const params = new URLSearchParams(window.location.search);
-        const m = params.get("m")?.split(",").filter(Boolean) ?? [];
-        const f = params.get("f")?.split(",").filter(Boolean) ?? [];
+        const m = [...new Set(params.get("m")?.split(",").map((id) => id.trim()).filter(Boolean) ?? [])];
+        const f = [...new Set(params.get("f")?.split(",").map((id) => id.trim()).filter(Boolean) ?? [])];
         if (m.length || f.length) await applyIds(m, f, catalogue.foods);
       } catch {
         if (!cancelled) setFoodsError("Could not load the food catalogue. Please refresh the page.");
@@ -93,6 +96,7 @@ export function CheckerWorkspace() {
   const pairCount = medicines.length * selectedFoods.length;
 
   const submit = () => {
+    if (submitting) return;
     const problems: string[] = [];
     if (medicines.length === 0) problems.push("Select at least one medicine.");
     if (selectedFoods.length === 0) problems.push("Select at least one food or beverage.");
@@ -140,6 +144,8 @@ export function CheckerWorkspace() {
           Load example: Warfarin, Aspirin × Spinach, Grapefruit
         </button>
       </div>
+
+      {restoreWarning && <p role="status" className="mb-4 rounded-xl border border-warn-border bg-warn-bg px-3.5 py-2.5 text-sm text-warn">{restoreWarning}</p>}
 
       <div className="grid gap-5 lg:grid-cols-2">
         <Panel icon={Pill} step={1} title="Medicines" hint="Search by generic or brand name. Add as many as you need.">

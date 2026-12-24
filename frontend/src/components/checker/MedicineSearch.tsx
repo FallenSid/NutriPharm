@@ -36,6 +36,7 @@ export function MedicineSearch({ selected, onAdd, onRemove, onClear }: Props) {
     let cancelled = false;
     const timer = setTimeout(async () => {
       setLoading(true);
+      setError(null);
       try {
         const data = await searchMedicines(trimmed);
         if (!cancelled) {
@@ -104,11 +105,16 @@ export function MedicineSearch({ selected, onAdd, onRemove, onClear }: Props) {
           aria-expanded={showPanel}
           aria-controls={listId}
           aria-autocomplete="list"
+          aria-activedescendant={showPanel && results[active] ? `${listId}-option-${active}` : undefined}
           autoComplete="off"
           value={query}
           placeholder="Search generic or brand name…"
           onChange={(e) => {
-            setQuery(e.target.value);
+            const nextQuery = e.target.value;
+            setQuery(nextQuery);
+            setResults([]);
+            setError(null);
+            setLoading(Boolean(nextQuery.trim()));
             setOpen(true);
           }}
           onFocus={() => setOpen(true)}
@@ -130,7 +136,7 @@ export function MedicineSearch({ selected, onAdd, onRemove, onClear }: Props) {
             {results.map((r, i) => {
               const isSelected = selectedIds.has(r.medicine.id);
               return (
-                <li key={r.medicine.id} role="option" aria-selected={i === active}>
+                <li id={`${listId}-option-${i}`} key={r.medicine.id} role="option" aria-selected={i === active}>
                   <button
                     type="button"
                     onMouseEnter={() => setActive(i)}

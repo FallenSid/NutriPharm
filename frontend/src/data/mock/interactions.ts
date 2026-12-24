@@ -1,5 +1,7 @@
 /**
- * DEMONSTRATION DATA — NOT a verified clinical database.
+ * Legacy demonstration examples — NOT a verified clinical database.
+ * This file is intentionally not imported by the mock compatibility engine.
+ * Do not use these records to classify or explain compatibility results.
  *
  * These records summarise widely discussed medicine–food topics in simplified form
  * so the prototype has something to show. References are placeholders (verified: false)

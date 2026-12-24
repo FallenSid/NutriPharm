@@ -1,11 +1,9 @@
 /**
- * Mock implementation of the NutriPharm API, backed by the demonstration datasets.
- * Only `compatibilityService.ts` imports this file — UI components never do.
- * When the FastAPI backend is ready, this module can simply be deleted.
+ * Catalog-only demo implementation. The frontend mock dataset contains no
+ * reviewed clinical findings, so every compatibility pair is insufficient data.
  */
 import { brands } from "@/data/mock/brands";
 import { foods } from "@/data/mock/foods";
-import { interactionRecords } from "@/data/mock/interactions";
 import { medicineSeeds } from "@/data/mock/medicines";
 import { foodCategories } from "@/data/foodCategories";
 import type {
@@ -17,24 +15,23 @@ import type {
   PairResult,
 } from "@/types";
 
-const medicines: Medicine[] = medicineSeeds.map((m) => ({
-  ...m,
-  brands: brands.filter((b) => b.medicineId === m.id).map((b) => b.name),
+const medicines: Medicine[] = medicineSeeds.map((medicine) => ({
+  ...medicine,
+  brands: brands.filter((brand) => brand.medicineId === medicine.id).map((brand) => brand.name),
 }));
 
-const norm = (s: string) => s.toLowerCase().trim();
+const normalize = (value: string) => value.toLowerCase().trim();
 
 export function mockSearchMedicines(query: string, limit = 8): MedicineSearchResult[] {
-  const q = norm(query);
+  const q = normalize(query);
   if (!q) return [];
 
   const scored: { score: number; result: MedicineSearchResult }[] = [];
-
   for (const medicine of medicines) {
-    const generic = norm(medicine.genericName);
-    const matchedBrandStart = medicine.brands.find((b) => norm(b).startsWith(q));
-    const matchedBrandAny = medicine.brands.find((b) => norm(b).includes(q));
-    const ingredientHit = medicine.activeIngredients.some((i) => norm(i).includes(q));
+    const generic = normalize(medicine.genericName);
+    const matchedBrandStart = medicine.brands.find((brand) => normalize(brand).startsWith(q));
+    const matchedBrandAny = medicine.brands.find((brand) => normalize(brand).includes(q));
+    const ingredientHit = medicine.activeIngredients.some((ingredient) => normalize(ingredient).includes(q));
 
     if (generic.startsWith(q)) scored.push({ score: 0, result: { medicine } });
     else if (matchedBrandStart) scored.push({ score: 1, result: { medicine, matchedBrand: matchedBrandStart } });
@@ -46,11 +43,11 @@ export function mockSearchMedicines(query: string, limit = 8): MedicineSearchRes
   return scored
     .sort((a, b) => a.score - b.score || a.result.medicine.genericName.localeCompare(b.result.medicine.genericName))
     .slice(0, limit)
-    .map((s) => s.result);
+    .map(({ result }) => result);
 }
 
 export function mockGetMedicinesByIds(ids: string[]): Medicine[] {
-  return ids.map((id) => medicines.find((m) => m.id === id)).filter((m): m is Medicine => Boolean(m));
+  return ids.map((id) => medicines.find((medicine) => medicine.id === id)).filter((medicine): medicine is Medicine => Boolean(medicine));
 }
 
 export function mockGetFoodCatalogue(): FoodCatalogueResponse {
@@ -58,64 +55,35 @@ export function mockGetFoodCatalogue(): FoodCatalogueResponse {
 }
 
 export function mockCheckCompatibility(request: CompatibilityCheckRequest): CompatibilityCheckResponse {
-  const selectedMedicines = mockGetMedicinesByIds(request.medicineIds);
-  const selectedFoods = request.foodIds
-    .map((id) => foods.find((f) => f.id === id))
-    .filter((f): f is (typeof foods)[number] => Boolean(f));
+  const selectedMedicines = mockGetMedicinesByIds([...new Set(request.medicineIds)]);
+  const selectedFoods = [...new Set(request.foodIds)]
+    .map((id) => foods.find((food) => food.id === id))
+    .filter((food): food is (typeof foods)[number] => Boolean(food));
 
-  const results: PairResult[] = [];
-
-  // Evaluate every medicine × food pair separately.
-  for (const medicine of selectedMedicines) {
-    for (const food of selectedFoods) {
-      const record = interactionRecords.find(
-        (r) => r.medicineIds.includes(medicine.id) && r.foodIds.includes(food.id),
-      );
-
-      if (record) {
-        results.push({
-          id: `${medicine.id}__${food.id}`,
-          medicine,
-          food,
-          category: record.category,
-          evidenceLevel: record.evidenceLevel,
-          summary: record.summary,
-          explanation: record.mechanism,
-          clinicalSignificance: record.clinicalSignificance,
-          precautions: record.precautions,
-          references: record.references,
-          dataStatus: record.dataStatus,
-        });
-      } else {
-        results.push({
-          id: `${medicine.id}__${food.id}`,
-          medicine,
-          food,
-          category: "insufficient-data",
-          evidenceLevel: "none",
-          summary: "No record for this combination in the current dataset. This is not evidence that it is safe.",
-          explanation:
-            "NutriPharm found no interaction record for this medicine and food. That only means nothing is recorded here — it does not show the combination is safe or that no interaction exists.",
-          precautions: [
-            "Ask a pharmacist or doctor if you are unsure about this combination.",
-            "Read the patient information leaflet for your medicine for any food advice.",
-          ],
-          references: [],
-          dataStatus: "demonstration",
-        });
-      }
-    }
-  }
+  const results: PairResult[] = selectedMedicines.flatMap((medicine) =>
+    selectedFoods.map((food) => ({
+      id: `${medicine.id}__${food.id}`,
+      medicine,
+      food,
+      category: "insufficient-data",
+      evidenceLevel: "none",
+      summary: "No reviewed evidence is available for this combination. This is not evidence that it is safe.",
+      explanation:
+        "The demonstration catalog does not contain reviewed evidence for this medicine and food. Ask a pharmacist or doctor for advice about this combination.",
+      precautions: [
+        "Ask a pharmacist or doctor if you are unsure about this combination.",
+        "Read the patient information leaflet for your medicine for any food advice.",
+      ],
+      references: [],
+      dataStatus: "demonstration",
+    })),
+  );
 
   return {
     medicines: selectedMedicines,
     foods: selectedFoods,
     totalCombinations: results.length,
-    summary: {
-      known: results.filter((r) => r.category === "known-interaction").length,
-      potential: results.filter((r) => r.category === "potential-finding").length,
-      insufficient: results.filter((r) => r.category === "insufficient-data").length,
-    },
+    summary: { known: 0, potential: 0, insufficient: results.length },
     results,
     dataStatus: "demonstration",
     generatedAt: new Date().toISOString(),

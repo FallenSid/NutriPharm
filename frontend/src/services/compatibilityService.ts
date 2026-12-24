@@ -24,8 +24,12 @@ const categoryFromApi: Record<string, FoodCategoryId> = {
 const categoryToApi = Object.fromEntries(Object.entries(categoryFromApi).map(([api, ui]) => [ui, api])) as Record<FoodCategoryId, string>;
 const mockDelay = <T,>(value: T, ms = 60) => new Promise<T>((resolve) => setTimeout(() => resolve(value), ms));
 
-async function request<T>(path: string): Promise<T> {
-  const response = await fetch(`${baseUrl}${path}`, { headers: { Accept: "application/json" } });
+async function request<T>(path: string, init?: RequestInit): Promise<T> {
+  const response = await fetch(`${baseUrl}${path}`, {
+    ...init,
+    headers: { Accept: "application/json", ...init?.headers },
+    signal: init?.signal ?? AbortSignal.timeout(10_000),
+  });
   if (!response.ok) throw new Error(`NutriPharm API request failed (${response.status}).`);
   return response.json() as Promise<T>;
 }
@@ -33,8 +37,13 @@ const mapMedicine = (m: ApiMedicine): MedicineSearchResult => ({
   medicine: { id: String(m.id), genericName: m.generic_name, activeIngredients: m.active_ingredients, brands: m.brand_names },
   ...(m.matched_on?.field === "brand_name" ? { matchedBrand: m.matched_on.value } : {}),
 });
+function requireFoodCategory(value: string): FoodCategoryId {
+  const category = categoryFromApi[value];
+  if (!category) throw new Error(`Unsupported food category returned by API: ${value}`);
+  return category;
+}
 const mapFoodSearch = (f: ApiFoodSearch): FoodSearchItem => ({
-  id: String(f.id), name: f.name, category: categoryFromApi[f.category], aliases: f.aliases,
+  id: String(f.id), name: f.name, category: requireFoodCategory(f.category), aliases: f.aliases ?? [],
 });
 const mapFoodDetail = (f: ApiFoodDetail): Food => ({
   ...mapFoodSearch(f), description: f.description ?? "", typicalIngredients: f.typical_ingredients,
@@ -62,7 +71,7 @@ export async function getMedicinesByIds(ids: string[]): Promise<Medicine[]> {
 export async function getFoodCategories(): Promise<FoodCategory[]> {
   if (!isApiMode) return mockDelay(mockGetFoodCatalogue().categories);
   const result = await request<Envelope<ApiFoodCategory[]>>("/foods/categories");
-  return result.data.map((c) => ({ id: categoryFromApi[c.value], label: c.label, description: `${c.food_count} foods`, count: c.food_count }));
+  return result.data.map((c) => ({ id: requireFoodCategory(c.value), label: c.label, description: `${c.food_count} foods`, count: c.food_count }));
 }
 export async function searchFoods(query: string, category: FoodCategoryId | "all"): Promise<Food[]> {
   if (!isApiMode) {
@@ -89,6 +98,51 @@ export async function getFoodCatalogue(): Promise<{ foods: Food[]; categories: F
   return { foods, categories };
 }
 export async function checkCompatibility(requestBody: CompatibilityCheckRequest): Promise<CompatibilityCheckResponse> {
-  if (isApiMode) throw new Error("Compatibility checking is not available from the API yet. Switch NEXT_PUBLIC_DATA_MODE=demo to view prototype results.");
-  return mockDelay(mockCheckCompatibility(requestBody), 250);
+  if (!isApiMode) return mockDelay(mockCheckCompatibility(requestBody), 250);
+  const response = await request<CompatibilityCheckResponse>("/compatibility/check", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(requestBody),
+  });
+  return enforceEvidenceRequirements(response);
+}
+
+function enforceEvidenceRequirements(response: CompatibilityCheckResponse): CompatibilityCheckResponse {
+  const results = response.results.map((result) => {
+    const hasVerifiedEvidence =
+      result.references.length > 0 &&
+      result.references.every((reference) => reference.verified && reference.title.trim() && reference.source.trim());
+    if (result.category === "insufficient-data") {
+      return {
+        ...result,
+        evidenceLevel: "none" as const,
+        summary: "No reviewed evidence is available for this combination. This is not evidence that it is safe.",
+        explanation: "The connected API did not provide a reviewed interaction record for this combination.",
+        clinicalSignificance: undefined,
+        precautions: ["Ask a pharmacist or doctor if you are unsure about this combination."],
+        references: [],
+      };
+    }
+    if (result.dataStatus === "verified" && hasVerifiedEvidence) return result;
+    return {
+      ...result,
+      category: "insufficient-data" as const,
+      evidenceLevel: "none" as const,
+      summary: "No reviewed evidence is available for this combination. This is not evidence that it is safe.",
+      explanation: "The connected API did not provide a verified evidence record for this combination.",
+      clinicalSignificance: undefined,
+      precautions: ["Ask a pharmacist or doctor if you are unsure about this combination."],
+      references: [],
+    };
+  });
+  return {
+    ...response,
+    results,
+    totalCombinations: results.length,
+    summary: {
+      known: results.filter((result) => result.category === "known-interaction").length,
+      potential: results.filter((result) => result.category === "potential-finding").length,
+      insufficient: results.filter((result) => result.category === "insufficient-data").length,
+    },
+  };
 }
