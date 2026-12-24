@@ -9,6 +9,7 @@ class Settings:
     app_name: str = "NutriPharm API"
     api_prefix: str = "/api/v1"
     cors_origins: tuple[str, ...] = ("http://localhost:3000",)
+    app_env: str = "production"
 
     @classmethod
     def from_environment(cls) -> Settings:
@@ -25,4 +26,5 @@ class Settings:
             app_name=os.getenv("APP_NAME", "NutriPharm API").strip() or "NutriPharm API",
             api_prefix=prefix,
             cors_origins=origins,
+            app_env=os.getenv("APP_ENV", "production").strip().casefold(),
         )

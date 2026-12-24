@@ -3,6 +3,7 @@ from __future__ import annotations
 from fastapi.testclient import TestClient
 
 from app.domain import EvidenceReferenceRecord
+from app.core.config import Settings
 from app.repositories.memory import InMemoryCatalogRepository
 from app.main import create_app
 from tests.conftest import TEST_FOOD, TEST_MEDICINE, VERIFIED_TEST_SOURCE, make_rule
@@ -19,6 +20,13 @@ def test_default_repository_is_empty_and_cors_allows_frontend_origin() -> None:
     response = client.get("/api/v1/medicines/search", params={"q": "anything"})
     assert response.status_code == 200
     assert response.json()["data"] == []
+    empty_foods = client.get("/api/v1/foods/search", params={"q": "anything"})
+    assert empty_foods.status_code == 200
+    assert empty_foods.json()["data"] == []
+    assert all(
+        category["food_count"] == 0
+        for category in client.get("/api/v1/foods/categories").json()["data"]
+    )
 
     preflight = client.options(
         "/api/v1/foods/categories",
@@ -29,6 +37,86 @@ def test_default_repository_is_empty_and_cors_allows_frontend_origin() -> None:
     )
     assert preflight.status_code == 200
     assert preflight.headers["access-control-allow-origin"] == "http://localhost:3000"
+
+
+def test_development_mode_loads_catalogue_and_production_stays_empty() -> None:
+    development = TestClient(create_app(settings=Settings(app_env="development")))
+    medicine_response = development.get(
+        "/api/v1/medicines/search", params={"q": "Warfarin", "limit": 10}
+    )
+    assert medicine_response.status_code == 200
+    assert medicine_response.json()["data"][0]["generic_name"] == "Warfarin"
+    assert len(development.get("/api/v1/medicines/search", params={"q": ""}).json()["data"]) == 0
+
+    production = TestClient(create_app(settings=Settings(app_env="production")))
+    assert production.get("/api/v1/medicines/search", params={"q": "Warfarin"}).json()["data"] == []
+    assert production.get("/api/v1/foods/search", params={"q": "banana"}).json()["data"] == []
+
+
+def test_development_medicine_search_is_case_insensitive_and_details_work() -> None:
+    client = TestClient(create_app(settings=Settings(app_env="development")))
+    for query, expected in (("Warfarin", "Warfarin"), ("pARAcetamol", "Paracetamol")):
+        response = client.get("/api/v1/medicines/search", params={"q": query, "limit": 10})
+        assert response.status_code == 200
+        assert any(item["generic_name"] == expected for item in response.json()["data"])
+
+    medicine_id = client.get(
+        "/api/v1/medicines/search", params={"q": "Warfarin"}
+    ).json()["data"][0]["id"]
+    detail = client.get(f"/api/v1/medicines/{medicine_id}")
+    assert detail.status_code == 200
+    assert detail.json()["data"]["generic_name"] == "Warfarin"
+
+
+def test_development_food_search_categories_and_details_work() -> None:
+    client = TestClient(create_app(settings=Settings(app_env="development")))
+    palak = client.get("/api/v1/foods/search", params={"q": "PALAK", "limit": 100})
+    banana = client.get("/api/v1/foods/search", params={"q": "banana", "limit": 100})
+    assert palak.status_code == banana.status_code == 200
+    assert {item["name"] for item in palak.json()["data"]} == {"Palak", "Spinach"}
+    assert banana.json()["data"][0]["name"] == "Banana"
+
+    categories = client.get("/api/v1/foods/categories").json()["data"]
+    counts = {item["value"]: item["food_count"] for item in categories}
+    assert counts == {
+        "everyday_meal": 8,
+        "fruit": 6,
+        "vegetable": 6,
+        "beverage": 5,
+        "dairy": 3,
+        "snack": 3,
+        "regional_dish": 0,
+    }
+    food_id = banana.json()["data"][0]["id"]
+    detail = client.get(f"/api/v1/foods/{food_id}")
+    assert detail.status_code == 200
+    assert detail.json()["data"]["name"] == "Banana"
+
+
+def test_development_multiple_selection_has_no_assumed_interactions() -> None:
+    client = TestClient(create_app(settings=Settings(app_env="development")))
+    response = client.post(
+        "/api/v1/compatibility/check",
+        json={"medicineIds": ["1001", "1002"], "foodIds": ["2009", "2010"]},
+    )
+    assert response.status_code == 200
+    body = response.json()
+    assert len(body["medicines"]) == 2
+    assert len(body["foods"]) == 2
+    assert body["totalCombinations"] == 4
+    assert body["summary"] == {"known": 0, "potential": 0, "insufficient": 4}
+    assert all(result["category"] == "insufficient-data" for result in body["results"])
+
+
+def test_development_unknown_and_invalid_ids_remain_errors() -> None:
+    client = TestClient(create_app(settings=Settings(app_env="development")))
+    assert client.get("/api/v1/medicines/99999").status_code == 404
+    assert client.get("/api/v1/foods/99999").status_code == 404
+    assert client.get("/api/v1/medicines/not-an-id").status_code == 422
+    assert client.post(
+        "/api/v1/compatibility/check",
+        json={"medicineIds": ["99999"], "foodIds": ["2009"]},
+    ).status_code == 404
 
 
 def test_medicine_search_matches_generic_and_brand(client: TestClient) -> None:

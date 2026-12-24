@@ -11,6 +11,7 @@ from app.core.config import Settings
 from app.core.errors import ApiError
 from app.repositories.base import CatalogRepository
 from app.repositories.memory import InMemoryCatalogRepository
+from app.repositories.development_catalog import make_development_repository
 
 
 def create_app(
@@ -19,7 +20,12 @@ def create_app(
 ) -> FastAPI:
     config = settings or Settings.from_environment()
     application = FastAPI(title=config.app_name, version="1.0.0")
-    application.state.repository = repository if repository is not None else InMemoryCatalogRepository()
+    if repository is not None:
+        application.state.repository = repository
+    elif config.app_env == "development":
+        application.state.repository = make_development_repository()
+    else:
+        application.state.repository = InMemoryCatalogRepository()
     application.add_middleware(
         CORSMiddleware,
         allow_origins=list(config.cors_origins),
