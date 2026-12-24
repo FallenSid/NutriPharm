@@ -14,6 +14,23 @@ def test_health(client: TestClient) -> None:
     assert response.json() == {"ok": True, "service": "nutripharm-api"}
 
 
+def test_default_repository_is_empty_and_cors_allows_frontend_origin() -> None:
+    client = TestClient(create_app())
+    response = client.get("/api/v1/medicines/search", params={"q": "anything"})
+    assert response.status_code == 200
+    assert response.json()["data"] == []
+
+    preflight = client.options(
+        "/api/v1/foods/categories",
+        headers={
+            "Origin": "http://localhost:3000",
+            "Access-Control-Request-Method": "GET",
+        },
+    )
+    assert preflight.status_code == 200
+    assert preflight.headers["access-control-allow-origin"] == "http://localhost:3000"
+
+
 def test_medicine_search_matches_generic_and_brand(client: TestClient) -> None:
     response = client.get("/api/v1/medicines/search", params={"q": "SyntheticBrandA", "limit": 8})
     assert response.status_code == 200

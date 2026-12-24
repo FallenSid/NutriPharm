@@ -16,6 +16,8 @@ python -m uvicorn app.main:app --reload
 
 The variables in `.env.example` are reference settings; configure them in the process environment or deployment platform. The API serves `GET /health` and versioned application routes under `/api/v1`. Open `/docs` for the generated OpenAPI contract. PostgreSQL is intentionally not connected in this phase; `SQLAlchemy` is declared for the planned persistence phase, while current services use the repository protocol.
 
+For the Next.js client, keep demo mode for standalone operation or set `NEXT_PUBLIC_DATA_MODE=api` and `NEXT_PUBLIC_API_BASE_URL=http://localhost:8000/api/v1`. Restart the Next.js process after changing these public environment variables. The API permits the default frontend origin `http://localhost:3000`; set `CORS_ORIGINS` to the deployed frontend origin when hosting elsewhere.
+
 ## Checks
 
 ```powershell

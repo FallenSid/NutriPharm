@@ -11,6 +11,7 @@ export const isApiMode = mode === "api";
 
 interface Envelope<T> { data: T }
 interface ListEnvelope<T> { data: T[]; meta: { count: number; limit: number; query: string | null } }
+interface ApiErrorEnvelope { error?: { code?: string; message?: string } }
 interface ApiMedicine { id: number; name: string; generic_name: string; brand_names: string[]; active_ingredients: string[]; matched_on: {field: string; value: string} | null; }
 interface ApiMedicineDetail { id: number; name: string; generic_name: string; drug_class: string | null; brands: {brand_name: string}[]; active_ingredients: {name: string}[]; }
 interface ApiFoodSearch { id: number; name: string; category: string; aliases: string[]; }
@@ -30,7 +31,11 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
     headers: { Accept: "application/json", ...init?.headers },
     signal: init?.signal ?? AbortSignal.timeout(10_000),
   });
-  if (!response.ok) throw new Error(`NutriPharm API request failed (${response.status}).`);
+  if (!response.ok) {
+    const body = await response.json().catch(() => null) as ApiErrorEnvelope | null;
+    const message = body?.error?.message?.trim();
+    throw new Error(message || `NutriPharm API request failed (${response.status}).`);
+  }
   return response.json() as Promise<T>;
 }
 const mapMedicine = (m: ApiMedicine): MedicineSearchResult => ({
@@ -138,7 +143,7 @@ function enforceEvidenceRequirements(response: CompatibilityCheckResponse): Comp
   return {
     ...response,
     results,
-    totalCombinations: results.length,
+    totalCombinations: response.totalCombinations,
     summary: {
       known: results.filter((result) => result.category === "known-interaction").length,
       potential: results.filter((result) => result.category === "potential-finding").length,

@@ -14,8 +14,8 @@ DataStatus = Literal["demonstration", "verified"]
 class CompatibilityCheckRequest(ApiModel):
     model_config = ConfigDict(extra="forbid")
 
-    medicineIds: list[StrictStr] = Field(min_length=1, max_length=10)
-    foodIds: list[StrictStr] = Field(min_length=1, max_length=20)
+    medicineIds: list[StrictStr] = Field(min_length=1)
+    foodIds: list[StrictStr] = Field(min_length=1)
 
     @field_validator("medicineIds", "foodIds")
     @classmethod
