@@ -10,6 +10,8 @@ class Settings:
     api_prefix: str = "/api/v1"
     cors_origins: tuple[str, ...] = ("http://localhost:3000",)
     app_env: str = "production"
+    catalog_backend: str = "memory"
+    database_url: str | None = None
 
     @classmethod
     def from_environment(cls) -> Settings:
@@ -27,4 +29,6 @@ class Settings:
             api_prefix=prefix,
             cors_origins=origins,
             app_env=os.getenv("APP_ENV", "production").strip().casefold(),
+            catalog_backend=os.getenv("CATALOG_BACKEND", "memory").strip().casefold(),
+            database_url=os.getenv("DATABASE_URL", "").strip() or None,
         )

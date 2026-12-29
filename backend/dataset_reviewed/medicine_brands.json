@@ -1,0 +1,1370 @@
+[
+  {
+    "medicine_key": "MED_PARACETAMOL",
+    "brand_name": "Dolo 650",
+    "manufacturer": "Micro Labs",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_PARACETAMOL",
+    "brand_name": "Calpol",
+    "manufacturer": "GSK",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_PARACETAMOL",
+    "brand_name": "Crocin",
+    "manufacturer": "Haleon",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ACETYLSALICYLIC_ACID",
+    "brand_name": "Ecosprin",
+    "manufacturer": "USV",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ACETYLSALICYLIC_ACID",
+    "brand_name": "Delisprin",
+    "manufacturer": null,
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_IBUPROFEN",
+    "brand_name": "Brufen",
+    "manufacturer": "Abbott",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_IBUPROFEN",
+    "brand_name": "Ibugesic",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_DICLOFENAC",
+    "brand_name": "Voveran",
+    "manufacturer": "Dr. Reddy's Laboratories",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_MEFENAMIC_ACID",
+    "brand_name": "Meftal",
+    "manufacturer": "Blue Cross Laboratories",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_NAPROXEN",
+    "brand_name": "Naprosyn",
+    "manufacturer": "RPG Life Sciences",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ACECLOFENAC",
+    "brand_name": "Zerodol",
+    "manufacturer": "Ipca Laboratories",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ACECLOFENAC",
+    "brand_name": "Hifenac",
+    "manufacturer": "Intas Pharmaceuticals",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ETORICOXIB",
+    "brand_name": "Nucoxia",
+    "manufacturer": "Zydus",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ETORICOXIB",
+    "brand_name": "Etoshine",
+    "manufacturer": "Sun Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_TRAMADOL",
+    "brand_name": "Contramal",
+    "manufacturer": null,
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_TRAMADOL",
+    "brand_name": "Tramazac",
+    "manufacturer": "Zydus",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_MORPHINE",
+    "brand_name": "Morcontin",
+    "manufacturer": "Modi-Mundipharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ALLOPURINOL",
+    "brand_name": "Zyloric",
+    "manufacturer": "GSK",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_COLCHICINE",
+    "brand_name": "Goutnil",
+    "manufacturer": "Inga Laboratories",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_FEBUXOSTAT",
+    "brand_name": "Febuget",
+    "manufacturer": "Sun Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_FEBUXOSTAT",
+    "brand_name": "Ebuxo",
+    "manufacturer": "Ipca Laboratories",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_HYDROXYCHLOROQUINE",
+    "brand_name": "HCQS",
+    "manufacturer": "Ipca Laboratories",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_METHOTREXATE",
+    "brand_name": "Folitrax",
+    "manufacturer": "Ipca Laboratories",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_SULFASALAZINE",
+    "brand_name": "Saaz",
+    "manufacturer": "Ipca Laboratories",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_AZATHIOPRINE",
+    "brand_name": "Azoran",
+    "manufacturer": "RPG Life Sciences",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_AZATHIOPRINE",
+    "brand_name": "Imuran",
+    "manufacturer": "GSK",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_TACROLIMUS",
+    "brand_name": "Pangraf",
+    "manufacturer": "Panacea Biotec",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CICLOSPORIN",
+    "brand_name": "Panimun Bioral",
+    "manufacturer": "Panacea Biotec",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CICLOSPORIN",
+    "brand_name": "Sandimmun Neoral",
+    "manufacturer": "Novartis",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_PREDNISOLONE",
+    "brand_name": "Wysolone",
+    "manufacturer": "Pfizer",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_PREDNISOLONE",
+    "brand_name": "Omnacortil",
+    "manufacturer": "Macleods Pharmaceuticals",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_DEXAMETHASONE",
+    "brand_name": "Dexona",
+    "manufacturer": "Zydus",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_DEXAMETHASONE",
+    "brand_name": "Decdan",
+    "manufacturer": "Wockhardt",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_HYDROCORTISONE",
+    "brand_name": "Efcorlin",
+    "manufacturer": "GSK",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_METHYLPREDNISOLONE",
+    "brand_name": "Medrol",
+    "manufacturer": "Pfizer",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CETIRIZINE",
+    "brand_name": "Okacet",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CETIRIZINE",
+    "brand_name": "Cetzine",
+    "manufacturer": null,
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CETIRIZINE",
+    "brand_name": "Alerid",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_LEVOCETIRIZINE",
+    "brand_name": "Levocet",
+    "manufacturer": "Hetero Healthcare",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_LEVOCETIRIZINE",
+    "brand_name": "1-AL",
+    "manufacturer": "FDC",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_FEXOFENADINE",
+    "brand_name": "Allegra",
+    "manufacturer": "Sanofi India",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_MONTELUKAST",
+    "brand_name": "Montair",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_MONTELUKAST",
+    "brand_name": "Singulair",
+    "manufacturer": "Organon",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_SALBUTAMOL",
+    "brand_name": "Asthalin",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_IPRATROPIUM",
+    "brand_name": "Ipravent",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_TIOTROPIUM",
+    "brand_name": "Tiova",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_BUDESONIDE",
+    "brand_name": "Budecort",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_BUDESONIDE",
+    "brand_name": "Budenase AQ",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_BUDESONIDE",
+    "brand_name": "Pulmicort",
+    "manufacturer": "AstraZeneca",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_THEOPHYLLINE",
+    "brand_name": "Unicontin",
+    "manufacturer": "Modi-Mundipharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_AMOXICILLIN",
+    "brand_name": "Mox",
+    "manufacturer": "Sun Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_AMOXICILLIN",
+    "brand_name": "Novamox",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_AMPICILLIN",
+    "brand_name": "Roscillin",
+    "manufacturer": null,
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CEFADROXIL",
+    "brand_name": "Droxyl",
+    "manufacturer": "Torrent Pharmaceuticals",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CEFADROXIL",
+    "brand_name": "Odoxil",
+    "manufacturer": "Lupin",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CEFUROXIME",
+    "brand_name": "Ceftum",
+    "manufacturer": "GSK",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CEFUROXIME",
+    "brand_name": "Zocef",
+    "manufacturer": "Alkem Laboratories",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CEFIXIME",
+    "brand_name": "Taxim-O",
+    "manufacturer": "Alkem Laboratories",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CEFIXIME",
+    "brand_name": "Zifi",
+    "manufacturer": "FDC",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CEFTRIAXONE",
+    "brand_name": "Monocef",
+    "manufacturer": "Aristo Pharmaceuticals",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_AZITHROMYCIN",
+    "brand_name": "Azee",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_AZITHROMYCIN",
+    "brand_name": "Azithral",
+    "manufacturer": "Alembic Pharmaceuticals",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_AZITHROMYCIN",
+    "brand_name": "Azibact",
+    "manufacturer": "Ipca Laboratories",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CLARITHROMYCIN",
+    "brand_name": "Claribid",
+    "manufacturer": "Abbott",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ERYTHROMYCIN",
+    "brand_name": "Althrocin",
+    "manufacturer": "Alembic Pharmaceuticals",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CIPROFLOXACIN",
+    "brand_name": "Ciplox",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CIPROFLOXACIN",
+    "brand_name": "Cifran",
+    "manufacturer": "Sun Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_LEVOFLOXACIN",
+    "brand_name": "Levoflox",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_MOXIFLOXACIN",
+    "brand_name": "Moxicip",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_MOXIFLOXACIN",
+    "brand_name": "Avelox",
+    "manufacturer": "Bayer",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_OFLOXACIN",
+    "brand_name": "Zanocin",
+    "manufacturer": "Sun Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_OFLOXACIN",
+    "brand_name": "Zenflox",
+    "manufacturer": "Mankind Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_DOXYCYCLINE",
+    "brand_name": "Doxy-1",
+    "manufacturer": "USV",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_METRONIDAZOLE",
+    "brand_name": "Metrogyl",
+    "manufacturer": "J.B. Chemicals & Pharmaceuticals",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_METRONIDAZOLE",
+    "brand_name": "Flagyl",
+    "manufacturer": "Abbott",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_NITROFURANTOIN",
+    "brand_name": "Niftran",
+    "manufacturer": "Sun Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_LINEZOLID",
+    "brand_name": "Lizolid",
+    "manufacturer": "Glenmark",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CLINDAMYCIN",
+    "brand_name": "Dalacin C",
+    "manufacturer": "Pfizer",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_AMIKACIN",
+    "brand_name": "Mikacin",
+    "manufacturer": "Aristo Pharmaceuticals",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_AMIKACIN",
+    "brand_name": "Omnikacin",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_GENTAMICIN",
+    "brand_name": "Genticyn",
+    "manufacturer": "Abbott",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_MEROPENEM",
+    "brand_name": "Merocrit",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_MEROPENEM",
+    "brand_name": "Meronem",
+    "manufacturer": null,
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ISONIAZID",
+    "brand_name": "Solonex",
+    "manufacturer": "Macleods Pharmaceuticals",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_RIFAMPICIN",
+    "brand_name": "R-Cin",
+    "manufacturer": "Lupin",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_PYRAZINAMIDE",
+    "brand_name": "Pyzina",
+    "manufacturer": "Lupin",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ETHAMBUTOL",
+    "brand_name": "Combutol",
+    "manufacturer": "Lupin",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_STREPTOMYCIN",
+    "brand_name": "Ambistryn-S",
+    "manufacturer": null,
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_BEDAQUILINE",
+    "brand_name": "Sirturo",
+    "manufacturer": "Janssen",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_FLUCONAZOLE",
+    "brand_name": "Forcan",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_FLUCONAZOLE",
+    "brand_name": "Zocon",
+    "manufacturer": "FDC",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_FLUCONAZOLE",
+    "brand_name": "Fluka",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ITRACONAZOLE",
+    "brand_name": "Canditral",
+    "manufacturer": "Glenmark",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ITRACONAZOLE",
+    "brand_name": "Syntran",
+    "manufacturer": "Glenmark",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_GRISEOFULVIN",
+    "brand_name": "Grisovin-FP",
+    "manufacturer": "GSK",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ALBENDAZOLE",
+    "brand_name": "Zentel",
+    "manufacturer": "GSK",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ALBENDAZOLE",
+    "brand_name": "Bandy",
+    "manufacturer": "Mankind Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_MEBENDAZOLE",
+    "brand_name": "Mebex",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_IVERMECTIN",
+    "brand_name": "Ivecop",
+    "manufacturer": null,
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CHLOROQUINE",
+    "brand_name": "Lariago",
+    "manufacturer": "Ipca Laboratories",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_PRIMAQUINE",
+    "brand_name": "Malirid",
+    "manufacturer": "Ipca Laboratories",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ACICLOVIR",
+    "brand_name": "Acivir",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ACICLOVIR",
+    "brand_name": "Zovirax",
+    "manufacturer": "GSK",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_OSELTAMIVIR",
+    "brand_name": "Antiflu",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_OSELTAMIVIR",
+    "brand_name": "Fluvir",
+    "manufacturer": "Hetero",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_TENOFOVIR_DISOPROXIL_FUMARATE",
+    "brand_name": "Tenvir",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_LAMIVUDINE",
+    "brand_name": "Lamivir",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_EFAVIRENZ",
+    "brand_name": "Efavir",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_AMLODIPINE",
+    "brand_name": "Amlong",
+    "manufacturer": "Micro Labs",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_AMLODIPINE",
+    "brand_name": "Amlovas",
+    "manufacturer": "Macleods Pharmaceuticals",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_AMLODIPINE",
+    "brand_name": "Amlip",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_NIFEDIPINE",
+    "brand_name": "Depin",
+    "manufacturer": null,
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_NIFEDIPINE",
+    "brand_name": "Nicardia",
+    "manufacturer": "J.B. Chemicals & Pharmaceuticals",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_NIFEDIPINE",
+    "brand_name": "Calcigard",
+    "manufacturer": "Torrent Pharmaceuticals",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_TELMISARTAN",
+    "brand_name": "Telma",
+    "manufacturer": "Glenmark",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_TELMISARTAN",
+    "brand_name": "Telvas",
+    "manufacturer": "Aristo Pharmaceuticals",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_TELMISARTAN",
+    "brand_name": "Telmikind",
+    "manufacturer": "Mankind Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_LOSARTAN",
+    "brand_name": "Losar",
+    "manufacturer": "Torrent Pharmaceuticals",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_LOSARTAN",
+    "brand_name": "Repace",
+    "manufacturer": "Sun Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ENALAPRIL",
+    "brand_name": "Envas",
+    "manufacturer": "Cadila Pharmaceuticals",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_RAMIPRIL",
+    "brand_name": "Cardace",
+    "manufacturer": "Sanofi India",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_RAMIPRIL",
+    "brand_name": "Ramistar",
+    "manufacturer": "Lupin",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_METOPROLOL",
+    "brand_name": "Metolar",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_METOPROLOL",
+    "brand_name": "Betaloc",
+    "manufacturer": "AstraZeneca",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ATENOLOL",
+    "brand_name": "Aten",
+    "manufacturer": "Zydus",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_PROPRANOLOL",
+    "brand_name": "Ciplar",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_PROPRANOLOL",
+    "brand_name": "Inderal",
+    "manufacturer": "Abbott",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_DILTIAZEM",
+    "brand_name": "Dilzem",
+    "manufacturer": "Torrent Pharmaceuticals",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_VERAPAMIL",
+    "brand_name": "Calaptin",
+    "manufacturer": "Abbott",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_FUROSEMIDE",
+    "brand_name": "Lasix",
+    "manufacturer": "Sanofi India",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_TORASEMIDE",
+    "brand_name": "Dytor",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_HYDROCHLOROTHIAZIDE",
+    "brand_name": "Aquazide",
+    "manufacturer": "Sun Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_SPIRONOLACTONE",
+    "brand_name": "Aldactone",
+    "manufacturer": "RPG Life Sciences",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_DIGOXIN",
+    "brand_name": "Lanoxin",
+    "manufacturer": null,
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_AMIODARONE",
+    "brand_name": "Cordarone",
+    "manufacturer": "Sanofi India",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ISOSORBIDE_MONONITRATE",
+    "brand_name": "Monotrate",
+    "manufacturer": "Sun Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ISOSORBIDE_MONONITRATE",
+    "brand_name": "Imdur",
+    "manufacturer": null,
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ISOSORBIDE_DINITRATE",
+    "brand_name": "Sorbitrate",
+    "manufacturer": "Abbott",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_GLYCERYL_TRINITRATE",
+    "brand_name": "Angised",
+    "manufacturer": null,
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_GLYCERYL_TRINITRATE",
+    "brand_name": "Nitrocontin",
+    "manufacturer": "Modi-Mundipharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CLOPIDOGREL",
+    "brand_name": "Clopilet",
+    "manufacturer": "Sun Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CLOPIDOGREL",
+    "brand_name": "Plavix",
+    "manufacturer": "Sanofi India",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CLOPIDOGREL",
+    "brand_name": "Clopivas",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ATORVASTATIN",
+    "brand_name": "Atorva",
+    "manufacturer": "Zydus",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ATORVASTATIN",
+    "brand_name": "Atorlip",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ATORVASTATIN",
+    "brand_name": "Tonact",
+    "manufacturer": "Lupin",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ATORVASTATIN",
+    "brand_name": "Storvas",
+    "manufacturer": "Sun Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ROSUVASTATIN",
+    "brand_name": "Rosuvas",
+    "manufacturer": "Sun Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ROSUVASTATIN",
+    "brand_name": "Crestor",
+    "manufacturer": "AstraZeneca",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ROSUVASTATIN",
+    "brand_name": "Rozavel",
+    "manufacturer": "Sun Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_FENOFIBRATE",
+    "brand_name": "Lipicard",
+    "manufacturer": "USV",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_WARFARIN",
+    "brand_name": "Warf",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_DABIGATRAN",
+    "brand_name": "Pradaxa",
+    "manufacturer": "Boehringer Ingelheim",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_APIXABAN",
+    "brand_name": "Eliquis",
+    "manufacturer": "Pfizer",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_RIVAROXABAN",
+    "brand_name": "Xarelto",
+    "manufacturer": "Bayer",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ENOXAPARIN",
+    "brand_name": "Clexane",
+    "manufacturer": "Sanofi India",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_LABETALOL",
+    "brand_name": "Lobet",
+    "manufacturer": "Samarth Life Sciences",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_METFORMIN",
+    "brand_name": "Glycomet",
+    "manufacturer": "USV",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_METFORMIN",
+    "brand_name": "Glyciphage",
+    "manufacturer": "Franco-Indian Pharmaceuticals",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_METFORMIN",
+    "brand_name": "Cetapin XR",
+    "manufacturer": "Sanofi India",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_METFORMIN",
+    "brand_name": "Melmet",
+    "manufacturer": "Micro Labs",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_GLIMEPIRIDE",
+    "brand_name": "Amaryl",
+    "manufacturer": "Sanofi India",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_GLIMEPIRIDE",
+    "brand_name": "Glimisave",
+    "manufacturer": "Eris Lifesciences",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_GLICLAZIDE",
+    "brand_name": "Diamicron",
+    "manufacturer": "Serdia Pharmaceuticals",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_GLICLAZIDE",
+    "brand_name": "Glizid",
+    "manufacturer": "Panacea Biotec",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_TENELIGLIPTIN",
+    "brand_name": "Ziten",
+    "manufacturer": "Glenmark",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_TENELIGLIPTIN",
+    "brand_name": "Tenepride",
+    "manufacturer": "Micro Labs",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_SITAGLIPTIN",
+    "brand_name": "Januvia",
+    "manufacturer": "MSD",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_SITAGLIPTIN",
+    "brand_name": "Istavel",
+    "manufacturer": "Sun Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_VILDAGLIPTIN",
+    "brand_name": "Galvus",
+    "manufacturer": "Novartis",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_VILDAGLIPTIN",
+    "brand_name": "Jalra",
+    "manufacturer": "USV",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_DAPAGLIFLOZIN",
+    "brand_name": "Forxiga",
+    "manufacturer": "AstraZeneca",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_EMPAGLIFLOZIN",
+    "brand_name": "Jardiance",
+    "manufacturer": "Boehringer Ingelheim",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_PIOGLITAZONE",
+    "brand_name": "Pioz",
+    "manufacturer": "USV",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_VOGLIBOSE",
+    "brand_name": "Volix",
+    "manufacturer": "Sun Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ACARBOSE",
+    "brand_name": "Glucobay",
+    "manufacturer": "Bayer",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_INSULIN_GLARGINE",
+    "brand_name": "Lantus",
+    "manufacturer": "Sanofi India",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_INSULIN_GLARGINE",
+    "brand_name": "Basalog",
+    "manufacturer": "Biocon",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_INSULIN_HUMAN_REGULAR",
+    "brand_name": "Human Actrapid",
+    "manufacturer": "Novo Nordisk",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_INSULIN_HUMAN_REGULAR",
+    "brand_name": "Huminsulin R",
+    "manufacturer": "Eli Lilly",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_LEVOTHYROXINE",
+    "brand_name": "Thyronorm",
+    "manufacturer": "Abbott",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_LEVOTHYROXINE",
+    "brand_name": "Eltroxin",
+    "manufacturer": "GSK",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CARBIMAZOLE",
+    "brand_name": "Neo-Mercazole",
+    "manufacturer": "Abbott",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_PANTOPRAZOLE",
+    "brand_name": "Pan",
+    "manufacturer": "Alkem Laboratories",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_PANTOPRAZOLE",
+    "brand_name": "Pantocid",
+    "manufacturer": "Sun Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_PANTOPRAZOLE",
+    "brand_name": "Pantop",
+    "manufacturer": "Aristo Pharmaceuticals",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_PANTOPRAZOLE",
+    "brand_name": "Pantakind",
+    "manufacturer": "Mankind Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_OMEPRAZOLE",
+    "brand_name": "Omez",
+    "manufacturer": "Dr. Reddy's Laboratories",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_FAMOTIDINE",
+    "brand_name": "Famocid",
+    "manufacturer": "Sun Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ONDANSETRON",
+    "brand_name": "Emeset",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ONDANSETRON",
+    "brand_name": "Ondem",
+    "manufacturer": "Alkem Laboratories",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ONDANSETRON",
+    "brand_name": "Vomikind",
+    "manufacturer": "Mankind Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_DOMPERIDONE",
+    "brand_name": "Domstal",
+    "manufacturer": "Torrent Pharmaceuticals",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_METOCLOPRAMIDE",
+    "brand_name": "Perinorm",
+    "manufacturer": "Ipca Laboratories",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_LACTULOSE",
+    "brand_name": "Duphalac",
+    "manufacturer": "Abbott",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_BISACODYL",
+    "brand_name": "Dulcoflex",
+    "manufacturer": null,
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_LOPERAMIDE",
+    "brand_name": "Eldoper",
+    "manufacturer": "Micro Labs",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_PHENYTOIN",
+    "brand_name": "Eptoin",
+    "manufacturer": "Abbott",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_PHENYTOIN",
+    "brand_name": "Dilantin",
+    "manufacturer": "Pfizer",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CARBAMAZEPINE",
+    "brand_name": "Tegrital",
+    "manufacturer": "Novartis",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CARBAMAZEPINE",
+    "brand_name": "Zeptol",
+    "manufacturer": "Sun Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_SODIUM_VALPROATE",
+    "brand_name": "Encorate",
+    "manufacturer": "Sun Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_SODIUM_VALPROATE",
+    "brand_name": "Valparin",
+    "manufacturer": "Sanofi India",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_LEVETIRACETAM",
+    "brand_name": "Levipil",
+    "manufacturer": "Sun Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_LEVETIRACETAM",
+    "brand_name": "Levera",
+    "manufacturer": "Intas Pharmaceuticals",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_LEVETIRACETAM",
+    "brand_name": "Keppra",
+    "manufacturer": "UCB",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_LEVETIRACETAM",
+    "brand_name": "Levepsy",
+    "manufacturer": "Cipla",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CLONAZEPAM",
+    "brand_name": "Lonazep",
+    "manufacturer": "Sun Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CLONAZEPAM",
+    "brand_name": "Zapiz",
+    "manufacturer": "Intas Pharmaceuticals",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ESCITALOPRAM",
+    "brand_name": "Nexito",
+    "manufacturer": "Sun Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ESCITALOPRAM",
+    "brand_name": "Stalopam",
+    "manufacturer": "Lupin",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_SERTRALINE",
+    "brand_name": "Daxid",
+    "manufacturer": "Pfizer",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_SERTRALINE",
+    "brand_name": "Serta",
+    "manufacturer": null,
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_FLUOXETINE",
+    "brand_name": "Fludac",
+    "manufacturer": "Cadila Pharmaceuticals",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_AMITRIPTYLINE",
+    "brand_name": "Tryptomer",
+    "manufacturer": null,
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_OLANZAPINE",
+    "brand_name": "Oleanz",
+    "manufacturer": "Sun Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_RISPERIDONE",
+    "brand_name": "Sizodon",
+    "manufacturer": "Sun Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_RISPERIDONE",
+    "brand_name": "Risdone",
+    "manufacturer": "Intas Pharmaceuticals",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_LITHIUM",
+    "brand_name": "Lithosun",
+    "manufacturer": "Sun Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_LITHIUM",
+    "brand_name": "Licab",
+    "manufacturer": "Torrent Pharmaceuticals",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CLOZAPINE",
+    "brand_name": "Sizopin",
+    "manufacturer": "Sun Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_FOLIC_ACID",
+    "brand_name": "Folvite",
+    "manufacturer": "Pfizer",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CHOLECALCIFEROL",
+    "brand_name": "Uprise-D3",
+    "manufacturer": "Alkem Laboratories",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CHOLECALCIFEROL",
+    "brand_name": "D3 Must",
+    "manufacturer": "Mankind Pharma",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_CHOLECALCIFEROL",
+    "brand_name": "Calcirol",
+    "manufacturer": "Cadila Pharmaceuticals",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_PYRIDOXINE",
+    "brand_name": "Benadon",
+    "manufacturer": null,
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ASCORBIC_ACID",
+    "brand_name": "Limcee",
+    "manufacturer": "Abbott",
+    "country": "IN"
+  },
+  {
+    "medicine_key": "MED_ASCORBIC_ACID",
+    "brand_name": "Celin",
+    "manufacturer": null,
+    "country": "IN"
+  }
+]

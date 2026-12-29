@@ -25,6 +25,8 @@ class InMemoryCatalogRepository:
         scored: list[tuple[int, str, MedicineRecord]] = []
         for medicine in self._medicines.values():
             generic = medicine.generic_name.casefold()
+            medicine_name = (medicine.name or "").casefold()
+            alias_match = any(needle in alias.casefold() for alias in medicine.aliases)
             brand_start = any(brand.casefold().startswith(needle) for brand in medicine.brands)
             brand_match = any(needle in brand.casefold() for brand in medicine.brands)
             ingredient_match = any(needle in ingredient.casefold() for ingredient in medicine.active_ingredients)
@@ -34,10 +36,14 @@ class InMemoryCatalogRepository:
                 score = 1
             elif needle in generic:
                 score = 2
+            elif needle in medicine_name:
+                score = 2
             elif ingredient_match:
                 score = 3
             elif brand_match:
                 score = 4
+            elif alias_match:
+                score = 5
             else:
                 continue
             scored.append((score, generic, medicine))

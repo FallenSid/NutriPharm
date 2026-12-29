@@ -1,16 +1,21 @@
 from __future__ import annotations
 
+from contextlib import asynccontextmanager
+
 from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
+from sqlalchemy.exc import SQLAlchemyError
 
 from app.api.router import api_router
 from app.api.routes.health import router as health_router
 from app.core.config import Settings
 from app.core.errors import ApiError
+from app.db.session import make_engine, make_session_factory
 from app.repositories.base import CatalogRepository
 from app.repositories.memory import InMemoryCatalogRepository
+from app.repositories.postgres import PostgresCatalogRepository
 from app.repositories.development_catalog import make_development_repository
 
 
@@ -19,13 +24,34 @@ def create_app(
     settings: Settings | None = None,
 ) -> FastAPI:
     config = settings or Settings.from_environment()
-    application = FastAPI(title=config.app_name, version="1.0.0")
+    catalog_backend = config.catalog_backend.strip().casefold()
+    if catalog_backend not in {"memory", "postgres"}:
+        raise ValueError("CATALOG_BACKEND must be 'memory' or 'postgres'.")
+
+    engine = None
     if repository is not None:
-        application.state.repository = repository
+        selected_repository = repository
+    elif catalog_backend == "postgres":
+        if not config.database_url:
+            raise ValueError("DATABASE_URL is required when CATALOG_BACKEND=postgres.")
+        engine = make_engine(config.database_url)
+        selected_repository = PostgresCatalogRepository(make_session_factory(engine))
     elif config.app_env == "development":
-        application.state.repository = make_development_repository()
+        selected_repository = make_development_repository()
     else:
-        application.state.repository = InMemoryCatalogRepository()
+        selected_repository = InMemoryCatalogRepository()
+
+    @asynccontextmanager
+    async def lifespan(_: FastAPI):
+        try:
+            yield
+        finally:
+            if engine is not None:
+                engine.dispose()
+
+    application = FastAPI(title=config.app_name, version="1.0.0", lifespan=lifespan)
+    application.state.repository = selected_repository
+    application.state.engine = engine
     application.add_middleware(
         CORSMiddleware,
         allow_origins=list(config.cors_origins),
@@ -54,6 +80,21 @@ def create_app(
                     "code": "request_validation_error",
                     "message": "The request did not match the API contract.",
                     "details": details,
+                }
+            },
+        )
+
+    @application.exception_handler(SQLAlchemyError)
+    async def handle_database_error(_: Request, error: SQLAlchemyError) -> JSONResponse:
+        # Keep driver details and DSN credentials out of responses and logs.
+        del error
+        return JSONResponse(
+            status_code=503,
+            content={
+                "error": {
+                    "code": "database_unavailable",
+                    "message": "The catalogue database is temporarily unavailable.",
+                    "details": [],
                 }
             },
         )

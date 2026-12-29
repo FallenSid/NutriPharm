@@ -1,0 +1,752 @@
+[
+  {
+    "medicine_key": "MED_PARACETAMOL",
+    "ingredient_key": "ING_PARACETAMOL",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_ACETYLSALICYLIC_ACID",
+    "ingredient_key": "ING_ACETYLSALICYLIC_ACID",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_IBUPROFEN",
+    "ingredient_key": "ING_IBUPROFEN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_DICLOFENAC",
+    "ingredient_key": "ING_DICLOFENAC",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_MEFENAMIC_ACID",
+    "ingredient_key": "ING_MEFENAMIC_ACID",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_NAPROXEN",
+    "ingredient_key": "ING_NAPROXEN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_ACECLOFENAC",
+    "ingredient_key": "ING_ACECLOFENAC",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_ETORICOXIB",
+    "ingredient_key": "ING_ETORICOXIB",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_TRAMADOL",
+    "ingredient_key": "ING_TRAMADOL",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_MORPHINE",
+    "ingredient_key": "ING_MORPHINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_ALLOPURINOL",
+    "ingredient_key": "ING_ALLOPURINOL",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_COLCHICINE",
+    "ingredient_key": "ING_COLCHICINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_FEBUXOSTAT",
+    "ingredient_key": "ING_FEBUXOSTAT",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_HYDROXYCHLOROQUINE",
+    "ingredient_key": "ING_HYDROXYCHLOROQUINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_METHOTREXATE",
+    "ingredient_key": "ING_METHOTREXATE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_SULFASALAZINE",
+    "ingredient_key": "ING_SULFASALAZINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_AZATHIOPRINE",
+    "ingredient_key": "ING_AZATHIOPRINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_TACROLIMUS",
+    "ingredient_key": "ING_TACROLIMUS",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_CICLOSPORIN",
+    "ingredient_key": "ING_CICLOSPORIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_PREDNISOLONE",
+    "ingredient_key": "ING_PREDNISOLONE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_DEXAMETHASONE",
+    "ingredient_key": "ING_DEXAMETHASONE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_HYDROCORTISONE",
+    "ingredient_key": "ING_HYDROCORTISONE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_METHYLPREDNISOLONE",
+    "ingredient_key": "ING_METHYLPREDNISOLONE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_CETIRIZINE",
+    "ingredient_key": "ING_CETIRIZINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_LEVOCETIRIZINE",
+    "ingredient_key": "ING_LEVOCETIRIZINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_FEXOFENADINE",
+    "ingredient_key": "ING_FEXOFENADINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_MONTELUKAST",
+    "ingredient_key": "ING_MONTELUKAST",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_SALBUTAMOL",
+    "ingredient_key": "ING_SALBUTAMOL",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_IPRATROPIUM",
+    "ingredient_key": "ING_IPRATROPIUM",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_TIOTROPIUM",
+    "ingredient_key": "ING_TIOTROPIUM",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_BUDESONIDE",
+    "ingredient_key": "ING_BUDESONIDE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_THEOPHYLLINE",
+    "ingredient_key": "ING_THEOPHYLLINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_AMOXICILLIN",
+    "ingredient_key": "ING_AMOXICILLIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_AMPICILLIN",
+    "ingredient_key": "ING_AMPICILLIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_CLOXACILLIN",
+    "ingredient_key": "ING_CLOXACILLIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_CEFADROXIL",
+    "ingredient_key": "ING_CEFADROXIL",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_CEFUROXIME",
+    "ingredient_key": "ING_CEFUROXIME",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_CEFIXIME",
+    "ingredient_key": "ING_CEFIXIME",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_CEFTRIAXONE",
+    "ingredient_key": "ING_CEFTRIAXONE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_AZITHROMYCIN",
+    "ingredient_key": "ING_AZITHROMYCIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_CLARITHROMYCIN",
+    "ingredient_key": "ING_CLARITHROMYCIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_ERYTHROMYCIN",
+    "ingredient_key": "ING_ERYTHROMYCIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_CIPROFLOXACIN",
+    "ingredient_key": "ING_CIPROFLOXACIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_LEVOFLOXACIN",
+    "ingredient_key": "ING_LEVOFLOXACIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_MOXIFLOXACIN",
+    "ingredient_key": "ING_MOXIFLOXACIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_OFLOXACIN",
+    "ingredient_key": "ING_OFLOXACIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_DOXYCYCLINE",
+    "ingredient_key": "ING_DOXYCYCLINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_METRONIDAZOLE",
+    "ingredient_key": "ING_METRONIDAZOLE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_NITROFURANTOIN",
+    "ingredient_key": "ING_NITROFURANTOIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_LINEZOLID",
+    "ingredient_key": "ING_LINEZOLID",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_CLINDAMYCIN",
+    "ingredient_key": "ING_CLINDAMYCIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_AMIKACIN",
+    "ingredient_key": "ING_AMIKACIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_GENTAMICIN",
+    "ingredient_key": "ING_GENTAMICIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_MEROPENEM",
+    "ingredient_key": "ING_MEROPENEM",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_ISONIAZID",
+    "ingredient_key": "ING_ISONIAZID",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_RIFAMPICIN",
+    "ingredient_key": "ING_RIFAMPICIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_PYRAZINAMIDE",
+    "ingredient_key": "ING_PYRAZINAMIDE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_ETHAMBUTOL",
+    "ingredient_key": "ING_ETHAMBUTOL",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_STREPTOMYCIN",
+    "ingredient_key": "ING_STREPTOMYCIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_BEDAQUILINE",
+    "ingredient_key": "ING_BEDAQUILINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_FLUCONAZOLE",
+    "ingredient_key": "ING_FLUCONAZOLE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_ITRACONAZOLE",
+    "ingredient_key": "ING_ITRACONAZOLE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_GRISEOFULVIN",
+    "ingredient_key": "ING_GRISEOFULVIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_ALBENDAZOLE",
+    "ingredient_key": "ING_ALBENDAZOLE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_MEBENDAZOLE",
+    "ingredient_key": "ING_MEBENDAZOLE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_IVERMECTIN",
+    "ingredient_key": "ING_IVERMECTIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_PRAZIQUANTEL",
+    "ingredient_key": "ING_PRAZIQUANTEL",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_CHLOROQUINE",
+    "ingredient_key": "ING_CHLOROQUINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_PRIMAQUINE",
+    "ingredient_key": "ING_PRIMAQUINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_ACICLOVIR",
+    "ingredient_key": "ING_ACICLOVIR",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_OSELTAMIVIR",
+    "ingredient_key": "ING_OSELTAMIVIR",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_TENOFOVIR_DISOPROXIL_FUMARATE",
+    "ingredient_key": "ING_TENOFOVIR_DISOPROXIL",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_LAMIVUDINE",
+    "ingredient_key": "ING_LAMIVUDINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_DOLUTEGRAVIR",
+    "ingredient_key": "ING_DOLUTEGRAVIR",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_EFAVIRENZ",
+    "ingredient_key": "ING_EFAVIRENZ",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_AMLODIPINE",
+    "ingredient_key": "ING_AMLODIPINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_NIFEDIPINE",
+    "ingredient_key": "ING_NIFEDIPINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_TELMISARTAN",
+    "ingredient_key": "ING_TELMISARTAN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_LOSARTAN",
+    "ingredient_key": "ING_LOSARTAN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_ENALAPRIL",
+    "ingredient_key": "ING_ENALAPRIL",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_RAMIPRIL",
+    "ingredient_key": "ING_RAMIPRIL",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_METOPROLOL",
+    "ingredient_key": "ING_METOPROLOL",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_ATENOLOL",
+    "ingredient_key": "ING_ATENOLOL",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_PROPRANOLOL",
+    "ingredient_key": "ING_PROPRANOLOL",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_DILTIAZEM",
+    "ingredient_key": "ING_DILTIAZEM",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_VERAPAMIL",
+    "ingredient_key": "ING_VERAPAMIL",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_FUROSEMIDE",
+    "ingredient_key": "ING_FUROSEMIDE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_TORASEMIDE",
+    "ingredient_key": "ING_TORASEMIDE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_HYDROCHLOROTHIAZIDE",
+    "ingredient_key": "ING_HYDROCHLOROTHIAZIDE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_SPIRONOLACTONE",
+    "ingredient_key": "ING_SPIRONOLACTONE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_DIGOXIN",
+    "ingredient_key": "ING_DIGOXIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_AMIODARONE",
+    "ingredient_key": "ING_AMIODARONE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_ISOSORBIDE_MONONITRATE",
+    "ingredient_key": "ING_ISOSORBIDE_MONONITRATE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_ISOSORBIDE_DINITRATE",
+    "ingredient_key": "ING_ISOSORBIDE_DINITRATE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_GLYCERYL_TRINITRATE",
+    "ingredient_key": "ING_GLYCERYL_TRINITRATE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_CLOPIDOGREL",
+    "ingredient_key": "ING_CLOPIDOGREL",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_ATORVASTATIN",
+    "ingredient_key": "ING_ATORVASTATIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_ROSUVASTATIN",
+    "ingredient_key": "ING_ROSUVASTATIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_FENOFIBRATE",
+    "ingredient_key": "ING_FENOFIBRATE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_WARFARIN",
+    "ingredient_key": "ING_WARFARIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_DABIGATRAN",
+    "ingredient_key": "ING_DABIGATRAN_ETEXILATE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_APIXABAN",
+    "ingredient_key": "ING_APIXABAN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_RIVAROXABAN",
+    "ingredient_key": "ING_RIVAROXABAN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_ENOXAPARIN",
+    "ingredient_key": "ING_ENOXAPARIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_LABETALOL",
+    "ingredient_key": "ING_LABETALOL",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_METFORMIN",
+    "ingredient_key": "ING_METFORMIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_GLIMEPIRIDE",
+    "ingredient_key": "ING_GLIMEPIRIDE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_GLICLAZIDE",
+    "ingredient_key": "ING_GLICLAZIDE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_TENELIGLIPTIN",
+    "ingredient_key": "ING_TENELIGLIPTIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_SITAGLIPTIN",
+    "ingredient_key": "ING_SITAGLIPTIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_VILDAGLIPTIN",
+    "ingredient_key": "ING_VILDAGLIPTIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_DAPAGLIFLOZIN",
+    "ingredient_key": "ING_DAPAGLIFLOZIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_EMPAGLIFLOZIN",
+    "ingredient_key": "ING_EMPAGLIFLOZIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_PIOGLITAZONE",
+    "ingredient_key": "ING_PIOGLITAZONE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_VOGLIBOSE",
+    "ingredient_key": "ING_VOGLIBOSE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_ACARBOSE",
+    "ingredient_key": "ING_ACARBOSE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_INSULIN_GLARGINE",
+    "ingredient_key": "ING_INSULIN_GLARGINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_INSULIN_HUMAN_REGULAR",
+    "ingredient_key": "ING_INSULIN_HUMAN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_LEVOTHYROXINE",
+    "ingredient_key": "ING_LEVOTHYROXINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_CARBIMAZOLE",
+    "ingredient_key": "ING_CARBIMAZOLE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_PANTOPRAZOLE",
+    "ingredient_key": "ING_PANTOPRAZOLE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_OMEPRAZOLE",
+    "ingredient_key": "ING_OMEPRAZOLE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_FAMOTIDINE",
+    "ingredient_key": "ING_FAMOTIDINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_ONDANSETRON",
+    "ingredient_key": "ING_ONDANSETRON",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_DOMPERIDONE",
+    "ingredient_key": "ING_DOMPERIDONE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_METOCLOPRAMIDE",
+    "ingredient_key": "ING_METOCLOPRAMIDE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_LACTULOSE",
+    "ingredient_key": "ING_LACTULOSE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_BISACODYL",
+    "ingredient_key": "ING_BISACODYL",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_LOPERAMIDE",
+    "ingredient_key": "ING_LOPERAMIDE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_DICYCLOMINE",
+    "ingredient_key": "ING_DICYCLOVERINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_PHENYTOIN",
+    "ingredient_key": "ING_PHENYTOIN",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_CARBAMAZEPINE",
+    "ingredient_key": "ING_CARBAMAZEPINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_SODIUM_VALPROATE",
+    "ingredient_key": "ING_SODIUM_VALPROATE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_LEVETIRACETAM",
+    "ingredient_key": "ING_LEVETIRACETAM",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_CLONAZEPAM",
+    "ingredient_key": "ING_CLONAZEPAM",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_ESCITALOPRAM",
+    "ingredient_key": "ING_ESCITALOPRAM",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_SERTRALINE",
+    "ingredient_key": "ING_SERTRALINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_FLUOXETINE",
+    "ingredient_key": "ING_FLUOXETINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_AMITRIPTYLINE",
+    "ingredient_key": "ING_AMITRIPTYLINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_OLANZAPINE",
+    "ingredient_key": "ING_OLANZAPINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_RISPERIDONE",
+    "ingredient_key": "ING_RISPERIDONE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_LITHIUM",
+    "ingredient_key": "ING_LITHIUM",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_CLOZAPINE",
+    "ingredient_key": "ING_CLOZAPINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_FERROUS_SULFATE",
+    "ingredient_key": "ING_FERROUS_SULFATE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_FOLIC_ACID",
+    "ingredient_key": "ING_FOLIC_ACID",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_CHOLECALCIFEROL",
+    "ingredient_key": "ING_COLECALCIFEROL",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_CALCIUM_CARBONATE",
+    "ingredient_key": "ING_CALCIUM_CARBONATE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_THIAMINE",
+    "ingredient_key": "ING_THIAMINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_PYRIDOXINE",
+    "ingredient_key": "ING_PYRIDOXINE",
+    "strength": null
+  },
+  {
+    "medicine_key": "MED_ASCORBIC_ACID",
+    "ingredient_key": "ING_ASCORBIC_ACID",
+    "strength": null
+  }
+]

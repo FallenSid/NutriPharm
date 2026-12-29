@@ -1,0 +1,884 @@
+[
+  {
+    "external_key": "COMP_CALCIUM",
+    "name": "Calcium",
+    "component_type": "mineral",
+    "description": "Mineral found in dairy foods, some leafy greens, seeds and fortified products."
+  },
+  {
+    "external_key": "COMP_IRON",
+    "name": "Iron",
+    "component_type": "mineral",
+    "description": "Mineral occurring as haem iron in animal foods and non-haem iron in plant and animal foods."
+  },
+  {
+    "external_key": "COMP_POTASSIUM",
+    "name": "Potassium",
+    "component_type": "mineral",
+    "description": "Electrolyte mineral widely present in fruits, vegetables, pulses and dairy foods."
+  },
+  {
+    "external_key": "COMP_SODIUM",
+    "name": "Sodium",
+    "component_type": "mineral",
+    "description": "Electrolyte mineral present in salt, sodium-containing additives and many foods."
+  },
+  {
+    "external_key": "COMP_MAGNESIUM",
+    "name": "Magnesium",
+    "component_type": "mineral",
+    "description": "Mineral found in whole grains, pulses, nuts and green vegetables."
+  },
+  {
+    "external_key": "COMP_ZINC",
+    "name": "Zinc",
+    "component_type": "mineral",
+    "description": "Trace mineral found in meat, dairy foods, pulses and whole grains."
+  },
+  {
+    "external_key": "COMP_PHOSPHORUS",
+    "name": "Phosphorus",
+    "component_type": "mineral",
+    "description": "Mineral present in protein foods, grains and some additives, largely as phosphates."
+  },
+  {
+    "external_key": "COMP_COPPER",
+    "name": "Copper",
+    "component_type": "mineral",
+    "description": "Trace mineral found in nuts, pulses, whole grains and cocoa."
+  },
+  {
+    "external_key": "COMP_MANGANESE",
+    "name": "Manganese",
+    "component_type": "mineral",
+    "description": "Trace mineral found in whole grains, pulses, nuts and tea."
+  },
+  {
+    "external_key": "COMP_SELENIUM",
+    "name": "Selenium",
+    "component_type": "mineral",
+    "description": "Trace mineral found in fish, eggs, meat and grains."
+  },
+  {
+    "external_key": "COMP_IODINE",
+    "name": "Iodine",
+    "component_type": "mineral",
+    "description": "Trace mineral found in iodised salt, seafood, dairy foods and eggs."
+  },
+  {
+    "external_key": "COMP_CHLORIDE",
+    "name": "Chloride",
+    "component_type": "mineral",
+    "description": "Electrolyte present mainly with sodium in common salt."
+  },
+  {
+    "external_key": "COMP_FLUORIDE",
+    "name": "Fluoride",
+    "component_type": "mineral",
+    "description": "Mineral ion present in tea and in some water supplies."
+  },
+  {
+    "external_key": "COMP_VITAMIN_A",
+    "name": "Vitamin A",
+    "component_type": "vitamin",
+    "description": "Preformed fat-soluble vitamin A, including retinol and retinyl esters; provitamin carotenoids are listed separately."
+  },
+  {
+    "external_key": "COMP_VITAMIN_B1",
+    "name": "Vitamin B1",
+    "component_type": "vitamin",
+    "description": "Thiamine, a water-soluble vitamin found in grains, pulses and meat."
+  },
+  {
+    "external_key": "COMP_VITAMIN_B2",
+    "name": "Vitamin B2",
+    "component_type": "vitamin",
+    "description": "Riboflavin, a water-soluble vitamin found in dairy foods, eggs and leafy vegetables."
+  },
+  {
+    "external_key": "COMP_VITAMIN_B3",
+    "name": "Vitamin B3",
+    "component_type": "vitamin",
+    "description": "Niacin, including nicotinic acid and nicotinamide."
+  },
+  {
+    "external_key": "COMP_VITAMIN_B5",
+    "name": "Vitamin B5",
+    "component_type": "vitamin",
+    "description": "Pantothenic acid, a water-soluble vitamin widely distributed in foods."
+  },
+  {
+    "external_key": "COMP_VITAMIN_B6",
+    "name": "Vitamin B6",
+    "component_type": "vitamin",
+    "description": "Water-soluble vitamin group that includes pyridoxine, pyridoxal and pyridoxamine."
+  },
+  {
+    "external_key": "COMP_VITAMIN_B7",
+    "name": "Vitamin B7",
+    "component_type": "vitamin",
+    "description": "Biotin, a water-soluble vitamin found in eggs, nuts and pulses."
+  },
+  {
+    "external_key": "COMP_VITAMIN_B9",
+    "name": "Vitamin B9",
+    "component_type": "vitamin",
+    "description": "Folate, including natural food folates and added folic acid."
+  },
+  {
+    "external_key": "COMP_VITAMIN_B12",
+    "name": "Vitamin B12",
+    "component_type": "vitamin",
+    "description": "Cobalamin, found mainly in animal foods and fortified products."
+  },
+  {
+    "external_key": "COMP_VITAMIN_C",
+    "name": "Vitamin C",
+    "component_type": "vitamin",
+    "description": "Ascorbic acid and its related active form, found in many fruits and vegetables; also used as an additive."
+  },
+  {
+    "external_key": "COMP_VITAMIN_D",
+    "name": "Vitamin D",
+    "component_type": "vitamin",
+    "description": "Fat-soluble vitamin found in fish, egg yolk and fortified foods."
+  },
+  {
+    "external_key": "COMP_VITAMIN_E",
+    "name": "Vitamin E",
+    "component_type": "vitamin",
+    "description": "Fat-soluble tocopherols and related compounds found in oils, nuts and seeds."
+  },
+  {
+    "external_key": "COMP_VITAMIN_K",
+    "name": "Vitamin K",
+    "component_type": "vitamin",
+    "description": "Fat-soluble vitamin group, including K1 from plants and K2 from animal and fermented foods."
+  },
+  {
+    "external_key": "COMP_PROTEIN",
+    "name": "Protein",
+    "component_type": "nutrient",
+    "description": "Macronutrient made of amino acid chains."
+  },
+  {
+    "external_key": "COMP_CASEIN",
+    "name": "Casein",
+    "component_type": "nutrient",
+    "description": "The major protein fraction of cow and buffalo milk."
+  },
+  {
+    "external_key": "COMP_WHEY_PROTEIN",
+    "name": "Whey protein",
+    "component_type": "nutrient",
+    "description": "Milk proteins that remain in the liquid portion after curdling."
+  },
+  {
+    "external_key": "COMP_GLUTEN",
+    "name": "Gluten",
+    "component_type": "nutrient",
+    "description": "Storage protein complex of wheat, with related proteins in barley and rye."
+  },
+  {
+    "external_key": "COMP_TRYPTOPHAN",
+    "name": "Tryptophan",
+    "component_type": "nutrient",
+    "description": "Essential amino acid present in protein-containing foods."
+  },
+  {
+    "external_key": "COMP_TYROSINE",
+    "name": "Tyrosine",
+    "component_type": "nutrient",
+    "description": "Amino acid present in protein-containing foods; distinct from tyramine."
+  },
+  {
+    "external_key": "COMP_PHENYLALANINE",
+    "name": "Phenylalanine",
+    "component_type": "nutrient",
+    "description": "Essential amino acid present in protein-containing foods."
+  },
+  {
+    "external_key": "COMP_CARBOHYDRATES",
+    "name": "Carbohydrates",
+    "component_type": "nutrient",
+    "description": "Broad macronutrient group including sugars, starches and fibres."
+  },
+  {
+    "external_key": "COMP_SUGARS",
+    "name": "Sugars",
+    "component_type": "nutrient",
+    "description": "Simple carbohydrates, including naturally present and added monosaccharides and disaccharides."
+  },
+  {
+    "external_key": "COMP_GLUCOSE",
+    "name": "Glucose",
+    "component_type": "nutrient",
+    "description": "Monosaccharide found in fruits, syrups and other foods."
+  },
+  {
+    "external_key": "COMP_FRUCTOSE",
+    "name": "Fructose",
+    "component_type": "nutrient",
+    "description": "Monosaccharide found in fruits, honey and some sweeteners."
+  },
+  {
+    "external_key": "COMP_SUCROSE",
+    "name": "Sucrose",
+    "component_type": "nutrient",
+    "description": "Disaccharide of glucose and fructose, the main component of table sugar."
+  },
+  {
+    "external_key": "COMP_LACTOSE",
+    "name": "Lactose",
+    "component_type": "nutrient",
+    "description": "Disaccharide naturally present in milk."
+  },
+  {
+    "external_key": "COMP_STARCH",
+    "name": "Starch",
+    "component_type": "nutrient",
+    "description": "Storage polysaccharide found in grains, pulses, tubers and unripe fruit."
+  },
+  {
+    "external_key": "COMP_DIETARY_FIBRE",
+    "name": "Dietary fibre",
+    "component_type": "nutrient",
+    "description": "Plant carbohydrates and associated substances that resist digestion in the small intestine."
+  },
+  {
+    "external_key": "COMP_SOLUBLE_FIBRE",
+    "name": "Soluble fibre",
+    "component_type": "nutrient",
+    "description": "Fraction of dietary fibre that dissolves or disperses in water."
+  },
+  {
+    "external_key": "COMP_INSOLUBLE_FIBRE",
+    "name": "Insoluble fibre",
+    "component_type": "nutrient",
+    "description": "Fraction of dietary fibre that does not dissolve in water."
+  },
+  {
+    "external_key": "COMP_BETA_GLUCANS",
+    "name": "Beta-glucans",
+    "component_type": "nutrient",
+    "description": "Polysaccharides of glucose, including the soluble fibre found in oats and barley."
+  },
+  {
+    "external_key": "COMP_PECTIN",
+    "name": "Pectin",
+    "component_type": "nutrient",
+    "description": "Soluble plant cell-wall polysaccharide found in many fruits."
+  },
+  {
+    "external_key": "COMP_GALACTOMANNANS",
+    "name": "Galactomannans",
+    "component_type": "nutrient",
+    "description": "Polysaccharides found in guar (cluster bean) seeds and fenugreek seeds."
+  },
+  {
+    "external_key": "COMP_INULIN_FRUCTANS",
+    "name": "Inulin-type fructans",
+    "component_type": "nutrient",
+    "description": "Fructose-based fibres found in foods such as onion, garlic and chicory."
+  },
+  {
+    "external_key": "COMP_TOTAL_FAT",
+    "name": "Total fat",
+    "component_type": "nutrient",
+    "description": "All dietary fat in a food, irrespective of fatty acid type."
+  },
+  {
+    "external_key": "COMP_SATURATED_FAT",
+    "name": "Saturated fat",
+    "component_type": "nutrient",
+    "description": "Fat from fatty acids without carbon-carbon double bonds."
+  },
+  {
+    "external_key": "COMP_UNSATURATED_FAT",
+    "name": "Unsaturated fat",
+    "component_type": "nutrient",
+    "description": "Fat from monounsaturated and polyunsaturated fatty acids."
+  },
+  {
+    "external_key": "COMP_OMEGA_3",
+    "name": "Omega-3 fatty acids",
+    "component_type": "nutrient",
+    "description": "Polyunsaturated fatty acids including ALA, EPA and DHA."
+  },
+  {
+    "external_key": "COMP_OMEGA_6",
+    "name": "Omega-6 fatty acids",
+    "component_type": "nutrient",
+    "description": "Polyunsaturated fatty acids including linoleic and arachidonic acids."
+  },
+  {
+    "external_key": "COMP_TRANS_FAT",
+    "name": "Trans fat",
+    "component_type": "nutrient",
+    "description": "Unsaturated fatty acids with trans double bonds, from partially hydrogenated oils or ruminant fats."
+  },
+  {
+    "external_key": "COMP_MEDIUM_CHAIN_FATTY_ACIDS",
+    "name": "Medium-chain fatty acids",
+    "component_type": "nutrient",
+    "description": "Fatty acids of intermediate chain length, found in coconut and milk fat."
+  },
+  {
+    "external_key": "COMP_ERUCIC_ACID",
+    "name": "Erucic acid",
+    "component_type": "nutrient",
+    "description": "Long-chain monounsaturated fatty acid found in mustard and rapeseed oils."
+  },
+  {
+    "external_key": "COMP_CHOLESTEROL",
+    "name": "Cholesterol",
+    "component_type": "nutrient",
+    "description": "Sterol found in animal-derived foods."
+  },
+  {
+    "external_key": "COMP_CHOLINE",
+    "name": "Choline",
+    "component_type": "nutrient",
+    "description": "Essential nutrient found in eggs, meat, fish, dairy foods and pulses."
+  },
+  {
+    "external_key": "COMP_FLAVONOIDS",
+    "name": "Flavonoids",
+    "component_type": "polyphenol",
+    "description": "Large family of plant polyphenols, including flavonols, flavanones and anthocyanins."
+  },
+  {
+    "external_key": "COMP_QUERCETIN",
+    "name": "Quercetin",
+    "component_type": "polyphenol",
+    "description": "Flavonol found in onions, apples, tea and other plant foods."
+  },
+  {
+    "external_key": "COMP_KAEMPFEROL",
+    "name": "Kaempferol",
+    "component_type": "polyphenol",
+    "description": "Flavonol found in leafy vegetables, tea and other plant foods."
+  },
+  {
+    "external_key": "COMP_CATECHINS",
+    "name": "Catechins",
+    "component_type": "polyphenol",
+    "description": "Flavan-3-ols found in tea, cocoa and some fruits."
+  },
+  {
+    "external_key": "COMP_EGCG",
+    "name": "Epigallocatechin gallate",
+    "component_type": "polyphenol",
+    "description": "A specific catechin that is prominent in green tea."
+  },
+  {
+    "external_key": "COMP_THEAFLAVINS",
+    "name": "Theaflavins",
+    "component_type": "polyphenol",
+    "description": "Polyphenols formed from catechins during tea oxidation."
+  },
+  {
+    "external_key": "COMP_PROANTHOCYANIDINS",
+    "name": "Proanthocyanidins",
+    "component_type": "polyphenol",
+    "description": "Polymers of flavan-3-ols, also called condensed tannins."
+  },
+  {
+    "external_key": "COMP_TANNINS",
+    "name": "Tannins",
+    "component_type": "polyphenol",
+    "description": "Astringent polyphenols found in tea, wine and some fruits and pulses."
+  },
+  {
+    "external_key": "COMP_ANTHOCYANINS",
+    "name": "Anthocyanins",
+    "component_type": "polyphenol",
+    "description": "Red, purple and blue flavonoid pigments found in fruits and vegetables."
+  },
+  {
+    "external_key": "COMP_ISOFLAVONES",
+    "name": "Isoflavones",
+    "component_type": "polyphenol",
+    "description": "Flavonoid subgroup found mainly in soy and in smaller amounts in other legumes."
+  },
+  {
+    "external_key": "COMP_NARINGIN",
+    "name": "Naringin",
+    "component_type": "polyphenol",
+    "description": "Bitter flavanone glycoside found notably in grapefruit and pomelo."
+  },
+  {
+    "external_key": "COMP_NARINGENIN",
+    "name": "Naringenin",
+    "component_type": "polyphenol",
+    "description": "Flavanone found in citrus fruits and tomatoes; the aglycone of naringin."
+  },
+  {
+    "external_key": "COMP_HESPERIDIN",
+    "name": "Hesperidin",
+    "component_type": "polyphenol",
+    "description": "Flavanone glycoside found in oranges, lemons and related citrus fruits."
+  },
+  {
+    "external_key": "COMP_RESVERATROL",
+    "name": "Resveratrol",
+    "component_type": "polyphenol",
+    "description": "Stilbene found in grape skin, red wine and peanuts."
+  },
+  {
+    "external_key": "COMP_CURCUMIN",
+    "name": "Curcumin",
+    "component_type": "polyphenol",
+    "description": "Principal yellow curcuminoid of turmeric."
+  },
+  {
+    "external_key": "COMP_CHLOROGENIC_ACIDS",
+    "name": "Chlorogenic acids",
+    "component_type": "polyphenol",
+    "description": "Phenolic acid esters found in coffee and many fruits and vegetables."
+  },
+  {
+    "external_key": "COMP_ELLAGIC_ACID",
+    "name": "Ellagic acid",
+    "component_type": "polyphenol",
+    "description": "Polyphenol found in pomegranate, Indian gooseberry and some other fruits."
+  },
+  {
+    "external_key": "COMP_ROSMARINIC_ACID",
+    "name": "Rosmarinic acid",
+    "component_type": "polyphenol",
+    "description": "Phenolic compound found in mint and related herbs."
+  },
+  {
+    "external_key": "COMP_PUNICALAGINS",
+    "name": "Punicalagins",
+    "component_type": "polyphenol",
+    "description": "Ellagitannins characteristic of pomegranate, especially its peel."
+  },
+  {
+    "external_key": "COMP_MANGIFERIN",
+    "name": "Mangiferin",
+    "component_type": "polyphenol",
+    "description": "Xanthone polyphenol found in mango."
+  },
+  {
+    "external_key": "COMP_GARCINOL",
+    "name": "Garcinol",
+    "component_type": "polyphenol",
+    "description": "Polyisoprenylated benzophenone found in kokum rind."
+  },
+  {
+    "external_key": "COMP_BETA_CAROTENE",
+    "name": "Beta-carotene",
+    "component_type": "bioactive",
+    "description": "Provitamin A carotenoid found in orange and dark green produce."
+  },
+  {
+    "external_key": "COMP_BETA_CRYPTOXANTHIN",
+    "name": "Beta-cryptoxanthin",
+    "component_type": "bioactive",
+    "description": "Provitamin A carotenoid found in papaya, oranges and other produce."
+  },
+  {
+    "external_key": "COMP_LYCOPENE",
+    "name": "Lycopene",
+    "component_type": "bioactive",
+    "description": "Red carotenoid found in tomato, watermelon, papaya and pink guava."
+  },
+  {
+    "external_key": "COMP_LUTEIN",
+    "name": "Lutein",
+    "component_type": "bioactive",
+    "description": "Carotenoid found in leafy green vegetables and egg yolk."
+  },
+  {
+    "external_key": "COMP_CROCINS",
+    "name": "Crocins",
+    "component_type": "bioactive",
+    "description": "Water-soluble carotenoid pigments of saffron."
+  },
+  {
+    "external_key": "COMP_BETALAINS",
+    "name": "Betalains",
+    "component_type": "bioactive",
+    "description": "Nitrogen-containing pigments found in beetroot and red amaranth."
+  },
+  {
+    "external_key": "COMP_FUROCOUMARINS",
+    "name": "Furocoumarins",
+    "component_type": "bioactive",
+    "description": "Group of plant compounds found in some citrus fruits and other plants."
+  },
+  {
+    "external_key": "COMP_BERGAMOTTIN",
+    "name": "Bergamottin",
+    "component_type": "bioactive",
+    "description": "A furocoumarin found in grapefruit and some related citrus fruits."
+  },
+  {
+    "external_key": "COMP_DIHYDROXYBERGAMOTTIN",
+    "name": "6',7'-Dihydroxybergamottin",
+    "component_type": "bioactive",
+    "description": "A furocoumarin derivative of bergamottin found in grapefruit and pomelo."
+  },
+  {
+    "external_key": "COMP_GLUCOSINOLATES",
+    "name": "Glucosinolates",
+    "component_type": "bioactive",
+    "description": "Sulfur-containing compounds found in cabbage, cauliflower, radish and mustard."
+  },
+  {
+    "external_key": "COMP_SULFORAPHANE",
+    "name": "Sulforaphane",
+    "component_type": "bioactive",
+    "description": "Isothiocyanate formed from a glucosinolate precursor in cruciferous vegetables."
+  },
+  {
+    "external_key": "COMP_ALLYL_ISOTHIOCYANATE",
+    "name": "Allyl isothiocyanate",
+    "component_type": "bioactive",
+    "description": "Pungent compound formed from a glucosinolate in mustard."
+  },
+  {
+    "external_key": "COMP_GOITROGENS",
+    "name": "Goitrogenic compounds",
+    "component_type": "bioactive",
+    "description": "Functional group of compounds that can affect thyroid iodine use or hormone production."
+  },
+  {
+    "external_key": "COMP_ALLICIN",
+    "name": "Allicin",
+    "component_type": "bioactive",
+    "description": "Sulfur compound formed when garlic is crushed or cut."
+  },
+  {
+    "external_key": "COMP_DIALLYL_SULFIDES",
+    "name": "Diallyl sulfides",
+    "component_type": "bioactive",
+    "description": "Organosulfur compounds derived mainly from garlic."
+  },
+  {
+    "external_key": "COMP_GINGEROLS",
+    "name": "Gingerols",
+    "component_type": "bioactive",
+    "description": "Pungent phenolic compounds of fresh ginger."
+  },
+  {
+    "external_key": "COMP_SAPONINS",
+    "name": "Saponins",
+    "component_type": "bioactive",
+    "description": "Surface-active plant glycosides found in pulses and some vegetables."
+  },
+  {
+    "external_key": "COMP_PHYTOSTEROLS",
+    "name": "Phytosterols",
+    "component_type": "bioactive",
+    "description": "Plant sterols found in vegetable oils, nuts, seeds and grains."
+  },
+  {
+    "external_key": "COMP_LECTINS",
+    "name": "Lectins",
+    "component_type": "bioactive",
+    "description": "Carbohydrate-binding proteins found in pulses and grains."
+  },
+  {
+    "external_key": "COMP_PROTEASE_INHIBITORS",
+    "name": "Protease inhibitors",
+    "component_type": "bioactive",
+    "description": "Substances that inhibit protein-digesting enzymes, found in pulses and other foods."
+  },
+  {
+    "external_key": "COMP_BROMELAIN",
+    "name": "Bromelain",
+    "component_type": "bioactive",
+    "description": "Protein-digesting enzyme mixture from pineapple."
+  },
+  {
+    "external_key": "COMP_PAPAIN",
+    "name": "Papain",
+    "component_type": "bioactive",
+    "description": "Protein-digesting enzyme from papaya latex, concentrated in unripe fruit."
+  },
+  {
+    "external_key": "COMP_ACTINIDIN",
+    "name": "Actinidin",
+    "component_type": "bioactive",
+    "description": "Protein-digesting enzyme found in kiwi."
+  },
+  {
+    "external_key": "COMP_COFFEE_DITERPENES",
+    "name": "Coffee diterpenes",
+    "component_type": "bioactive",
+    "description": "Cafestol and kahweol, oily compounds found in coffee."
+  },
+  {
+    "external_key": "COMP_CUCURBITACINS",
+    "name": "Cucurbitacins",
+    "component_type": "bioactive",
+    "description": "Bitter compounds found in some plants of the gourd family."
+  },
+  {
+    "external_key": "COMP_CANNABINOIDS",
+    "name": "Cannabinoids",
+    "component_type": "bioactive",
+    "description": "Compounds from cannabis, relevant to preparations containing bhang."
+  },
+  {
+    "external_key": "COMP_CAFFEINE",
+    "name": "Caffeine",
+    "component_type": "stimulant",
+    "description": "Methylxanthine stimulant found in coffee, tea, cocoa, cola and energy drinks."
+  },
+  {
+    "external_key": "COMP_THEOBROMINE",
+    "name": "Theobromine",
+    "component_type": "alkaloid",
+    "description": "Methylxanthine found mainly in cocoa and also in tea."
+  },
+  {
+    "external_key": "COMP_THEOPHYLLINE",
+    "name": "Theophylline",
+    "component_type": "alkaloid",
+    "description": "Methylxanthine present in small amounts in tea."
+  },
+  {
+    "external_key": "COMP_CAPSAICIN",
+    "name": "Capsaicin",
+    "component_type": "alkaloid",
+    "description": "Principal pungent capsaicinoid of chillies."
+  },
+  {
+    "external_key": "COMP_PIPERINE",
+    "name": "Piperine",
+    "component_type": "alkaloid",
+    "description": "Principal pungent alkaloid of black pepper."
+  },
+  {
+    "external_key": "COMP_GLYCOALKALOIDS",
+    "name": "Steroidal glycoalkaloids",
+    "component_type": "alkaloid",
+    "description": "Compounds such as solanine, chaconine and tomatine found in nightshade plants."
+  },
+  {
+    "external_key": "COMP_TRIGONELLINE",
+    "name": "Trigonelline",
+    "component_type": "alkaloid",
+    "description": "Alkaloid found in coffee and fenugreek."
+  },
+  {
+    "external_key": "COMP_SYNEPHRINE",
+    "name": "Synephrine",
+    "component_type": "alkaloid",
+    "description": "Naturally occurring amine alkaloid found in some citrus fruits."
+  },
+  {
+    "external_key": "COMP_CARBAZOLE_ALKALOIDS",
+    "name": "Carbazole alkaloids",
+    "component_type": "alkaloid",
+    "description": "Group of alkaloids found in curry leaves."
+  },
+  {
+    "external_key": "COMP_CITRIC_ACID",
+    "name": "Citric acid",
+    "component_type": "organic_compound",
+    "description": "Organic acid abundant in citrus fruits and used as a food acidulant."
+  },
+  {
+    "external_key": "COMP_MALIC_ACID",
+    "name": "Malic acid",
+    "component_type": "organic_compound",
+    "description": "Organic acid found in apples and many other fruits."
+  },
+  {
+    "external_key": "COMP_TARTARIC_ACID",
+    "name": "Tartaric acid",
+    "component_type": "organic_compound",
+    "description": "Organic acid found in grapes, tamarind and wine."
+  },
+  {
+    "external_key": "COMP_LACTIC_ACID",
+    "name": "Lactic acid",
+    "component_type": "organic_compound",
+    "description": "Organic acid produced during fermentation of curd and batters."
+  },
+  {
+    "external_key": "COMP_ACETIC_ACID",
+    "name": "Acetic acid",
+    "component_type": "organic_compound",
+    "description": "The main acid of vinegar, also produced in some fermentations."
+  },
+  {
+    "external_key": "COMP_HYDROXYCITRIC_ACID",
+    "name": "Hydroxycitric acid",
+    "component_type": "organic_compound",
+    "description": "Organic acid found in the rind of kokum and related Garcinia fruits."
+  },
+  {
+    "external_key": "COMP_OXALATES",
+    "name": "Oxalates",
+    "component_type": "organic_compound",
+    "description": "Oxalic acid and its salts, found in spinach, amaranth and other plant foods."
+  },
+  {
+    "external_key": "COMP_PHYTATES",
+    "name": "Phytates",
+    "component_type": "organic_compound",
+    "description": "Phytic acid and its salts, found in grains, pulses, nuts and seeds."
+  },
+  {
+    "external_key": "COMP_ETHANOL",
+    "name": "Alcohol (ethanol)",
+    "component_type": "organic_compound",
+    "description": "Alcohol produced by fermentation and present in alcoholic drinks."
+  },
+  {
+    "external_key": "COMP_TYRAMINE",
+    "name": "Tyramine",
+    "component_type": "organic_compound",
+    "description": "Biogenic amine that can occur in aged, fermented or stored foods."
+  },
+  {
+    "external_key": "COMP_HISTAMINE",
+    "name": "Histamine",
+    "component_type": "organic_compound",
+    "description": "Biogenic amine that can occur in fermented foods and improperly stored fish."
+  },
+  {
+    "external_key": "COMP_SEROTONIN",
+    "name": "Serotonin",
+    "component_type": "organic_compound",
+    "description": "Biogenic amine naturally present in banana, pineapple and some other plant foods."
+  },
+  {
+    "external_key": "COMP_DOPAMINE",
+    "name": "Dopamine",
+    "component_type": "organic_compound",
+    "description": "Biogenic amine naturally present in banana and some other plant foods."
+  },
+  {
+    "external_key": "COMP_PURINES",
+    "name": "Purines",
+    "component_type": "organic_compound",
+    "description": "Nitrogen-containing compounds present in meat, fish, pulses, beer and other foods."
+  },
+  {
+    "external_key": "COMP_BETAINE",
+    "name": "Betaine",
+    "component_type": "organic_compound",
+    "description": "Trimethylglycine, found in wheat, spinach and beetroot."
+  },
+  {
+    "external_key": "COMP_TAURINE",
+    "name": "Taurine",
+    "component_type": "organic_compound",
+    "description": "Amino sulfonic acid found in animal foods and added to some energy drinks."
+  },
+  {
+    "external_key": "COMP_L_THEANINE",
+    "name": "L-theanine",
+    "component_type": "organic_compound",
+    "description": "Non-protein amino acid characteristic of tea leaves."
+  },
+  {
+    "external_key": "COMP_HYPOGLYCIN_A",
+    "name": "Hypoglycin A",
+    "component_type": "organic_compound",
+    "description": "Naturally occurring non-protein amino acid found in lychee and ackee."
+  },
+  {
+    "external_key": "COMP_CYANOGENIC_GLYCOSIDES",
+    "name": "Cyanogenic glycosides",
+    "component_type": "organic_compound",
+    "description": "Plant compounds capable of releasing hydrogen cyanide, found in cassava and some seeds."
+  },
+  {
+    "external_key": "COMP_SORBITOL",
+    "name": "Sorbitol",
+    "component_type": "organic_compound",
+    "description": "Sugar alcohol found in some fruits and used as a sweetener."
+  },
+  {
+    "external_key": "COMP_COUMARIN",
+    "name": "Coumarin",
+    "component_type": "organic_compound",
+    "description": "Aromatic compound found notably in cassia cinnamon; distinct from furocoumarins."
+  },
+  {
+    "external_key": "COMP_EUGENOL",
+    "name": "Eugenol",
+    "component_type": "organic_compound",
+    "description": "Aromatic compound found in cloves and some other spices."
+  },
+  {
+    "external_key": "COMP_CINNAMALDEHYDE",
+    "name": "Cinnamaldehyde",
+    "component_type": "organic_compound",
+    "description": "Principal aroma compound of cinnamon."
+  },
+  {
+    "external_key": "COMP_ANETHOLE",
+    "name": "Anethole",
+    "component_type": "organic_compound",
+    "description": "Aromatic compound found in fennel and anise."
+  },
+  {
+    "external_key": "COMP_NITRATE",
+    "name": "Dietary nitrate",
+    "component_type": "other",
+    "description": "Nitrate present in leafy vegetables, beetroot, water and some preserved foods."
+  },
+  {
+    "external_key": "COMP_GLUTAMATES",
+    "name": "Glutamates",
+    "component_type": "other",
+    "description": "Free glutamic acid and its salts, naturally present or added as flavour enhancers."
+  },
+  {
+    "external_key": "COMP_SODIUM_BICARBONATE",
+    "name": "Sodium bicarbonate",
+    "component_type": "other",
+    "description": "Alkaline salt used as a leavening agent."
+  },
+  {
+    "external_key": "COMP_PHOSPHORIC_ACID",
+    "name": "Phosphoric acid",
+    "component_type": "other",
+    "description": "Inorganic acid used as an acidity regulator, particularly in colas."
+  },
+  {
+    "external_key": "COMP_SULFITES",
+    "name": "Sulfites",
+    "component_type": "other",
+    "description": "Sulfur-based preservatives and fermentation by-products found in wine and some processed foods."
+  },
+  {
+    "external_key": "COMP_BENZOATES",
+    "name": "Benzoates",
+    "component_type": "other",
+    "description": "Benzoic acid and its salts, used as preservatives and naturally present in some foods."
+  },
+  {
+    "external_key": "COMP_ASPARTAME",
+    "name": "Aspartame",
+    "component_type": "other",
+    "description": "Low-energy sweetener containing phenylalanine."
+  },
+  {
+    "external_key": "COMP_SUCRALOSE",
+    "name": "Sucralose",
+    "component_type": "other",
+    "description": "Low-energy sweetener made by chlorinating sucrose."
+  },
+  {
+    "external_key": "COMP_ACESULFAME_K",
+    "name": "Acesulfame potassium",
+    "component_type": "other",
+    "description": "Low-energy sweetener used in some drinks and processed foods."
+  },
+  {
+    "external_key": "COMP_LIVE_CULTURES",
+    "name": "Live microbial cultures",
+    "component_type": "other",
+    "description": "Viable fermentation microorganisms that may be present in curd and related foods."
+  }
+]

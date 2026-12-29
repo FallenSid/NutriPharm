@@ -54,8 +54,12 @@ class CatalogService:
                 score, matched_brand = 1, brand_start
             elif normalized in generic:
                 score, matched_brand = 2, None
+            elif normalized in (medicine.name or "").casefold():
+                score, matched_brand = 2, None
             elif any(normalized in ingredient.casefold() for ingredient in medicine.active_ingredients):
                 score, matched_brand = 3, None
+            elif any(normalized in alias.casefold() for alias in medicine.aliases):
+                score, matched_brand = 4, None
             else:
                 score, matched_brand = 4, brand_any
             scored.append((score, generic, MedicineSearchMatch(medicine, matched_brand)))

@@ -1,0 +1,3303 @@
+[
+  {
+    "external_key": "FOOD_CHAPATI",
+    "name": "Chapati",
+    "category": "everyday_meal",
+    "description": "Unleavened whole wheat flatbread cooked on a griddle.",
+    "aliases": [
+      "Roti",
+      "Phulka",
+      "Chapatti"
+    ],
+    "typical_ingredients": [
+      "Whole wheat flour",
+      "Water"
+    ],
+    "variation_notes": "Salt, oil or ghee may be added. Thickness and puffing method vary.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_PLAIN_PARATHA",
+    "name": "Plain Paratha",
+    "category": "everyday_meal",
+    "description": "Layered flatbread pan-cooked with fat.",
+    "aliases": [
+      "Parantha",
+      "Parotha"
+    ],
+    "typical_ingredients": [
+      "Whole wheat flour",
+      "Water",
+      "Ghee or vegetable oil"
+    ],
+    "variation_notes": "Shape, layering and type of fat vary. The layered maida parotta of South India differs considerably.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_ALOO_PARATHA",
+    "name": "Aloo Paratha",
+    "category": "everyday_meal",
+    "description": "Flatbread stuffed with spiced mashed potato.",
+    "aliases": [
+      "Potato Paratha",
+      "Aloo Parantha"
+    ],
+    "typical_ingredients": [
+      "Whole wheat flour",
+      "Potato",
+      "Spices",
+      "Salt",
+      "Ghee or vegetable oil"
+    ],
+    "variation_notes": "Onion, green chilli or coriander leaves are added in some households.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_PURI",
+    "name": "Puri",
+    "category": "everyday_meal",
+    "description": "Deep-fried puffed flatbread.",
+    "aliases": [
+      "Poori"
+    ],
+    "typical_ingredients": [
+      "Whole wheat flour",
+      "Water",
+      "Vegetable oil"
+    ],
+    "variation_notes": "Semolina, salt or spices may be added. Bengali luchi is usually made with refined flour.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_NAAN",
+    "name": "Naan",
+    "category": "everyday_meal",
+    "description": "Leavened flatbread usually baked in a tandoor.",
+    "aliases": [
+      "Nan"
+    ],
+    "typical_ingredients": [
+      "Refined wheat flour",
+      "Water",
+      "Leavening agent",
+      "Salt"
+    ],
+    "variation_notes": "Curd, milk, butter or garlic are used in some recipes.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_JOWAR_ROTI",
+    "name": "Jowar Roti",
+    "category": "everyday_meal",
+    "description": "Flatbread made from sorghum flour.",
+    "aliases": [
+      "Jowar Bhakri",
+      "Sorghum Roti",
+      "Jolada Rotti"
+    ],
+    "typical_ingredients": [
+      "Sorghum flour",
+      "Water"
+    ],
+    "variation_notes": "Salt may be added. Can be soft or crisp depending on region.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_BAJRA_ROTI",
+    "name": "Bajra Roti",
+    "category": "everyday_meal",
+    "description": "Flatbread made from pearl millet flour.",
+    "aliases": [
+      "Bajre ki Roti",
+      "Bajra Bhakri",
+      "Pearl Millet Roti"
+    ],
+    "typical_ingredients": [
+      "Pearl millet flour",
+      "Water"
+    ],
+    "variation_notes": "Often served with ghee or jaggery, which are accompaniments rather than core ingredients.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_STEAMED_RICE",
+    "name": "Steamed Rice",
+    "category": "everyday_meal",
+    "description": "Plain cooked rice.",
+    "aliases": [
+      "Chawal",
+      "Bhaat",
+      "Plain Rice"
+    ],
+    "typical_ingredients": [
+      "Rice",
+      "Water"
+    ],
+    "variation_notes": "Raw, parboiled, brown or basmati rice may be used.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_JEERA_RICE",
+    "name": "Jeera Rice",
+    "category": "everyday_meal",
+    "description": "Rice tempered with cumin.",
+    "aliases": [
+      "Cumin Rice",
+      "Zeera Rice"
+    ],
+    "typical_ingredients": [
+      "Rice",
+      "Cumin seeds",
+      "Ghee or vegetable oil",
+      "Salt"
+    ],
+    "variation_notes": "Whole spices or coriander leaves may be added.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_VEGETABLE_PULAO",
+    "name": "Vegetable Pulao",
+    "category": "everyday_meal",
+    "description": "Rice cooked with vegetables and mild spices.",
+    "aliases": [
+      "Veg Pulao",
+      "Veg Pulav",
+      "Vegetable Pilaf"
+    ],
+    "typical_ingredients": [
+      "Rice",
+      "Mixed vegetables",
+      "Whole spices",
+      "Ghee or vegetable oil",
+      "Salt"
+    ],
+    "variation_notes": "Vegetables and spice blend vary. Onion and garlic are not universal.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_KHICHDI",
+    "name": "Khichdi",
+    "category": "everyday_meal",
+    "description": "Soft dish of rice and lentils cooked together.",
+    "aliases": [
+      "Khichri",
+      "Khichuri",
+      "Kitchari"
+    ],
+    "typical_ingredients": [
+      "Rice",
+      "Lentils",
+      "Turmeric",
+      "Salt",
+      "Water"
+    ],
+    "variation_notes": "Moong dal is common. Vegetables, ghee and tempering vary; millet versions exist.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_CURD_RICE",
+    "name": "Curd Rice",
+    "category": "everyday_meal",
+    "description": "Cooked rice mixed with curd.",
+    "aliases": [
+      "Thayir Sadam",
+      "Dahi Chawal",
+      "Daddojanam"
+    ],
+    "typical_ingredients": [
+      "Rice",
+      "Curd",
+      "Salt"
+    ],
+    "variation_notes": "South Indian versions often add a tempering of mustard seeds and curry leaves.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_TOOR_DAL",
+    "name": "Toor Dal",
+    "category": "everyday_meal",
+    "description": "Cooked split pigeon pea preparation.",
+    "aliases": [
+      "Arhar Dal",
+      "Tuvar Dal",
+      "Pigeon Pea Dal"
+    ],
+    "typical_ingredients": [
+      "Split pigeon peas",
+      "Turmeric",
+      "Salt",
+      "Water"
+    ],
+    "variation_notes": "Tempering may include cumin, garlic, onion or tomato. Gujarati versions are often slightly sweet.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_MOONG_DAL",
+    "name": "Moong Dal",
+    "category": "everyday_meal",
+    "description": "Cooked split green gram preparation.",
+    "aliases": [
+      "Mung Dal",
+      "Green Gram Dal"
+    ],
+    "typical_ingredients": [
+      "Split green gram",
+      "Turmeric",
+      "Salt",
+      "Water"
+    ],
+    "variation_notes": "Husked or unhusked dal may be used, with varying temperings.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_MASOOR_DAL",
+    "name": "Masoor Dal",
+    "category": "everyday_meal",
+    "description": "Cooked red lentil preparation.",
+    "aliases": [
+      "Red Lentil Dal",
+      "Musur Dal"
+    ],
+    "typical_ingredients": [
+      "Red lentils",
+      "Turmeric",
+      "Salt",
+      "Water"
+    ],
+    "variation_notes": "Bengali versions may use nigella seeds; other temperings are common elsewhere.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_RAJMA_CURRY",
+    "name": "Rajma Curry",
+    "category": "everyday_meal",
+    "description": "Kidney beans cooked in a spiced gravy.",
+    "aliases": [
+      "Rajma",
+      "Rajma Masala"
+    ],
+    "typical_ingredients": [
+      "Kidney beans",
+      "Onion",
+      "Tomato",
+      "Spices",
+      "Vegetable oil",
+      "Salt"
+    ],
+    "variation_notes": "Some regional or household versions omit onion and garlic.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_CHANA_MASALA",
+    "name": "Chana Masala",
+    "category": "everyday_meal",
+    "description": "Chickpeas cooked with spices.",
+    "aliases": [
+      "Chole",
+      "Chickpea Curry"
+    ],
+    "typical_ingredients": [
+      "Chickpeas",
+      "Onion",
+      "Tomato",
+      "Spices",
+      "Vegetable oil",
+      "Salt"
+    ],
+    "variation_notes": "Dried mango powder, pomegranate seed powder or tea may be used for flavour or colour.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_MIXED_VEGETABLE_CURRY",
+    "name": "Mixed Vegetable Curry",
+    "category": "everyday_meal",
+    "description": "Assorted vegetables cooked with spices.",
+    "aliases": [
+      "Mix Veg",
+      "Mixed Sabzi"
+    ],
+    "typical_ingredients": [
+      "Mixed vegetables",
+      "Spices",
+      "Vegetable oil",
+      "Salt"
+    ],
+    "variation_notes": "Can be dry or gravy based. Vegetables vary by season.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_ALOO_GOBI",
+    "name": "Aloo Gobi",
+    "category": "everyday_meal",
+    "description": "Spiced potato and cauliflower dish.",
+    "aliases": [
+      "Alu Gobhi",
+      "Potato Cauliflower Sabzi"
+    ],
+    "typical_ingredients": [
+      "Potato",
+      "Cauliflower",
+      "Turmeric",
+      "Spices",
+      "Vegetable oil",
+      "Salt"
+    ],
+    "variation_notes": "Onion, tomato and ginger are used in some recipes.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_PALAK_PANEER",
+    "name": "Palak Paneer",
+    "category": "everyday_meal",
+    "description": "Paneer in a spinach gravy.",
+    "aliases": [
+      "Spinach Paneer"
+    ],
+    "typical_ingredients": [
+      "Spinach",
+      "Paneer",
+      "Spices",
+      "Vegetable oil",
+      "Salt"
+    ],
+    "variation_notes": "Cream, onion, tomato and garlic vary by recipe.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_BHINDI_MASALA",
+    "name": "Bhindi Masala",
+    "category": "everyday_meal",
+    "description": "Spiced stir-fried okra.",
+    "aliases": [
+      "Bhindi Sabzi",
+      "Okra Fry"
+    ],
+    "typical_ingredients": [
+      "Okra",
+      "Spices",
+      "Vegetable oil",
+      "Salt"
+    ],
+    "variation_notes": "Onion, tomato or dried mango powder may be added.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_DALIYA",
+    "name": "Daliya",
+    "category": "everyday_meal",
+    "description": "Porridge or savoury dish made from broken wheat.",
+    "aliases": [
+      "Dalia",
+      "Broken Wheat Porridge",
+      "Lapsi Rava Porridge"
+    ],
+    "typical_ingredients": [
+      "Broken wheat",
+      "Water"
+    ],
+    "variation_notes": "Sweet versions use milk and sugar or jaggery; savoury versions use vegetables and salt.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_OATMEAL_PORRIDGE",
+    "name": "Oatmeal Porridge",
+    "category": "everyday_meal",
+    "description": "Oats cooked in water or milk.",
+    "aliases": [
+      "Oats Porridge",
+      "Porridge Oats"
+    ],
+    "typical_ingredients": [
+      "Oats",
+      "Water or milk"
+    ],
+    "variation_notes": "May be sweet or savoury, with fruit, nuts or vegetables.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_BREAD",
+    "name": "Bread",
+    "category": "everyday_meal",
+    "description": "Sliced leavened loaf.",
+    "aliases": [
+      "Sliced Bread",
+      "Double Roti"
+    ],
+    "typical_ingredients": [
+      "Wheat flour",
+      "Water",
+      "Yeast",
+      "Salt"
+    ],
+    "variation_notes": "White, brown, whole wheat and multigrain types differ in flour and additives.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_BOILED_EGG",
+    "name": "Boiled Egg",
+    "category": "everyday_meal",
+    "description": "Egg cooked in its shell in water.",
+    "aliases": [
+      "Ubla Anda",
+      "Hard Boiled Egg"
+    ],
+    "typical_ingredients": [
+      "Egg"
+    ],
+    "variation_notes": "Soft or hard boiled. Salt and pepper are optional.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_OMELETTE",
+    "name": "Omelette",
+    "category": "everyday_meal",
+    "description": "Beaten egg cooked in a pan.",
+    "aliases": [
+      "Omelet",
+      "Amlet",
+      "Masala Omelette"
+    ],
+    "typical_ingredients": [
+      "Egg",
+      "Salt",
+      "Vegetable oil or butter"
+    ],
+    "variation_notes": "Masala versions include onion, chilli, tomato or coriander leaves.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_CHICKEN_CURRY",
+    "name": "Chicken Curry",
+    "category": "everyday_meal",
+    "description": "Chicken cooked in a spiced gravy.",
+    "aliases": [
+      "Murgh Curry",
+      "Kozhi Curry"
+    ],
+    "typical_ingredients": [
+      "Chicken",
+      "Onion",
+      "Spices",
+      "Vegetable oil",
+      "Salt"
+    ],
+    "variation_notes": "Gravy may use tomato, curd or coconut depending on region.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_FISH_CURRY",
+    "name": "Fish Curry",
+    "category": "everyday_meal",
+    "description": "Fish cooked in a spiced gravy.",
+    "aliases": [
+      "Machli Curry",
+      "Meen Curry"
+    ],
+    "typical_ingredients": [
+      "Fish",
+      "Spices",
+      "Vegetable oil",
+      "Salt"
+    ],
+    "variation_notes": "Fish species and souring agent (tamarind, kokum, tomato) vary widely.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_MUTTON_CURRY",
+    "name": "Mutton Curry",
+    "category": "everyday_meal",
+    "description": "Goat or sheep meat cooked in a spiced gravy.",
+    "aliases": [
+      "Gosht Curry"
+    ],
+    "typical_ingredients": [
+      "Goat or sheep meat",
+      "Onion",
+      "Spices",
+      "Vegetable oil",
+      "Salt"
+    ],
+    "variation_notes": "In India mutton often means goat meat. Gravy bases vary.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_SPROUT_SALAD",
+    "name": "Sprout Salad",
+    "category": "everyday_meal",
+    "description": "Salad of sprouted pulses.",
+    "aliases": [
+      "Sprouts Chaat",
+      "Ankurit Salad"
+    ],
+    "typical_ingredients": [
+      "Sprouted pulses",
+      "Salt"
+    ],
+    "variation_notes": "Sprouts may be raw or steamed. Onion, tomato and lemon juice are common additions.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_BANANA",
+    "name": "Banana",
+    "category": "fruit",
+    "description": "Ripe banana fruit.",
+    "aliases": [
+      "Kela",
+      "Vazhaipazham"
+    ],
+    "typical_ingredients": [
+      "Banana"
+    ],
+    "variation_notes": "Many local varieties differ in size and sweetness.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_MANGO",
+    "name": "Mango",
+    "category": "fruit",
+    "description": "Seasonal tropical stone fruit.",
+    "aliases": [
+      "Aam",
+      "Mambazham"
+    ],
+    "typical_ingredients": [
+      "Mango"
+    ],
+    "variation_notes": "Varieties include Alphonso, Dasheri and Langra. Raw mango is used differently.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_APPLE",
+    "name": "Apple",
+    "category": "fruit",
+    "description": "Crisp pome fruit.",
+    "aliases": [
+      "Seb",
+      "Safarchand"
+    ],
+    "typical_ingredients": [
+      "Apple"
+    ],
+    "variation_notes": "Domestic and imported varieties are sold.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_GUAVA",
+    "name": "Guava",
+    "category": "fruit",
+    "description": "Tropical fruit with many small seeds.",
+    "aliases": [
+      "Amrud",
+      "Peru"
+    ],
+    "typical_ingredients": [
+      "Guava"
+    ],
+    "variation_notes": "White and pink fleshed varieties.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_PAPAYA",
+    "name": "Papaya",
+    "category": "fruit",
+    "description": "Ripe orange-fleshed tropical fruit.",
+    "aliases": [
+      "Papita"
+    ],
+    "typical_ingredients": [
+      "Papaya"
+    ],
+    "variation_notes": "Raw papaya is also cooked as a vegetable.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_ORANGE",
+    "name": "Orange",
+    "category": "fruit",
+    "description": "Citrus fruit eaten in segments.",
+    "aliases": [
+      "Santra",
+      "Narangi"
+    ],
+    "typical_ingredients": [
+      "Orange"
+    ],
+    "variation_notes": "Indian oranges are often mandarin types, such as Nagpur orange.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_SWEET_LIME",
+    "name": "Sweet Lime",
+    "category": "fruit",
+    "description": "Mild, sweet citrus fruit.",
+    "aliases": [
+      "Mosambi",
+      "Musambi",
+      "Sathukudi"
+    ],
+    "typical_ingredients": [
+      "Sweet lime"
+    ],
+    "variation_notes": "Skin colour ranges from green to yellow.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_LEMON",
+    "name": "Lemon",
+    "category": "fruit",
+    "description": "Sour yellow citrus fruit.",
+    "aliases": [
+      "Yellow Lemon"
+    ],
+    "typical_ingredients": [
+      "Lemon"
+    ],
+    "variation_notes": "In everyday speech, lemon and lime are often used interchangeably.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_LIME",
+    "name": "Lime",
+    "category": "fruit",
+    "description": "Small sour citrus fruit widely used in Indian cooking.",
+    "aliases": [
+      "Nimbu",
+      "Kagzi Nimbu",
+      "Elumichai"
+    ],
+    "typical_ingredients": [
+      "Lime"
+    ],
+    "variation_notes": "Used mainly as juice or in pickles.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_GRAPEFRUIT",
+    "name": "Grapefruit",
+    "category": "fruit",
+    "description": "Large, tart-sweet citrus fruit.",
+    "aliases": [
+      "Grape Fruit"
+    ],
+    "typical_ingredients": [
+      "Grapefruit"
+    ],
+    "variation_notes": "Pink, red and white types. Distinct from pomelo.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_POMELO",
+    "name": "Pomelo",
+    "category": "fruit",
+    "description": "Very large thick-skinned citrus fruit.",
+    "aliases": [
+      "Chakotra",
+      "Pummelo",
+      "Batabi Lebu"
+    ],
+    "typical_ingredients": [
+      "Pomelo"
+    ],
+    "variation_notes": "Flesh may be white or pink. Local names are sometimes also applied to grapefruit.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_GRAPES",
+    "name": "Grapes",
+    "category": "fruit",
+    "description": "Small berries eaten fresh.",
+    "aliases": [
+      "Angoor",
+      "Draksh"
+    ],
+    "typical_ingredients": [
+      "Grapes"
+    ],
+    "variation_notes": "Green, black and red varieties, seeded or seedless.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_POMEGRANATE",
+    "name": "Pomegranate",
+    "category": "fruit",
+    "description": "Fruit with juicy seed arils.",
+    "aliases": [
+      "Anar",
+      "Dalimb"
+    ],
+    "typical_ingredients": [
+      "Pomegranate"
+    ],
+    "variation_notes": "Seed softness and colour vary.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_WATERMELON",
+    "name": "Watermelon",
+    "category": "fruit",
+    "description": "Large juicy summer fruit.",
+    "aliases": [
+      "Tarbooz",
+      "Kalingad"
+    ],
+    "typical_ingredients": [
+      "Watermelon"
+    ],
+    "variation_notes": "Flesh colour and seed content vary.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_MUSKMELON",
+    "name": "Muskmelon",
+    "category": "fruit",
+    "description": "Aromatic summer melon.",
+    "aliases": [
+      "Kharbuja",
+      "Cantaloupe"
+    ],
+    "typical_ingredients": [
+      "Muskmelon"
+    ],
+    "variation_notes": "Indian types differ in rind and flesh from Western cantaloupe.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_PINEAPPLE",
+    "name": "Pineapple",
+    "category": "fruit",
+    "description": "Tangy tropical fruit.",
+    "aliases": [
+      "Ananas"
+    ],
+    "typical_ingredients": [
+      "Pineapple"
+    ],
+    "variation_notes": "Eaten fresh or canned.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_SAPOTA",
+    "name": "Sapota",
+    "category": "fruit",
+    "description": "Sweet brown-skinned fruit.",
+    "aliases": [
+      "Chikoo",
+      "Chiku",
+      "Sapodilla"
+    ],
+    "typical_ingredients": [
+      "Sapota"
+    ],
+    "variation_notes": "Size and texture vary by variety.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_CUSTARD_APPLE",
+    "name": "Custard Apple",
+    "category": "fruit",
+    "description": "Soft sweet fruit with segmented pulp.",
+    "aliases": [
+      "Sitaphal",
+      "Sharifa",
+      "Sugar Apple"
+    ],
+    "typical_ingredients": [
+      "Custard apple"
+    ],
+    "variation_notes": "Sitaphal refers to pumpkin in some areas.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_JACKFRUIT",
+    "name": "Jackfruit",
+    "category": "fruit",
+    "description": "Large tropical fruit with sweet bulbs when ripe.",
+    "aliases": [
+      "Kathal",
+      "Phanas",
+      "Chakka"
+    ],
+    "typical_ingredients": [
+      "Jackfruit"
+    ],
+    "variation_notes": "Unripe jackfruit is commonly cooked as a vegetable.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_LYCHEE",
+    "name": "Lychee",
+    "category": "fruit",
+    "description": "Small juicy summer fruit.",
+    "aliases": [
+      "Litchi",
+      "Lichi"
+    ],
+    "typical_ingredients": [
+      "Lychee"
+    ],
+    "variation_notes": "Eaten fresh or canned.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_JAMUN",
+    "name": "Jamun",
+    "category": "fruit",
+    "description": "Dark purple astringent-sweet fruit.",
+    "aliases": [
+      "Java Plum",
+      "Indian Blackberry",
+      "Jambhul"
+    ],
+    "typical_ingredients": [
+      "Jamun"
+    ],
+    "variation_notes": "Size and astringency vary.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_INDIAN_GOOSEBERRY",
+    "name": "Indian Gooseberry",
+    "category": "fruit",
+    "description": "Sour green fruit.",
+    "aliases": [
+      "Amla",
+      "Nellikai",
+      "Avla"
+    ],
+    "typical_ingredients": [
+      "Indian gooseberry"
+    ],
+    "variation_notes": "Eaten raw, pickled, candied or juiced.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_INDIAN_JUJUBE",
+    "name": "Indian Jujube",
+    "category": "fruit",
+    "description": "Small sweet-sour stone fruit.",
+    "aliases": [
+      "Ber",
+      "Bor",
+      "Elandhai"
+    ],
+    "typical_ingredients": [
+      "Indian jujube"
+    ],
+    "variation_notes": "Wild and cultivated types differ in size.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_PEAR",
+    "name": "Pear",
+    "category": "fruit",
+    "description": "Juicy pome fruit.",
+    "aliases": [
+      "Nashpati",
+      "Babugosha"
+    ],
+    "typical_ingredients": [
+      "Pear"
+    ],
+    "variation_notes": "Firm and soft varieties.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_KIWI",
+    "name": "Kiwi",
+    "category": "fruit",
+    "description": "Brown-skinned fruit with green or gold flesh.",
+    "aliases": [
+      "Kiwifruit",
+      "Chinese Gooseberry"
+    ],
+    "typical_ingredients": [
+      "Kiwi"
+    ],
+    "variation_notes": "Commonly imported, with some domestic cultivation.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_DATES",
+    "name": "Dates",
+    "category": "fruit",
+    "description": "Sweet fruit of the date palm.",
+    "aliases": [
+      "Khajur",
+      "Khajoor"
+    ],
+    "typical_ingredients": [
+      "Dates"
+    ],
+    "variation_notes": "Sold fresh or dried. Dry dates are called chhuara.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_FIG",
+    "name": "Fig",
+    "category": "fruit",
+    "description": "Soft fruit with many tiny seeds.",
+    "aliases": [
+      "Anjeer"
+    ],
+    "typical_ingredients": [
+      "Fig"
+    ],
+    "variation_notes": "Eaten fresh or dried.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_COCONUT",
+    "name": "Coconut",
+    "category": "fruit",
+    "description": "Coconut kernel eaten fresh or used in cooking.",
+    "aliases": [
+      "Nariyal",
+      "Thengai"
+    ],
+    "typical_ingredients": [
+      "Coconut"
+    ],
+    "variation_notes": "Tender, mature and dried forms differ. Coconut water is listed separately.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_POTATO",
+    "name": "Potato",
+    "category": "vegetable",
+    "description": "Starchy tuber.",
+    "aliases": [
+      "Aloo",
+      "Batata"
+    ],
+    "typical_ingredients": [
+      "Potato"
+    ],
+    "variation_notes": "Used boiled, fried or in curries.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_ONION",
+    "name": "Onion",
+    "category": "vegetable",
+    "description": "Pungent bulb vegetable.",
+    "aliases": [
+      "Pyaz",
+      "Kanda",
+      "Vengayam"
+    ],
+    "typical_ingredients": [
+      "Onion"
+    ],
+    "variation_notes": "Red, white and small shallot types.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_TOMATO",
+    "name": "Tomato",
+    "category": "vegetable",
+    "description": "Juicy fruit used as a vegetable.",
+    "aliases": [
+      "Tamatar",
+      "Thakkali"
+    ],
+    "typical_ingredients": [
+      "Tomato"
+    ],
+    "variation_notes": "Local and hybrid types differ in sourness.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_BRINJAL",
+    "name": "Brinjal",
+    "category": "vegetable",
+    "description": "Glossy vegetable with soft flesh.",
+    "aliases": [
+      "Eggplant",
+      "Baingan",
+      "Aubergine",
+      "Vangi"
+    ],
+    "typical_ingredients": [
+      "Brinjal"
+    ],
+    "variation_notes": "Many shapes and colours.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_OKRA",
+    "name": "Okra",
+    "category": "vegetable",
+    "description": "Green seed pod.",
+    "aliases": [
+      "Bhindi",
+      "Lady's Finger",
+      "Vendakkai"
+    ],
+    "typical_ingredients": [
+      "Okra"
+    ],
+    "variation_notes": "Fried, sautéed or added to gravies.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_CAULIFLOWER",
+    "name": "Cauliflower",
+    "category": "vegetable",
+    "description": "Vegetable with a compact flower head.",
+    "aliases": [
+      "Phool Gobi",
+      "Gobhi"
+    ],
+    "typical_ingredients": [
+      "Cauliflower"
+    ],
+    "variation_notes": "Seasonal size and texture vary.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_CABBAGE",
+    "name": "Cabbage",
+    "category": "vegetable",
+    "description": "Leafy head vegetable.",
+    "aliases": [
+      "Patta Gobi",
+      "Bandh Gobi"
+    ],
+    "typical_ingredients": [
+      "Cabbage"
+    ],
+    "variation_notes": "Eaten raw or cooked.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_CARROT",
+    "name": "Carrot",
+    "category": "vegetable",
+    "description": "Sweet root vegetable.",
+    "aliases": [
+      "Gajar"
+    ],
+    "typical_ingredients": [
+      "Carrot"
+    ],
+    "variation_notes": "Red and orange types.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_RADISH",
+    "name": "Radish",
+    "category": "vegetable",
+    "description": "Pungent root vegetable.",
+    "aliases": [
+      "Mooli",
+      "Mullangi"
+    ],
+    "typical_ingredients": [
+      "Radish"
+    ],
+    "variation_notes": "White and red types. Leaves are also cooked.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_BEETROOT",
+    "name": "Beetroot",
+    "category": "vegetable",
+    "description": "Deep red root vegetable.",
+    "aliases": [
+      "Chukandar",
+      "Beet"
+    ],
+    "typical_ingredients": [
+      "Beetroot"
+    ],
+    "variation_notes": "Used raw, cooked or juiced.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_SWEET_POTATO",
+    "name": "Sweet Potato",
+    "category": "vegetable",
+    "description": "Sweet starchy root.",
+    "aliases": [
+      "Shakarkand",
+      "Ratalu Sweet Potato"
+    ],
+    "typical_ingredients": [
+      "Sweet potato"
+    ],
+    "variation_notes": "Skin and flesh colour vary.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_TARO_ROOT",
+    "name": "Taro Root",
+    "category": "vegetable",
+    "description": "Starchy corm that is eaten cooked.",
+    "aliases": [
+      "Arbi",
+      "Colocasia",
+      "Seppankizhangu"
+    ],
+    "typical_ingredients": [
+      "Taro root"
+    ],
+    "variation_notes": "The leaves are used in separate preparations.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_ELEPHANT_FOOT_YAM",
+    "name": "Elephant Foot Yam",
+    "category": "vegetable",
+    "description": "Large starchy corm.",
+    "aliases": [
+      "Suran",
+      "Jimikand",
+      "Senai Kizhangu"
+    ],
+    "typical_ingredients": [
+      "Elephant foot yam"
+    ],
+    "variation_notes": "Often cooked with a souring agent.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_SPINACH",
+    "name": "Spinach",
+    "category": "vegetable",
+    "description": "Tender green leafy vegetable.",
+    "aliases": [
+      "Palak"
+    ],
+    "typical_ingredients": [
+      "Spinach"
+    ],
+    "variation_notes": "Indian palak often differs botanically from Western spinach.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_FENUGREEK_LEAVES",
+    "name": "Fenugreek Leaves",
+    "category": "vegetable",
+    "description": "Slightly bitter greens.",
+    "aliases": [
+      "Methi",
+      "Methi Leaves"
+    ],
+    "typical_ingredients": [
+      "Fenugreek leaves"
+    ],
+    "variation_notes": "Used fresh or dried as kasuri methi.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_AMARANTH_LEAVES",
+    "name": "Amaranth Leaves",
+    "category": "vegetable",
+    "description": "Leafy greens of the amaranth plant.",
+    "aliases": [
+      "Chaulai",
+      "Thotakura",
+      "Lal Saag"
+    ],
+    "typical_ingredients": [
+      "Amaranth leaves"
+    ],
+    "variation_notes": "Green and red types.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_MUSTARD_GREENS",
+    "name": "Mustard Greens",
+    "category": "vegetable",
+    "description": "Peppery leaves of the mustard plant.",
+    "aliases": [
+      "Sarson Leaves",
+      "Rai Leaves"
+    ],
+    "typical_ingredients": [
+      "Mustard greens"
+    ],
+    "variation_notes": "Mainly a winter vegetable.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_CORIANDER_LEAVES",
+    "name": "Coriander Leaves",
+    "category": "vegetable",
+    "description": "Aromatic herb used in cooking and garnishing.",
+    "aliases": [
+      "Dhania Patta",
+      "Cilantro",
+      "Kothimbir"
+    ],
+    "typical_ingredients": [
+      "Coriander leaves"
+    ],
+    "variation_notes": "Used as garnish or in chutney.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_MINT_LEAVES",
+    "name": "Mint Leaves",
+    "category": "vegetable",
+    "description": "Aromatic herb.",
+    "aliases": [
+      "Pudina"
+    ],
+    "typical_ingredients": [
+      "Mint leaves"
+    ],
+    "variation_notes": "Used in chutneys, drinks and rice dishes.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_CURRY_LEAVES",
+    "name": "Curry Leaves",
+    "category": "vegetable",
+    "description": "Aromatic leaves used in tempering.",
+    "aliases": [
+      "Kadi Patta",
+      "Karuveppilai"
+    ],
+    "typical_ingredients": [
+      "Curry leaves"
+    ],
+    "variation_notes": "Used fresh or dried.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_DRUMSTICK",
+    "name": "Drumstick",
+    "category": "vegetable",
+    "description": "Long seed pod of the moringa tree.",
+    "aliases": [
+      "Moringa Pod",
+      "Sahjan Phali",
+      "Murungakkai"
+    ],
+    "typical_ingredients": [
+      "Drumstick pod"
+    ],
+    "variation_notes": "Common in sambar and curries.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_MORINGA_LEAVES",
+    "name": "Moringa Leaves",
+    "category": "vegetable",
+    "description": "Small edible leaves of the moringa tree.",
+    "aliases": [
+      "Drumstick Leaves",
+      "Murungai Keerai"
+    ],
+    "typical_ingredients": [
+      "Moringa leaves"
+    ],
+    "variation_notes": "Cooked fresh or dried into powder.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_BOTTLE_GOURD",
+    "name": "Bottle Gourd",
+    "category": "vegetable",
+    "description": "Mild pale green gourd.",
+    "aliases": [
+      "Lauki",
+      "Doodhi",
+      "Ghiya",
+      "Sorakkai"
+    ],
+    "typical_ingredients": [
+      "Bottle gourd"
+    ],
+    "variation_notes": "Used in curries, sweets and juice.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_BITTER_GOURD",
+    "name": "Bitter Gourd",
+    "category": "vegetable",
+    "description": "Bitter, ridged gourd.",
+    "aliases": [
+      "Karela",
+      "Bitter Melon",
+      "Pavakkai"
+    ],
+    "typical_ingredients": [
+      "Bitter gourd"
+    ],
+    "variation_notes": "Salting or blanching is used in some households.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_RIDGE_GOURD",
+    "name": "Ridge Gourd",
+    "category": "vegetable",
+    "description": "Gourd with raised ridges.",
+    "aliases": [
+      "Turai",
+      "Tori",
+      "Peerkangai"
+    ],
+    "typical_ingredients": [
+      "Ridge gourd"
+    ],
+    "variation_notes": "Peel is used in chutneys in some regions. Turai and tori may also refer to sponge gourd.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_POINTED_GOURD",
+    "name": "Pointed Gourd",
+    "category": "vegetable",
+    "description": "Small striped green gourd.",
+    "aliases": [
+      "Parwal",
+      "Potol"
+    ],
+    "typical_ingredients": [
+      "Pointed gourd"
+    ],
+    "variation_notes": "Especially common in eastern India.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_PUMPKIN",
+    "name": "Pumpkin",
+    "category": "vegetable",
+    "description": "Sweet orange-fleshed squash.",
+    "aliases": [
+      "Kaddu",
+      "Lal Bhopla",
+      "Parangikai"
+    ],
+    "typical_ingredients": [
+      "Pumpkin"
+    ],
+    "variation_notes": "Used in savoury and sweet dishes.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_CUCUMBER",
+    "name": "Cucumber",
+    "category": "vegetable",
+    "description": "Crisp, watery vegetable.",
+    "aliases": [
+      "Kheera",
+      "Kakdi"
+    ],
+    "typical_ingredients": [
+      "Cucumber"
+    ],
+    "variation_notes": "Kakdi may also denote a longer, related variety.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_CAPSICUM",
+    "name": "Capsicum",
+    "category": "vegetable",
+    "description": "Mild, thick-walled pepper.",
+    "aliases": [
+      "Shimla Mirch",
+      "Bell Pepper"
+    ],
+    "typical_ingredients": [
+      "Capsicum"
+    ],
+    "variation_notes": "Green, red and yellow types.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_GREEN_CHILLI",
+    "name": "Green Chilli",
+    "category": "vegetable",
+    "description": "Pungent fresh chilli.",
+    "aliases": [
+      "Hari Mirch",
+      "Green Chili"
+    ],
+    "typical_ingredients": [
+      "Green chilli"
+    ],
+    "variation_notes": "Heat varies widely.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_GREEN_PEAS",
+    "name": "Green Peas",
+    "category": "vegetable",
+    "description": "Fresh pea seeds.",
+    "aliases": [
+      "Matar",
+      "Hara Matar"
+    ],
+    "typical_ingredients": [
+      "Green peas"
+    ],
+    "variation_notes": "Used fresh or frozen.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_FRENCH_BEANS",
+    "name": "French Beans",
+    "category": "vegetable",
+    "description": "Slender green pods.",
+    "aliases": [
+      "Green Beans",
+      "Farasbi"
+    ],
+    "typical_ingredients": [
+      "French beans"
+    ],
+    "variation_notes": "Stir-fried or added to mixed dishes.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_CLUSTER_BEANS",
+    "name": "Cluster Beans",
+    "category": "vegetable",
+    "description": "Narrow, slightly bitter pods.",
+    "aliases": [
+      "Guar Phali",
+      "Gavar",
+      "Kothavarangai"
+    ],
+    "typical_ingredients": [
+      "Cluster beans"
+    ],
+    "variation_notes": "Common in western and southern cooking.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_RAW_BANANA",
+    "name": "Raw Banana",
+    "category": "vegetable",
+    "description": "Unripe banana cooked as a vegetable.",
+    "aliases": [
+      "Kachcha Kela",
+      "Plantain",
+      "Vazhakkai"
+    ],
+    "typical_ingredients": [
+      "Raw banana"
+    ],
+    "variation_notes": "Cooking varieties differ by region.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_GINGER",
+    "name": "Ginger",
+    "category": "vegetable",
+    "description": "Aromatic rhizome used in cooking.",
+    "aliases": [
+      "Adrak",
+      "Inji"
+    ],
+    "typical_ingredients": [
+      "Ginger"
+    ],
+    "variation_notes": "Used fresh. Dried ginger is called sonth.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_GARLIC",
+    "name": "Garlic",
+    "category": "vegetable",
+    "description": "Pungent bulb used for flavouring.",
+    "aliases": [
+      "Lahsun",
+      "Lasun",
+      "Poondu"
+    ],
+    "typical_ingredients": [
+      "Garlic"
+    ],
+    "variation_notes": "Some households and communities avoid it.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_MILK_TEA",
+    "name": "Milk Tea",
+    "category": "beverage",
+    "description": "Tea brewed with milk.",
+    "aliases": [
+      "Chai",
+      "Masala Chai",
+      "Doodh wali Chai"
+    ],
+    "typical_ingredients": [
+      "Tea leaves",
+      "Water",
+      "Milk"
+    ],
+    "variation_notes": "Sugar, ginger, cardamom and other spices are optional.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_BLACK_TEA",
+    "name": "Black Tea",
+    "category": "beverage",
+    "description": "Tea brewed without milk.",
+    "aliases": [
+      "Kali Chai",
+      "Lal Cha"
+    ],
+    "typical_ingredients": [
+      "Tea leaves",
+      "Water"
+    ],
+    "variation_notes": "Lemon or sugar may be added.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_GREEN_TEA",
+    "name": "Green Tea",
+    "category": "beverage",
+    "description": "Infusion of unoxidised tea leaves.",
+    "aliases": [
+      "Hari Chai"
+    ],
+    "typical_ingredients": [
+      "Green tea leaves",
+      "Water"
+    ],
+    "variation_notes": "Flavoured blends contain additional ingredients.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_BLACK_COFFEE",
+    "name": "Black Coffee",
+    "category": "beverage",
+    "description": "Coffee served without milk.",
+    "aliases": [
+      "Kali Coffee"
+    ],
+    "typical_ingredients": [
+      "Coffee",
+      "Water"
+    ],
+    "variation_notes": "Instant or brewed. Sugar is optional.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_MILK_COFFEE",
+    "name": "Milk Coffee",
+    "category": "beverage",
+    "description": "Coffee prepared with milk.",
+    "aliases": [
+      "Filter Coffee",
+      "Kaapi"
+    ],
+    "typical_ingredients": [
+      "Coffee",
+      "Milk",
+      "Water"
+    ],
+    "variation_notes": "South Indian filter coffee may contain chicory. Instant coffee is also common.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_COCONUT_WATER",
+    "name": "Coconut Water",
+    "category": "beverage",
+    "description": "Liquid from tender coconut.",
+    "aliases": [
+      "Nariyal Pani",
+      "Elaneer",
+      "Tender Coconut Water"
+    ],
+    "typical_ingredients": [
+      "Coconut water"
+    ],
+    "variation_notes": "Packaged versions may contain additives.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_BUTTERMILK",
+    "name": "Buttermilk",
+    "category": "beverage",
+    "description": "Thin curd-based drink.",
+    "aliases": [
+      "Chaas",
+      "Chaach",
+      "Neer Mor",
+      "Mattha"
+    ],
+    "typical_ingredients": [
+      "Curd",
+      "Water"
+    ],
+    "variation_notes": "Salt, cumin, ginger or curry leaves may be added.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_LASSI",
+    "name": "Lassi",
+    "category": "beverage",
+    "description": "Thick blended curd drink.",
+    "aliases": [
+      "Sweet Lassi",
+      "Salted Lassi"
+    ],
+    "typical_ingredients": [
+      "Curd",
+      "Water"
+    ],
+    "variation_notes": "Sweet, salted and fruit versions exist.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_NIMBU_PANI",
+    "name": "Nimbu Pani",
+    "category": "beverage",
+    "description": "Lime or lemon water.",
+    "aliases": [
+      "Lemonade",
+      "Shikanji"
+    ],
+    "typical_ingredients": [
+      "Lime or lemon juice",
+      "Water"
+    ],
+    "variation_notes": "Sugar, salt, black salt or cumin vary.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_AAM_PANNA",
+    "name": "Aam Panna",
+    "category": "beverage",
+    "description": "Summer drink made from raw mango.",
+    "aliases": [
+      "Kairi Panha",
+      "Aam Jhora"
+    ],
+    "typical_ingredients": [
+      "Raw mango",
+      "Water",
+      "Sugar or jaggery",
+      "Salt"
+    ],
+    "variation_notes": "Mint, cumin or cardamom depends on region.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_JALJEERA",
+    "name": "Jaljeera",
+    "category": "beverage",
+    "description": "Tangy spiced cumin drink.",
+    "aliases": [
+      "Jal Jeera"
+    ],
+    "typical_ingredients": [
+      "Water",
+      "Cumin",
+      "Black salt",
+      "Mint leaves"
+    ],
+    "variation_notes": "Tamarind, dried mango powder or ready mixes may be used.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_SUGARCANE_JUICE",
+    "name": "Sugarcane Juice",
+    "category": "beverage",
+    "description": "Juice pressed from sugarcane.",
+    "aliases": [
+      "Ganne ka Ras",
+      "Karumbu Juice"
+    ],
+    "typical_ingredients": [
+      "Sugarcane"
+    ],
+    "variation_notes": "Ginger, lime or mint may be added.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_ORANGE_JUICE",
+    "name": "Orange Juice",
+    "category": "beverage",
+    "description": "Juice of oranges.",
+    "aliases": [
+      "Santra Juice"
+    ],
+    "typical_ingredients": [
+      "Orange"
+    ],
+    "variation_notes": "Packaged versions may contain water, sugar or additives.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_GRAPE_JUICE",
+    "name": "Grape Juice",
+    "category": "beverage",
+    "description": "Juice of grapes.",
+    "aliases": [
+      "Angoor Juice"
+    ],
+    "typical_ingredients": [
+      "Grapes"
+    ],
+    "variation_notes": "Water or sugar may be added.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_GRAPEFRUIT_JUICE",
+    "name": "Grapefruit Juice",
+    "category": "beverage",
+    "description": "Juice of grapefruit.",
+    "aliases": [
+      "Grape Fruit Juice"
+    ],
+    "typical_ingredients": [
+      "Grapefruit"
+    ],
+    "variation_notes": "May be fresh, packaged or blended with other juices.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_POMEGRANATE_JUICE",
+    "name": "Pomegranate Juice",
+    "category": "beverage",
+    "description": "Juice of pomegranate arils.",
+    "aliases": [
+      "Anar Juice"
+    ],
+    "typical_ingredients": [
+      "Pomegranate"
+    ],
+    "variation_notes": "Salt or sugar may be added.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_MANGO_SHAKE",
+    "name": "Mango Shake",
+    "category": "beverage",
+    "description": "Blended mango and milk drink.",
+    "aliases": [
+      "Mango Milkshake",
+      "Aam Shake"
+    ],
+    "typical_ingredients": [
+      "Mango",
+      "Milk"
+    ],
+    "variation_notes": "Sugar, ice cream or nuts are optional.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_BADAM_MILK",
+    "name": "Badam Milk",
+    "category": "beverage",
+    "description": "Almond-flavoured milk drink.",
+    "aliases": [
+      "Badam Doodh",
+      "Almond Flavoured Milk"
+    ],
+    "typical_ingredients": [
+      "Milk",
+      "Almonds",
+      "Sugar"
+    ],
+    "variation_notes": "Saffron or cardamom may be added. Distinct from plant-based almond milk.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_TURMERIC_MILK",
+    "name": "Turmeric Milk",
+    "category": "beverage",
+    "description": "Warm milk with turmeric.",
+    "aliases": [
+      "Haldi Doodh",
+      "Golden Milk"
+    ],
+    "typical_ingredients": [
+      "Milk",
+      "Turmeric"
+    ],
+    "variation_notes": "Black pepper, sugar or jaggery are optional.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_THANDAI",
+    "name": "Thandai",
+    "category": "beverage",
+    "description": "Chilled spiced milk drink associated with festivals.",
+    "aliases": [
+      "Sardai"
+    ],
+    "typical_ingredients": [
+      "Milk",
+      "Almonds",
+      "Fennel seeds",
+      "Sugar",
+      "Spices"
+    ],
+    "variation_notes": "Seeds, nuts and flavourings vary. Some festival preparations may contain bhang.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_SATTU_DRINK",
+    "name": "Sattu Drink",
+    "category": "beverage",
+    "description": "Drink of roasted gram flour mixed with water.",
+    "aliases": [
+      "Sattu Sharbat"
+    ],
+    "typical_ingredients": [
+      "Roasted gram flour",
+      "Water"
+    ],
+    "variation_notes": "May be sweet or salted. Some sattu blends include barley.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_KOKUM_SHERBET",
+    "name": "Kokum Sherbet",
+    "category": "beverage",
+    "description": "Sweet-sour drink made from kokum.",
+    "aliases": [
+      "Kokum Sharbat",
+      "Kokum Juice"
+    ],
+    "typical_ingredients": [
+      "Kokum",
+      "Water",
+      "Sugar"
+    ],
+    "variation_notes": "Salt and cumin may be added.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_COLA",
+    "name": "Cola",
+    "category": "beverage",
+    "description": "Carbonated soft drink with cola flavour.",
+    "aliases": [
+      "Cola Soft Drink",
+      "Cola Cold Drink"
+    ],
+    "typical_ingredients": [
+      "Carbonated water",
+      "Sweetener",
+      "Flavouring",
+      "Acidity regulator"
+    ],
+    "variation_notes": "Formulations vary by brand, including diet versions.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_ENERGY_DRINK",
+    "name": "Energy Drink",
+    "category": "beverage",
+    "description": "Packaged drink marketed for alertness or energy.",
+    "aliases": [
+      "Energy Beverage"
+    ],
+    "typical_ingredients": [
+      "Water",
+      "Sweetener",
+      "Caffeine",
+      "Flavouring"
+    ],
+    "variation_notes": "Ingredients differ substantially by brand.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_MALTED_MILK_DRINK",
+    "name": "Malted Milk Drink",
+    "category": "beverage",
+    "description": "Milk mixed with malt-based powder.",
+    "aliases": [
+      "Malt Drink",
+      "Health Drink Mix with Milk"
+    ],
+    "typical_ingredients": [
+      "Milk",
+      "Malted cereal powder"
+    ],
+    "variation_notes": "Cocoa, sugar and fortificants vary by brand.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_BEER",
+    "name": "Beer",
+    "category": "beverage",
+    "description": "Fermented alcoholic drink made from grain.",
+    "aliases": [
+      "Lager",
+      "Ale"
+    ],
+    "typical_ingredients": [
+      "Water",
+      "Malted barley",
+      "Hops",
+      "Yeast"
+    ],
+    "variation_notes": "Style, strength and adjunct grains vary.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_WINE",
+    "name": "Wine",
+    "category": "beverage",
+    "description": "Fermented alcoholic drink usually made from grapes.",
+    "aliases": [
+      "Grape Wine"
+    ],
+    "typical_ingredients": [
+      "Grapes",
+      "Yeast"
+    ],
+    "variation_notes": "Red, white and rosé types differ. Fruit wines use other fruits.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_WHISKY",
+    "name": "Whisky",
+    "category": "beverage",
+    "description": "Distilled alcoholic spirit.",
+    "aliases": [
+      "Whiskey"
+    ],
+    "typical_ingredients": [
+      "Grain or molasses spirit",
+      "Water"
+    ],
+    "variation_notes": "Many Indian whiskies are molasses based. Maturation and blending vary.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_COW_MILK",
+    "name": "Cow Milk",
+    "category": "dairy",
+    "description": "Milk from cows.",
+    "aliases": [
+      "Gai ka Doodh"
+    ],
+    "typical_ingredients": [
+      "Cow milk"
+    ],
+    "variation_notes": "May be raw, boiled, pasteurised or UHT.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_BUFFALO_MILK",
+    "name": "Buffalo Milk",
+    "category": "dairy",
+    "description": "Milk from buffaloes.",
+    "aliases": [
+      "Bhains ka Doodh"
+    ],
+    "typical_ingredients": [
+      "Buffalo milk"
+    ],
+    "variation_notes": "Processing methods vary.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_TONED_MILK",
+    "name": "Toned Milk",
+    "category": "dairy",
+    "description": "Packaged milk with adjusted fat and solids.",
+    "aliases": [
+      "Double Toned Milk",
+      "Packet Toned Milk"
+    ],
+    "typical_ingredients": [
+      "Milk",
+      "Skimmed milk or milk solids",
+      "Water"
+    ],
+    "variation_notes": "Toned and double toned grades differ.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_PLAIN_CURD",
+    "name": "Plain Curd",
+    "category": "dairy",
+    "description": "Fermented milk product.",
+    "aliases": [
+      "Dahi",
+      "Plain Yogurt",
+      "Thayir"
+    ],
+    "typical_ingredients": [
+      "Milk",
+      "Starter culture"
+    ],
+    "variation_notes": "Commercial yogurt cultures may differ from household curd cultures.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_HUNG_CURD",
+    "name": "Hung Curd",
+    "category": "dairy",
+    "description": "Thick curd with whey drained off.",
+    "aliases": [
+      "Chakka Dahi",
+      "Greek-style Yogurt"
+    ],
+    "typical_ingredients": [
+      "Curd"
+    ],
+    "variation_notes": "Commercial Greek yogurt may use different cultures and processing.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_PANEER",
+    "name": "Paneer",
+    "category": "dairy",
+    "description": "Fresh acid-set cheese.",
+    "aliases": [
+      "Indian Cottage Cheese"
+    ],
+    "typical_ingredients": [
+      "Milk",
+      "Food acid"
+    ],
+    "variation_notes": "Lemon juice, vinegar or citric acid may be used.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_BUTTER",
+    "name": "Butter",
+    "category": "dairy",
+    "description": "Fat product churned from cream or curd.",
+    "aliases": [
+      "Makkhan",
+      "Makhan"
+    ],
+    "typical_ingredients": [
+      "Cream"
+    ],
+    "variation_notes": "White homemade and salted packaged types differ.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_GHEE",
+    "name": "Ghee",
+    "category": "dairy",
+    "description": "Clarified butter.",
+    "aliases": [
+      "Desi Ghee",
+      "Clarified Butter",
+      "Neyyi"
+    ],
+    "typical_ingredients": [
+      "Butter or cream"
+    ],
+    "variation_notes": "Made from cow or buffalo milk fat.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_PROCESSED_CHEESE",
+    "name": "Processed Cheese",
+    "category": "dairy",
+    "description": "Packaged cheese made by blending and heating cheese.",
+    "aliases": [
+      "Cheese Slice",
+      "Cheese Cube"
+    ],
+    "typical_ingredients": [
+      "Cheese",
+      "Emulsifying salts",
+      "Milk solids"
+    ],
+    "variation_notes": "Composition varies by brand.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_CHEDDAR_CHEESE",
+    "name": "Cheddar Cheese",
+    "category": "dairy",
+    "description": "Firm ripened cheese.",
+    "aliases": [
+      "Cheddar"
+    ],
+    "typical_ingredients": [
+      "Milk",
+      "Cheese culture",
+      "Rennet",
+      "Salt"
+    ],
+    "variation_notes": "Ageing period and rennet source vary.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_FRESH_CREAM",
+    "name": "Fresh Cream",
+    "category": "dairy",
+    "description": "Fat-rich portion of milk.",
+    "aliases": [
+      "Malai",
+      "Cream"
+    ],
+    "typical_ingredients": [
+      "Milk cream"
+    ],
+    "variation_notes": "Household malai and packaged cream differ in texture and fat.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_KHOA",
+    "name": "Khoa",
+    "category": "dairy",
+    "description": "Milk solids made by reducing milk.",
+    "aliases": [
+      "Khoya",
+      "Mawa"
+    ],
+    "typical_ingredients": [
+      "Milk"
+    ],
+    "variation_notes": "Softness varies with moisture content.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_CONDENSED_MILK",
+    "name": "Condensed Milk",
+    "category": "dairy",
+    "description": "Concentrated, usually sweetened milk.",
+    "aliases": [
+      "Sweetened Condensed Milk"
+    ],
+    "typical_ingredients": [
+      "Milk",
+      "Sugar"
+    ],
+    "variation_notes": "Unsweetened evaporated milk is a different product.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_SHRIKHAND",
+    "name": "Shrikhand",
+    "category": "dairy",
+    "description": "Sweetened strained curd dessert.",
+    "aliases": [
+      "Matho"
+    ],
+    "typical_ingredients": [
+      "Hung curd",
+      "Sugar",
+      "Cardamom"
+    ],
+    "variation_notes": "Saffron, fruit or nuts are optional. Matho is a regional form.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_KHEER",
+    "name": "Kheer",
+    "category": "dairy",
+    "description": "Sweet milk pudding.",
+    "aliases": [
+      "Payasam",
+      "Payesh"
+    ],
+    "typical_ingredients": [
+      "Milk",
+      "Rice or vermicelli",
+      "Sugar or jaggery"
+    ],
+    "variation_notes": "Some payasam recipes use coconut milk or lentils instead of dairy milk and rice.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_KULFI",
+    "name": "Kulfi",
+    "category": "dairy",
+    "description": "Dense frozen milk dessert.",
+    "aliases": [
+      "Qulfi"
+    ],
+    "typical_ingredients": [
+      "Milk",
+      "Sugar"
+    ],
+    "variation_notes": "Cardamom, pistachio, mango or saffron flavours vary.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_ICE_CREAM",
+    "name": "Ice Cream",
+    "category": "dairy",
+    "description": "Sweet frozen dessert usually made with milk and cream.",
+    "aliases": [
+      "Icecream"
+    ],
+    "typical_ingredients": [
+      "Milk",
+      "Cream",
+      "Sugar",
+      "Flavouring"
+    ],
+    "variation_notes": "Some frozen desserts use vegetable fat.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_RAITA",
+    "name": "Raita",
+    "category": "dairy",
+    "description": "Seasoned curd accompaniment.",
+    "aliases": [
+      "Pachadi Curd Raita"
+    ],
+    "typical_ingredients": [
+      "Curd",
+      "Salt"
+    ],
+    "variation_notes": "May contain cucumber, onion, boondi or fruit.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_SAMOSA",
+    "name": "Samosa",
+    "category": "snack",
+    "description": "Fried filled pastry.",
+    "aliases": [
+      "Singara",
+      "Shingara"
+    ],
+    "typical_ingredients": [
+      "Refined wheat flour",
+      "Potato",
+      "Spices",
+      "Salt",
+      "Vegetable oil"
+    ],
+    "variation_notes": "Fillings may include peas or minced meat.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_PAKORA",
+    "name": "Pakora",
+    "category": "snack",
+    "description": "Batter-fried fritter.",
+    "aliases": [
+      "Pakoda",
+      "Bhajiya",
+      "Bhaji Fritter"
+    ],
+    "typical_ingredients": [
+      "Gram flour",
+      "Spices",
+      "Salt",
+      "Vegetable oil"
+    ],
+    "variation_notes": "Filling may be onion, potato, spinach, paneer or others.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_KACHORI",
+    "name": "Kachori",
+    "category": "snack",
+    "description": "Fried stuffed pastry.",
+    "aliases": [
+      "Kachauri"
+    ],
+    "typical_ingredients": [
+      "Wheat flour",
+      "Spices",
+      "Salt",
+      "Vegetable oil"
+    ],
+    "variation_notes": "Lentil, pea or onion fillings vary by region.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_ALOO_TIKKI",
+    "name": "Aloo Tikki",
+    "category": "snack",
+    "description": "Pan-fried spiced potato patty.",
+    "aliases": [
+      "Potato Tikki"
+    ],
+    "typical_ingredients": [
+      "Potato",
+      "Spices",
+      "Salt",
+      "Vegetable oil"
+    ],
+    "variation_notes": "May be stuffed or served with chutneys.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_PANI_PURI",
+    "name": "Pani Puri",
+    "category": "snack",
+    "description": "Crisp hollow shells filled with flavoured water.",
+    "aliases": [
+      "Golgappa",
+      "Puchka",
+      "Gupchup"
+    ],
+    "typical_ingredients": [
+      "Semolina or wheat flour",
+      "Spiced water",
+      "Potato or chickpeas",
+      "Vegetable oil"
+    ],
+    "variation_notes": "Filling and water differ strongly by region.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_BHEL_PURI",
+    "name": "Bhel Puri",
+    "category": "snack",
+    "description": "Puffed rice chaat.",
+    "aliases": [
+      "Bhel",
+      "Jhal Muri"
+    ],
+    "typical_ingredients": [
+      "Puffed rice",
+      "Sev",
+      "Onion",
+      "Chutney"
+    ],
+    "variation_notes": "Jhal muri is a related eastern version, often with mustard oil and no sweet chutney.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_DAHI_VADA",
+    "name": "Dahi Vada",
+    "category": "snack",
+    "description": "Lentil dumplings in curd.",
+    "aliases": [
+      "Dahi Bhalla",
+      "Thayir Vadai"
+    ],
+    "typical_ingredients": [
+      "Black gram",
+      "Curd",
+      "Salt",
+      "Spices",
+      "Vegetable oil"
+    ],
+    "variation_notes": "Sweet chutney and pomegranate are optional.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_PAPDI_CHAAT",
+    "name": "Papdi Chaat",
+    "category": "snack",
+    "description": "Crisp wafers with toppings.",
+    "aliases": [
+      "Papri Chaat"
+    ],
+    "typical_ingredients": [
+      "Papdi",
+      "Curd",
+      "Chutney",
+      "Spices"
+    ],
+    "variation_notes": "Potato, chickpeas or sev may be added.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_NAMKEEN_MIXTURE",
+    "name": "Namkeen Mixture",
+    "category": "snack",
+    "description": "Savoury dry snack mix.",
+    "aliases": [
+      "Mixture",
+      "Chivda",
+      "Chanachur"
+    ],
+    "typical_ingredients": [
+      "Gram flour sev",
+      "Peanuts",
+      "Spices",
+      "Salt",
+      "Vegetable oil"
+    ],
+    "variation_notes": "Flattened rice, lentils or dried fruit vary.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_SEV",
+    "name": "Sev",
+    "category": "snack",
+    "description": "Fried gram flour strands.",
+    "aliases": [
+      "Bhujia",
+      "Bhujiya"
+    ],
+    "typical_ingredients": [
+      "Gram flour",
+      "Salt",
+      "Spices",
+      "Vegetable oil"
+    ],
+    "variation_notes": "Some bhujia uses moth bean flour.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_MURUKKU",
+    "name": "Murukku",
+    "category": "snack",
+    "description": "Crunchy fried spiral snack.",
+    "aliases": [
+      "Chakli",
+      "Chakri"
+    ],
+    "typical_ingredients": [
+      "Rice flour",
+      "Black gram flour",
+      "Salt",
+      "Vegetable oil"
+    ],
+    "variation_notes": "Flour blend and seasonings vary.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_KHAKHRA",
+    "name": "Khakhra",
+    "category": "snack",
+    "description": "Thin, crisp roasted flatbread.",
+    "aliases": [
+      "Khakra"
+    ],
+    "typical_ingredients": [
+      "Whole wheat flour",
+      "Salt",
+      "Vegetable oil"
+    ],
+    "variation_notes": "Flavoured with methi, cumin or masala.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_PAPAD",
+    "name": "Papad",
+    "category": "snack",
+    "description": "Thin dried wafer, roasted or fried.",
+    "aliases": [
+      "Papadum",
+      "Appalam",
+      "Poppadom"
+    ],
+    "typical_ingredients": [
+      "Black gram flour",
+      "Salt",
+      "Spices"
+    ],
+    "variation_notes": "Rice, sago, potato or other pulse flours are also used.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_POTATO_CHIPS",
+    "name": "Potato Chips",
+    "category": "snack",
+    "description": "Thin fried potato slices.",
+    "aliases": [
+      "Aloo Chips",
+      "Potato Wafers"
+    ],
+    "typical_ingredients": [
+      "Potato",
+      "Vegetable oil",
+      "Salt"
+    ],
+    "variation_notes": "Flavourings vary. Baked types exist.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_BANANA_CHIPS",
+    "name": "Banana Chips",
+    "category": "snack",
+    "description": "Fried raw banana slices.",
+    "aliases": [
+      "Kela Chips",
+      "Upperi"
+    ],
+    "typical_ingredients": [
+      "Raw banana",
+      "Vegetable oil",
+      "Salt"
+    ],
+    "variation_notes": "Kerala versions often use coconut oil; sweet versions use jaggery.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_GLUCOSE_BISCUIT",
+    "name": "Glucose Biscuit",
+    "category": "snack",
+    "description": "Sweet packaged biscuit.",
+    "aliases": [
+      "Glucose Biscuits",
+      "Tea Biscuit"
+    ],
+    "typical_ingredients": [
+      "Refined wheat flour",
+      "Sugar",
+      "Vegetable fat",
+      "Leavening agent"
+    ],
+    "variation_notes": "Recipes vary by brand.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_RUSK",
+    "name": "Rusk",
+    "category": "snack",
+    "description": "Twice-baked dry bread.",
+    "aliases": [
+      "Toast Biscuit"
+    ],
+    "typical_ingredients": [
+      "Wheat flour",
+      "Sugar",
+      "Yeast",
+      "Vegetable fat"
+    ],
+    "variation_notes": "Cardamom or semolina may be used.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_ROASTED_CHANA",
+    "name": "Roasted Chana",
+    "category": "snack",
+    "description": "Dry roasted chickpeas.",
+    "aliases": [
+      "Bhuna Chana",
+      "Futana"
+    ],
+    "typical_ingredients": [
+      "Chickpeas"
+    ],
+    "variation_notes": "With or without husk, salt or spices.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_ROASTED_PEANUTS",
+    "name": "Roasted Peanuts",
+    "category": "snack",
+    "description": "Dry or oil roasted peanuts.",
+    "aliases": [
+      "Moongphali",
+      "Groundnuts",
+      "Singdana"
+    ],
+    "typical_ingredients": [
+      "Peanuts"
+    ],
+    "variation_notes": "Salt or masala coating is optional.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_ROASTED_MAKHANA",
+    "name": "Roasted Makhana",
+    "category": "snack",
+    "description": "Roasted popped water lily seeds.",
+    "aliases": [
+      "Fox Nuts",
+      "Phool Makhana"
+    ],
+    "typical_ingredients": [
+      "Fox nuts"
+    ],
+    "variation_notes": "Ghee, salt or spices may be added.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_PUFFED_RICE",
+    "name": "Puffed Rice",
+    "category": "snack",
+    "description": "Light expanded rice.",
+    "aliases": [
+      "Murmura",
+      "Muri",
+      "Pori"
+    ],
+    "typical_ingredients": [
+      "Rice"
+    ],
+    "variation_notes": "Eaten plain or seasoned. Salt may be used in processing.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_INSTANT_NOODLES",
+    "name": "Instant Noodles",
+    "category": "snack",
+    "description": "Quick-cooking packaged noodles.",
+    "aliases": [
+      "Instant Ramen"
+    ],
+    "typical_ingredients": [
+      "Wheat flour",
+      "Vegetable oil",
+      "Salt",
+      "Seasoning mix"
+    ],
+    "variation_notes": "Flour type, oil and seasoning vary by brand.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_MOMOS",
+    "name": "Momos",
+    "category": "snack",
+    "description": "Filled dumplings, usually steamed.",
+    "aliases": [
+      "Momo",
+      "Dumplings"
+    ],
+    "typical_ingredients": [
+      "Refined wheat flour",
+      "Vegetable or meat filling",
+      "Salt"
+    ],
+    "variation_notes": "May be fried. Fillings include vegetables, chicken or paneer.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_CHOCOLATE",
+    "name": "Chocolate",
+    "category": "snack",
+    "description": "Cocoa-based confection.",
+    "aliases": [
+      "Chocolate Bar"
+    ],
+    "typical_ingredients": [
+      "Cocoa solids",
+      "Cocoa butter",
+      "Sugar"
+    ],
+    "variation_notes": "Dark, milk and white types differ; white chocolate lacks non-fat cocoa solids.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_JALEBI",
+    "name": "Jalebi",
+    "category": "snack",
+    "description": "Fried spiral sweet soaked in syrup.",
+    "aliases": [
+      "Jilapi",
+      "Jilebi"
+    ],
+    "typical_ingredients": [
+      "Refined wheat flour",
+      "Sugar",
+      "Vegetable oil or ghee"
+    ],
+    "variation_notes": "Batter fermentation and saffron use vary.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_BESAN_LADOO",
+    "name": "Besan Ladoo",
+    "category": "snack",
+    "description": "Sweet balls made with gram flour.",
+    "aliases": [
+      "Besan Laddu"
+    ],
+    "typical_ingredients": [
+      "Gram flour",
+      "Ghee",
+      "Sugar"
+    ],
+    "variation_notes": "Cardamom and nuts are optional.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_PEANUT_CHIKKI",
+    "name": "Peanut Chikki",
+    "category": "snack",
+    "description": "Brittle of peanuts and jaggery.",
+    "aliases": [
+      "Chikki",
+      "Kadalai Mittai",
+      "Gajak Peanut Brittle"
+    ],
+    "typical_ingredients": [
+      "Peanuts",
+      "Jaggery"
+    ],
+    "variation_notes": "Sugar or glucose syrup may be used.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_IDLI",
+    "name": "Idli",
+    "category": "regional_dish",
+    "description": "South Indian steamed cake of fermented batter.",
+    "aliases": [
+      "Idly"
+    ],
+    "typical_ingredients": [
+      "Rice",
+      "Black gram",
+      "Salt",
+      "Water"
+    ],
+    "variation_notes": "Rava and millet versions use different bases.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_DOSA",
+    "name": "Dosa",
+    "category": "regional_dish",
+    "description": "South Indian thin griddle crepe.",
+    "aliases": [
+      "Dosai",
+      "Dose"
+    ],
+    "typical_ingredients": [
+      "Rice",
+      "Black gram",
+      "Salt",
+      "Water",
+      "Vegetable oil"
+    ],
+    "variation_notes": "Includes masala, rava and millet variants.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_MEDU_VADA",
+    "name": "Medu Vada",
+    "category": "regional_dish",
+    "description": "South Indian fried black gram fritter.",
+    "aliases": [
+      "Ulundu Vadai",
+      "Uddina Vada"
+    ],
+    "typical_ingredients": [
+      "Black gram",
+      "Salt",
+      "Vegetable oil"
+    ],
+    "variation_notes": "Pepper, onion or curry leaves vary.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_SAMBAR",
+    "name": "Sambar",
+    "category": "regional_dish",
+    "description": "South Indian lentil and vegetable stew.",
+    "aliases": [
+      "Sambhar"
+    ],
+    "typical_ingredients": [
+      "Split pigeon peas",
+      "Tamarind",
+      "Vegetables",
+      "Sambar powder",
+      "Salt"
+    ],
+    "variation_notes": "Vegetables, souring agent and spice blend vary.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_RASAM",
+    "name": "Rasam",
+    "category": "regional_dish",
+    "description": "South Indian thin, tangy soup.",
+    "aliases": [
+      "Saaru",
+      "Chaaru"
+    ],
+    "typical_ingredients": [
+      "Tamarind or tomato",
+      "Spices",
+      "Salt",
+      "Water"
+    ],
+    "variation_notes": "Some versions include lentils, garlic or pepper.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_UPMA",
+    "name": "Upma",
+    "category": "regional_dish",
+    "description": "Savoury cooked semolina dish.",
+    "aliases": [
+      "Uppittu",
+      "Uppuma"
+    ],
+    "typical_ingredients": [
+      "Semolina",
+      "Water",
+      "Mustard seeds",
+      "Vegetable oil",
+      "Salt"
+    ],
+    "variation_notes": "Vermicelli or millet may replace semolina.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_VEN_PONGAL",
+    "name": "Ven Pongal",
+    "category": "regional_dish",
+    "description": "Savoury rice and lentil dish from Tamil cuisine.",
+    "aliases": [
+      "Khara Pongal"
+    ],
+    "typical_ingredients": [
+      "Rice",
+      "Split green gram",
+      "Black pepper",
+      "Cumin seeds",
+      "Ghee",
+      "Salt"
+    ],
+    "variation_notes": "Sweet pongal is a different preparation.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_APPAM",
+    "name": "Appam",
+    "category": "regional_dish",
+    "description": "Soft-centred fermented rice pancake.",
+    "aliases": [
+      "Palappam",
+      "Hoppers"
+    ],
+    "typical_ingredients": [
+      "Rice",
+      "Coconut",
+      "Leavening agent",
+      "Salt"
+    ],
+    "variation_notes": "Yeast or toddy may be used for fermentation.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_PUTTU",
+    "name": "Puttu",
+    "category": "regional_dish",
+    "description": "Steamed cylinders of rice flour and coconut.",
+    "aliases": [
+      "Pittu"
+    ],
+    "typical_ingredients": [
+      "Rice flour",
+      "Grated coconut",
+      "Water",
+      "Salt"
+    ],
+    "variation_notes": "Wheat or millet flour versions exist.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_AVIAL",
+    "name": "Avial",
+    "category": "regional_dish",
+    "description": "Kerala mixed vegetable and coconut dish.",
+    "aliases": [
+      "Aviyal"
+    ],
+    "typical_ingredients": [
+      "Mixed vegetables",
+      "Coconut",
+      "Curd",
+      "Coconut oil",
+      "Salt"
+    ],
+    "variation_notes": "Some versions use raw mango or tamarind instead of curd.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_LEMON_RICE",
+    "name": "Lemon Rice",
+    "category": "regional_dish",
+    "description": "South Indian tempered rice with lemon or lime.",
+    "aliases": [
+      "Chitranna",
+      "Elumichai Sadam"
+    ],
+    "typical_ingredients": [
+      "Rice",
+      "Lemon or lime juice",
+      "Turmeric",
+      "Mustard seeds",
+      "Vegetable oil",
+      "Salt"
+    ],
+    "variation_notes": "Peanuts and curry leaves are common but optional.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_HYDERABADI_BIRYANI",
+    "name": "Hyderabadi Biryani",
+    "category": "regional_dish",
+    "description": "Layered spiced rice from Hyderabad.",
+    "aliases": [
+      "Hyderabadi Dum Biryani"
+    ],
+    "typical_ingredients": [
+      "Basmati rice",
+      "Meat or vegetables",
+      "Curd",
+      "Spices",
+      "Ghee or vegetable oil",
+      "Salt"
+    ],
+    "variation_notes": "Kachchi and pakki methods differ.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_POHA",
+    "name": "Poha",
+    "category": "regional_dish",
+    "description": "Seasoned flattened rice dish.",
+    "aliases": [
+      "Pohe",
+      "Kanda Poha",
+      "Aval Upma"
+    ],
+    "typical_ingredients": [
+      "Flattened rice",
+      "Turmeric",
+      "Mustard seeds",
+      "Vegetable oil",
+      "Salt"
+    ],
+    "variation_notes": "Onion, peanuts, potato, sev or lemon vary by region.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_DHOKLA",
+    "name": "Dhokla",
+    "category": "regional_dish",
+    "description": "Gujarati steamed savoury cake.",
+    "aliases": [
+      "Khaman Dhokla"
+    ],
+    "typical_ingredients": [
+      "Gram flour",
+      "Curd or water",
+      "Leavening agent",
+      "Salt",
+      "Mustard seeds"
+    ],
+    "variation_notes": "Traditional dhokla uses fermented rice and pulse batter; khaman is often distinguished from it.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_THEPLA",
+    "name": "Thepla",
+    "category": "regional_dish",
+    "description": "Gujarati spiced flatbread.",
+    "aliases": [
+      "Methi Thepla"
+    ],
+    "typical_ingredients": [
+      "Whole wheat flour",
+      "Fenugreek leaves",
+      "Spices",
+      "Salt",
+      "Vegetable oil"
+    ],
+    "variation_notes": "Bottle gourd may replace fenugreek. Curd is optional.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_UNDHIYU",
+    "name": "Undhiyu",
+    "category": "regional_dish",
+    "description": "Gujarati mixed winter vegetable dish.",
+    "aliases": [
+      "Oondhiyu"
+    ],
+    "typical_ingredients": [
+      "Flat beans",
+      "Root vegetables",
+      "Brinjal",
+      "Fenugreek dumplings",
+      "Spices",
+      "Vegetable oil"
+    ],
+    "variation_notes": "Surti and Kathiawadi styles differ.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_MISAL_PAV",
+    "name": "Misal Pav",
+    "category": "regional_dish",
+    "description": "Maharashtrian spicy sprout curry with bread rolls.",
+    "aliases": [
+      "Misal"
+    ],
+    "typical_ingredients": [
+      "Sprouted moth beans",
+      "Spices",
+      "Farsan",
+      "Pav",
+      "Vegetable oil",
+      "Salt"
+    ],
+    "variation_notes": "Pune, Kolhapuri and other styles differ.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_PAV_BHAJI",
+    "name": "Pav Bhaji",
+    "category": "regional_dish",
+    "description": "Mashed vegetable curry with buttered bread rolls.",
+    "aliases": [
+      "Bhaji Pav"
+    ],
+    "typical_ingredients": [
+      "Potato",
+      "Tomato",
+      "Mixed vegetables",
+      "Pav bhaji masala",
+      "Butter",
+      "Pav"
+    ],
+    "variation_notes": "Vegetable mix and amount of butter vary.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_VADA_PAV",
+    "name": "Vada Pav",
+    "category": "regional_dish",
+    "description": "Potato fritter in a bread roll.",
+    "aliases": [
+      "Wada Pav",
+      "Batata Vada Pav"
+    ],
+    "typical_ingredients": [
+      "Potato",
+      "Gram flour",
+      "Pav",
+      "Spices",
+      "Vegetable oil"
+    ],
+    "variation_notes": "Chutneys vary.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_SABUDANA_KHICHDI",
+    "name": "Sabudana Khichdi",
+    "category": "regional_dish",
+    "description": "Sautéed tapioca pearl dish.",
+    "aliases": [
+      "Sago Khichdi"
+    ],
+    "typical_ingredients": [
+      "Tapioca pearls",
+      "Peanuts",
+      "Ghee or vegetable oil",
+      "Salt"
+    ],
+    "variation_notes": "Fasting recipes may use rock salt; potato is common but optional.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_DAL_BAATI_CHURMA",
+    "name": "Dal Baati Churma",
+    "category": "regional_dish",
+    "description": "Rajasthani meal of lentils, baked wheat balls and sweet crumble.",
+    "aliases": [
+      "Dal Bati Churma"
+    ],
+    "typical_ingredients": [
+      "Lentils",
+      "Whole wheat flour",
+      "Ghee",
+      "Sugar or jaggery",
+      "Spices",
+      "Salt"
+    ],
+    "variation_notes": "Dal mix and churma recipe vary.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_SARSON_KA_SAAG",
+    "name": "Sarson ka Saag",
+    "category": "regional_dish",
+    "description": "Punjabi cooked mustard greens.",
+    "aliases": [
+      "Sarson da Saag"
+    ],
+    "typical_ingredients": [
+      "Mustard greens",
+      "Spices",
+      "Salt",
+      "Ghee or vegetable oil"
+    ],
+    "variation_notes": "Spinach, bathua or maize flour are often added.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_MAKKI_ROTI",
+    "name": "Makki ki Roti",
+    "category": "regional_dish",
+    "description": "North Indian maize flour flatbread.",
+    "aliases": [
+      "Makki di Roti",
+      "Maize Roti"
+    ],
+    "typical_ingredients": [
+      "Maize flour",
+      "Water",
+      "Salt"
+    ],
+    "variation_notes": "Served with ghee or butter in many households.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_CHOLE_BHATURE",
+    "name": "Chole Bhature",
+    "category": "regional_dish",
+    "description": "North Indian chickpea curry with fried leavened bread.",
+    "aliases": [
+      "Chana Bhatura"
+    ],
+    "typical_ingredients": [
+      "Chickpeas",
+      "Refined wheat flour",
+      "Curd or leavening agent",
+      "Spices",
+      "Vegetable oil",
+      "Salt"
+    ],
+    "variation_notes": "Gravy and dough recipes vary.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_KADHI",
+    "name": "Kadhi",
+    "category": "regional_dish",
+    "description": "Curd and gram flour gravy.",
+    "aliases": [
+      "Karhi"
+    ],
+    "typical_ingredients": [
+      "Curd",
+      "Gram flour",
+      "Spices",
+      "Salt",
+      "Water"
+    ],
+    "variation_notes": "Punjabi versions often include pakoras; Gujarati versions are thinner and sweetish.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_LITTI_CHOKHA",
+    "name": "Litti Chokha",
+    "category": "regional_dish",
+    "description": "Stuffed wheat balls with mashed vegetables from Bihar and nearby areas.",
+    "aliases": [
+      "Litti with Chokha"
+    ],
+    "typical_ingredients": [
+      "Whole wheat flour",
+      "Roasted gram flour",
+      "Brinjal",
+      "Potato",
+      "Tomato",
+      "Mustard oil",
+      "Spices",
+      "Salt"
+    ],
+    "variation_notes": "Litti may be baked or roasted; chokha ingredients vary.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_MACHER_JHOL",
+    "name": "Macher Jhol",
+    "category": "regional_dish",
+    "description": "Bengali light fish stew.",
+    "aliases": [
+      "Machher Jhol",
+      "Bengali Fish Jhol"
+    ],
+    "typical_ingredients": [
+      "Fish",
+      "Mustard oil",
+      "Turmeric",
+      "Spices",
+      "Salt"
+    ],
+    "variation_notes": "Vegetables and fish species vary.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_SHUKTO",
+    "name": "Shukto",
+    "category": "regional_dish",
+    "description": "Bengali mildly bitter mixed vegetable dish.",
+    "aliases": [
+      "Shukta"
+    ],
+    "typical_ingredients": [
+      "Bitter gourd",
+      "Mixed vegetables",
+      "Spices",
+      "Vegetable oil",
+      "Salt"
+    ],
+    "variation_notes": "Milk, poppy or mustard paste is used in some recipes.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_RASGULLA",
+    "name": "Rasgulla",
+    "category": "regional_dish",
+    "description": "Eastern Indian chhena balls in syrup.",
+    "aliases": [
+      "Rosogolla",
+      "Rasagola"
+    ],
+    "typical_ingredients": [
+      "Chhena",
+      "Sugar",
+      "Water"
+    ],
+    "variation_notes": "Bengali and Odia styles differ in colour and texture.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_THUKPA",
+    "name": "Thukpa",
+    "category": "regional_dish",
+    "description": "Himalayan noodle soup.",
+    "aliases": [
+      "Thukpa Noodle Soup"
+    ],
+    "typical_ingredients": [
+      "Noodles",
+      "Broth",
+      "Vegetables",
+      "Salt"
+    ],
+    "variation_notes": "May contain meat or egg.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_MASOR_TENGA",
+    "name": "Masor Tenga",
+    "category": "regional_dish",
+    "description": "Assamese sour fish curry.",
+    "aliases": [
+      "Masor Tenga Anja",
+      "Assamese Tenga Fish Curry"
+    ],
+    "typical_ingredients": [
+      "Fish",
+      "Souring agent",
+      "Mustard oil",
+      "Turmeric",
+      "Salt"
+    ],
+    "variation_notes": "Tomato, elephant apple or lemon may provide sourness.",
+    "is_active": true
+  },
+  {
+    "external_key": "FOOD_ROGAN_JOSH",
+    "name": "Rogan Josh",
+    "category": "regional_dish",
+    "description": "Kashmiri aromatic meat curry.",
+    "aliases": [
+      "Roghan Josh"
+    ],
+    "typical_ingredients": [
+      "Lamb or goat meat",
+      "Kashmiri chilli",
+      "Spices",
+      "Ghee or vegetable oil",
+      "Salt"
+    ],
+    "variation_notes": "Curd, onion, tomato and garlic use differs between traditions.",
+    "is_active": true
+  }
+]
