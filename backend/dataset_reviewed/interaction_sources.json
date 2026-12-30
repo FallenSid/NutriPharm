@@ -110,16 +110,6 @@
     "note": "NIH fact sheet on vitamin K; relevant to vitamin K intake and warfarin, but food-specific composition and clinical implications require separate confirmation."
   },
   {
-    "interaction_key": "INT_METFORMIN_VITAMIN_B12",
-    "source_key": "SRC_PNS_DRUG_NUTRIENT",
-    "note": "General drug–nutrient interaction review; exact medicine/nutrient coverage must be confirmed in the source text."
-  },
-  {
-    "interaction_key": "INT_METFORMIN_VITAMIN_B12",
-    "source_key": "SRC_MERCK_NUTRIENT_DRUG",
-    "note": "General nutrient–drug interaction reference; exact medicine/nutrient coverage must be confirmed in the source text."
-  },
-  {
     "interaction_key": "INT_OMEPRAZOLE_VITAMIN_B12",
     "source_key": "SRC_PNS_DRUG_NUTRIENT",
     "note": "General drug–nutrient interaction review; exact medicine/nutrient coverage must be confirmed in the source text."
@@ -166,26 +156,6 @@
   },
   {
     "interaction_key": "INT_SULFASALAZINE_VITAMIN_B9",
-    "source_key": "SRC_MERCK_NUTRIENT_DRUG",
-    "note": "General nutrient–drug interaction reference; exact medicine/nutrient coverage must be confirmed in the source text."
-  },
-  {
-    "interaction_key": "INT_ISONIAZID_VITAMIN_B6",
-    "source_key": "SRC_PNS_DRUG_NUTRIENT",
-    "note": "General drug–nutrient interaction review; exact medicine/nutrient coverage must be confirmed in the source text."
-  },
-  {
-    "interaction_key": "INT_ISONIAZID_VITAMIN_B6",
-    "source_key": "SRC_MERCK_NUTRIENT_DRUG",
-    "note": "General nutrient–drug interaction reference; exact medicine/nutrient coverage must be confirmed in the source text."
-  },
-  {
-    "interaction_key": "INT_PREDNISOLONE_CALCIUM",
-    "source_key": "SRC_PNS_DRUG_NUTRIENT",
-    "note": "General drug–nutrient interaction review; exact medicine/nutrient coverage must be confirmed in the source text."
-  },
-  {
-    "interaction_key": "INT_PREDNISOLONE_CALCIUM",
     "source_key": "SRC_MERCK_NUTRIENT_DRUG",
     "note": "General nutrient–drug interaction reference; exact medicine/nutrient coverage must be confirmed in the source text."
   }

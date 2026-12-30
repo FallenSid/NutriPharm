@@ -403,7 +403,9 @@ def import_datasets(session_factory: Any, dataset_dir: Path = DEFAULT_DATASET_DI
                     for row in data[filename]:
                         if filename == "medicine_ingredients.json" and (row["medicine_key"], row["ingredient_key"]) == DABIGATRAN_PAIR:
                             continue
-                        resolved = {key: ids[key][row[key]] for key in key_fields}
+                        # Natural-key fields such as brand_name participate in
+                        # duplicate detection but are not external-key lookups.
+                        resolved = {key: ids[key][row[key]] for key in key_fields if key in ids}
                         values = _model_values(filename, row, resolved)
                         if filename == "food_component_links.json" and values["source_id"] is not None:
                             if session.get(Source, values["source_id"]) is None:
