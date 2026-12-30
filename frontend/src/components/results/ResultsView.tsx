@@ -69,11 +69,11 @@ export function ResultsView() {
 
   return (
     <div className="space-y-8">
-      {data.dataStatus === "demonstration" && (
+      {data.dataStatus === "prototype" && (
         <div className="flex items-start gap-3 rounded-xl border border-dashed border-sage bg-white px-4 py-3 text-sm text-ink/80">
           <FlaskConical className="mt-0.5 h-4 w-4 shrink-0 text-forest" aria-hidden="true" />
           <p>
-            <strong className="font-semibold text-forest">Demonstration data.</strong> These findings come from a small
+            <strong className="font-semibold text-forest">Research prototype.</strong> These findings come from a small
             sample dataset built for this prototype. They are preliminary and have not been clinically verified.
           </p>
         </div>

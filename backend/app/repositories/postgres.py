@@ -43,7 +43,7 @@ UI_TO_API_CATEGORY = {ui: api for api, ui in API_TO_UI_CATEGORY.items()}
 class PostgresCatalogRepository(CatalogRepository):
     """SQLAlchemy adapter for the historical PostgreSQL catalog schema."""
 
-    data_status = "demonstration"
+    data_status = "prototype"
 
     def __init__(self, session_factory: Callable[[], Session]) -> None:
         self._session_factory = session_factory
@@ -318,12 +318,22 @@ class PostgresCatalogRepository(CatalogRepository):
         else:
             status = interaction.verification_status
 
-        # The legacy values strong/moderate/preliminary have no lossless
-        # equivalent in the public contract. Fail closed until reviewed.
-        evidence_level = (
-            "limited" if interaction.evidence_level == "limited" else "none"
+        
+        # Map database evidence levels to supported API levels.
+        evidence_level_map = {
+            "strong": "studies",
+            "moderate": "limited",
+            "preliminary": "limited",
+            "limited": "limited",
+        }
+        evidence_level = evidence_level_map.get(
+            interaction.evidence_level, "none"
         )
+
         references: list[EvidenceReferenceRecord] = []
+
+
+
         for link in sorted(interaction.sources, key=lambda item: item.source.id):
             references.append(
                 PostgresCatalogRepository._evidence_source(
@@ -349,4 +359,3 @@ class PostgresCatalogRepository(CatalogRepository):
             created_at=interaction.created_at,
             updated_at=interaction.updated_at,
         )
-

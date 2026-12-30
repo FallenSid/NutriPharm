@@ -32,7 +32,7 @@ export const interactionRecords: InteractionRecord[] = [
     references: [
       placeholderRef("Warfarin prescribing information — dietary vitamin K", "Drug label (placeholder, verify)"),
     ],
-    dataStatus: "demonstration",
+    dataStatus: "prototype",
   },
   {
     id: "ix-warfarin-grapefruit",
@@ -48,7 +48,7 @@ export const interactionRecords: InteractionRecord[] = [
       "Keep intake consistent if you do consume it.",
     ],
     references: [placeholderRef("Grapefruit–drug interaction reviews", "Placeholder, verify")],
-    dataStatus: "demonstration",
+    dataStatus: "prototype",
   },
   {
     id: "ix-warfarin-mango",
@@ -64,7 +64,7 @@ export const interactionRecords: InteractionRecord[] = [
       "Report unusual bruising or bleeding to your doctor promptly.",
     ],
     references: [placeholderRef("Case-report literature on warfarin and mango", "Placeholder, verify")],
-    dataStatus: "demonstration",
+    dataStatus: "prototype",
   },
   {
     id: "ix-warfarin-tea",
@@ -80,7 +80,7 @@ export const interactionRecords: InteractionRecord[] = [
       "Discuss unusually high intake with your doctor.",
     ],
     references: [placeholderRef("Case reports: green tea and warfarin", "Placeholder, verify")],
-    dataStatus: "demonstration",
+    dataStatus: "prototype",
   },
   {
     id: "ix-atorvastatin-grapefruit",
@@ -98,7 +98,7 @@ export const interactionRecords: InteractionRecord[] = [
       "Report unexplained muscle pain or weakness to your doctor.",
     ],
     references: [placeholderRef("Atorvastatin prescribing information — grapefruit juice", "Drug label (placeholder, verify)")],
-    dataStatus: "demonstration",
+    dataStatus: "prototype",
   },
   {
     id: "ix-atorvastatin-pomegranate",
@@ -111,7 +111,7 @@ export const interactionRecords: InteractionRecord[] = [
       "Pomegranate juice has shown enzyme-inhibiting activity in laboratory settings. Whether this matters for statins in people eating normal amounts is not well established.",
     precautions: ["Ask your pharmacist if you drink pomegranate juice daily."],
     references: [placeholderRef("Pomegranate juice and CYP3A research", "Placeholder, verify")],
-    dataStatus: "demonstration",
+    dataStatus: "prototype",
   },
   {
     id: "ix-amlodipine-grapefruit",
@@ -127,7 +127,7 @@ export const interactionRecords: InteractionRecord[] = [
       "Keep grapefruit intake consistent and discuss it with your pharmacist.",
     ],
     references: [placeholderRef("Amlodipine–grapefruit pharmacokinetic studies", "Placeholder, verify")],
-    dataStatus: "demonstration",
+    dataStatus: "prototype",
   },
   {
     id: "ix-levothyroxine-coffee",
@@ -146,7 +146,7 @@ export const interactionRecords: InteractionRecord[] = [
       "Keep timing consistent day to day.",
     ],
     references: [placeholderRef("Studies on coffee and levothyroxine absorption", "Placeholder, verify")],
-    dataStatus: "demonstration",
+    dataStatus: "prototype",
   },
   {
     id: "ix-levothyroxine-dairy",
@@ -162,7 +162,7 @@ export const interactionRecords: InteractionRecord[] = [
       "Do not change your dose without medical advice.",
     ],
     references: [placeholderRef("Calcium and levothyroxine absorption", "Placeholder, verify")],
-    dataStatus: "demonstration",
+    dataStatus: "prototype",
   },
   {
     id: "ix-ciprofloxacin-milk-curd",
@@ -180,7 +180,7 @@ export const interactionRecords: InteractionRecord[] = [
       "Complete the full antibiotic course as prescribed.",
     ],
     references: [placeholderRef("Ciprofloxacin prescribing information — dairy products", "Drug label (placeholder, verify)")],
-    dataStatus: "demonstration",
+    dataStatus: "prototype",
   },
   {
     id: "ix-ciprofloxacin-other-dairy",
@@ -193,7 +193,7 @@ export const interactionRecords: InteractionRecord[] = [
       "By the same calcium-binding mechanism seen with milk and yogurt, other calcium-rich dairy foods might also reduce absorption, though they are less studied.",
     precautions: ["Ask your pharmacist how far apart to space dairy foods and your dose."],
     references: [placeholderRef("Fluoroquinolone–polyvalent cation interactions", "Placeholder, verify")],
-    dataStatus: "demonstration",
+    dataStatus: "prototype",
   },
   {
     id: "ix-doxycycline-dairy",
@@ -209,7 +209,7 @@ export const interactionRecords: InteractionRecord[] = [
       "Take with a full glass of water and stay upright after dosing, as directed.",
     ],
     references: [placeholderRef("Doxycycline absorption and dairy studies", "Placeholder, verify")],
-    dataStatus: "demonstration",
+    dataStatus: "prototype",
   },
   {
     id: "ix-raas-potassium",
@@ -227,6 +227,6 @@ export const interactionRecords: InteractionRecord[] = [
       "Ask about periodic potassium checks if you have kidney problems.",
     ],
     references: [placeholderRef("ACE inhibitor / ARB labelling — hyperkalaemia", "Drug label (placeholder, verify)")],
-    dataStatus: "demonstration",
+    dataStatus: "prototype",
   },
 ];

@@ -75,7 +75,7 @@ export function mockCheckCompatibility(request: CompatibilityCheckRequest): Comp
         "Read the patient information leaflet for your medicine for any food advice.",
       ],
       references: [],
-      dataStatus: "demonstration",
+      dataStatus: "prototype",
     })),
   );
 
@@ -85,7 +85,7 @@ export function mockCheckCompatibility(request: CompatibilityCheckRequest): Comp
     totalCombinations: results.length,
     summary: { known: 0, potential: 0, insufficient: results.length },
     results,
-    dataStatus: "demonstration",
+    dataStatus: "prototype",
     generatedAt: new Date().toISOString(),
   };
 }

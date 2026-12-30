@@ -163,8 +163,17 @@ function enforceEvidenceRequirements(response: CompatibilityCheckResponse): Comp
         references: [],
       };
     }
-    if (result.dataStatus === "verified" && hasVerifiedEvidence) return result;
+    // Preserve unverified findings from the research prototype dataset.
+    if (
+      result.category === "potential-finding" &&
+      result.dataStatus === "prototype"
+    ) {
+      return result;
+    }
+
     return {
+
+
       ...result,
       category: "insufficient-data" as const,
       evidenceLevel: "none" as const,

@@ -6,7 +6,7 @@ from app.domain import FoodCategoryId, FoodRecord, InteractionRule, MedicineReco
 class InMemoryCatalogRepository:
     """Empty by default; tests may pass isolated synthetic fixtures."""
 
-    data_status = "demonstration"
+    data_status = "prototype"
 
     def __init__(
         self,

@@ -83,7 +83,7 @@ export type FindingCategory =
 
 export type EvidenceLevel = "label" | "studies" | "limited" | "none";
 
-export type DataStatus = "demonstration" | "verified";
+export type DataStatus = "prototype" | "verified";
 
 export interface EvidenceReference {
   title: string;

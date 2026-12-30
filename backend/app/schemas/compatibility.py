@@ -8,7 +8,7 @@ from app.schemas.common import ApiModel
 
 FindingCategory = Literal["known-interaction", "potential-finding", "insufficient-data"]
 EvidenceLevel = Literal["label", "studies", "limited", "none"]
-DataStatus = Literal["demonstration", "verified"]
+DataStatus = Literal["prototype", "verified"]
 
 
 class CompatibilityCheckRequest(ApiModel):
