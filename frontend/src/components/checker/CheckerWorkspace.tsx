@@ -70,7 +70,13 @@ export function CheckerWorkspace() {
         const params = new URLSearchParams(window.location.search);
         const m = [...new Set(params.get("m")?.split(",").map((id) => id.trim()).filter(Boolean) ?? [])];
         const f = [...new Set(params.get("f")?.split(",").map((id) => id.trim()).filter(Boolean) ?? [])];
-        if (m.length || f.length) await applyIds(m, f, catalogue.foods);
+        if (m.length || f.length) {
+          try {
+            await applyIds(m, f, catalogue.foods);
+          } catch {
+            setRestoreWarning("Some saved items could not be restored. Check the API connection and try again.");
+          }
+        }
       } catch {
         if (!cancelled) setFoodsError("Could not load the food catalogue. Please refresh the page.");
       } finally {

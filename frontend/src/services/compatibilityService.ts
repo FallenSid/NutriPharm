@@ -12,6 +12,12 @@ export const isApiMode = mode === "api";
 interface Envelope<T> { data: T }
 interface ListEnvelope<T> { data: T[]; meta: { count: number; limit: number; query: string | null } }
 interface ApiErrorEnvelope { error?: { code?: string; message?: string } }
+class ApiRequestError extends Error {
+  constructor(message: string, readonly status: number) {
+    super(message);
+    this.name = "ApiRequestError";
+  }
+}
 interface ApiMedicine { id: number; name: string; generic_name: string; brand_names: string[]; active_ingredients: string[]; matched_on: {field: string; value: string} | null; }
 interface ApiMedicineDetail { id: number; name: string; generic_name: string; drug_class: string | null; brands: {brand_name: string}[]; active_ingredients: {name: string}[]; }
 interface ApiFoodSearch { id: number; name: string; category: string; aliases: string[]; }
@@ -34,7 +40,7 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
   if (!response.ok) {
     const body = await response.json().catch(() => null) as ApiErrorEnvelope | null;
     const message = body?.error?.message?.trim();
-    throw new Error(message || `NutriPharm API request failed (${response.status}).`);
+    throw new ApiRequestError(message || `NutriPharm API request failed (${response.status}).`, response.status);
   }
   return response.json() as Promise<T>;
 }
@@ -65,13 +71,24 @@ export async function findFoodByName(query: string): Promise<Food | null> {
   return foods.find((food) => food.name.toLowerCase().includes(query.toLowerCase())) ?? foods[0] ?? null;
 }
 export async function getMedicinesByIds(ids: string[]): Promise<Medicine[]> {
-  if (!ids.length) return [];
-  if (!isApiMode) return mockDelay(mockGetMedicinesByIds(ids), 20);
-  const found = await Promise.all(ids.map(async (id) => {
-    const m = (await request<Envelope<ApiMedicineDetail>>(`/medicines/${encodeURIComponent(id)}`)).data;
-    return { id: String(m.id), genericName: m.generic_name, activeIngredients: m.active_ingredients.map((i) => i.name), drugClass: m.drug_class ?? undefined, brands: m.brands.map((b) => b.brand_name) };
+  const normalizedIds = [...new Set(ids.flatMap((id) => {
+    const value = id.trim();
+    if (!/^\d+$/.test(value)) return [];
+    const canonical = value.replace(/^0+/, "");
+    return canonical ? [canonical] : [];
+  }))];
+  if (!normalizedIds.length) return [];
+  if (!isApiMode) return mockDelay(mockGetMedicinesByIds(normalizedIds), 20);
+  const found = await Promise.all(normalizedIds.map(async (id) => {
+    try {
+      const m = (await request<Envelope<ApiMedicineDetail>>(`/medicines/${encodeURIComponent(id)}`)).data;
+      return { id: String(m.id), genericName: m.generic_name, activeIngredients: m.active_ingredients.map((i) => i.name), drugClass: m.drug_class ?? undefined, brands: m.brands.map((b) => b.brand_name) };
+    } catch (error) {
+      if (error instanceof ApiRequestError && (error.status === 404 || error.status === 422)) return null;
+      throw error;
+    }
   }));
-  return found;
+  return found.filter((medicine): medicine is NonNullable<typeof medicine> => medicine !== null);
 }
 export async function getFoodCategories(): Promise<FoodCategory[]> {
   if (!isApiMode) return mockDelay(mockGetFoodCatalogue().categories);
@@ -103,13 +120,31 @@ export async function getFoodCatalogue(): Promise<{ foods: Food[]; categories: F
   return { foods, categories };
 }
 export async function checkCompatibility(requestBody: CompatibilityCheckRequest): Promise<CompatibilityCheckResponse> {
-  if (!isApiMode) return mockDelay(mockCheckCompatibility(requestBody), 250);
+  const medicineIds = normalizeIdentifiers(requestBody.medicineIds, "medicineIds");
+  const foodIds = normalizeIdentifiers(requestBody.foodIds, "foodIds");
+  const normalizedRequest = { medicineIds, foodIds };
+  if (!isApiMode) return mockDelay(mockCheckCompatibility(normalizedRequest), 250);
   const response = await request<CompatibilityCheckResponse>("/compatibility/check", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(requestBody),
+    body: JSON.stringify(normalizedRequest),
   });
   return enforceEvidenceRequirements(response);
+}
+
+function normalizeIdentifiers(identifiers: string[], field: "medicineIds" | "foodIds"): string[] {
+  const normalized = new Set<string>();
+  for (const identifier of identifiers) {
+    const value = identifier.trim();
+    if (!/^\d+$/.test(value)) {
+      throw new Error(`${field} must contain positive integer IDs.`);
+    }
+    const canonical = value.replace(/^0+/, "");
+    if (!canonical) throw new Error(`${field} must contain positive integer IDs.`);
+    normalized.add(canonical);
+  }
+  if (normalized.size === 0) throw new Error(`${field} must contain at least one ID.`);
+  return [...normalized];
 }
 
 function enforceEvidenceRequirements(response: CompatibilityCheckResponse): CompatibilityCheckResponse {
@@ -121,10 +156,10 @@ function enforceEvidenceRequirements(response: CompatibilityCheckResponse): Comp
       return {
         ...result,
         evidenceLevel: "none" as const,
-        summary: "No reviewed evidence is available for this combination. This is not evidence that it is safe.",
-        explanation: "The connected API did not provide a reviewed interaction record for this combination.",
+        summary: result.summary.trim() || "No reviewed evidence is available for this combination. This is not evidence that it is safe.",
+        explanation: result.explanation.trim() || "No reviewed evidence is available for this combination. This does not establish that the combination is safe.",
         clinicalSignificance: undefined,
-        precautions: ["Ask a pharmacist or doctor if you are unsure about this combination."],
+        precautions: result.precautions.length ? result.precautions : ["Ask a pharmacist or doctor if you are unsure about this combination."],
         references: [],
       };
     }
