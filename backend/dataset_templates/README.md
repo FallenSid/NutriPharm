@@ -1,6 +1,6 @@
-# NutriPharm catalogue dataset templates
+# NutriPharm catalogue datasets
 
-The ten JSON files below contain illustrative template rows. Values prefixed with `Example` or `EXAMPLE_ONLY_`, and all interaction/source rows, are nonclinical placeholders. They are not real products, ingredients, evidence, citations, or clinical claims. Do not load placeholder interaction rows into a live catalogue.
+The ten JSON files below are populated staging datasets, not merely illustrative templates. Structural validity does not establish product identity, food composition, source support, or clinical accuracy. In particular, all interaction rows currently have `verification_status: "unverified"`; some reviewer notes identify recalled citations that have not been retrieved, most interaction rows have no linked source, and food-component links do not identify row-level sources. Do not treat interaction content as reviewed clinical evidence or load it into a live catalogue until a qualified review has checked each claim and its supporting source. See `../dataset_reviewed/dataset_reaudit_report.md` for the fresh structural and provenance audit.
 
 ## Files and model fields
 

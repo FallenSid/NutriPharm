@@ -1,1 +1,192 @@
-[]
+[
+  {
+    "interaction_key": "INT_ATORVASTATIN_GRAPEFRUIT",
+    "source_key": "SRC_CMAJ_GRAPEFRUIT",
+    "note": "Catalogue review specifically about grapefruit–medication interactions; whole-fruit applicability should be checked against the source text."
+  },
+  {
+    "interaction_key": "INT_CICLOSPORIN_GRAPEFRUIT",
+    "source_key": "SRC_CMAJ_GRAPEFRUIT",
+    "note": "Catalogue review specifically about grapefruit–medication interactions; whole-fruit applicability should be checked against the source text."
+  },
+  {
+    "interaction_key": "INT_TACROLIMUS_GRAPEFRUIT",
+    "source_key": "SRC_CMAJ_GRAPEFRUIT",
+    "note": "Catalogue review specifically about grapefruit–medication interactions; whole-fruit applicability should be checked against the source text."
+  },
+  {
+    "interaction_key": "INT_TACROLIMUS_GRAPEFRUIT_JUICE",
+    "source_key": "SRC_CMAJ_GRAPEFRUIT",
+    "note": "Catalogue review specifically about grapefruit–medication interactions; whole-fruit applicability should be checked against the source text."
+  },
+  {
+    "interaction_key": "INT_AMIODARONE_GRAPEFRUIT",
+    "source_key": "SRC_CMAJ_GRAPEFRUIT",
+    "note": "Catalogue review specifically about grapefruit–medication interactions; whole-fruit applicability should be checked against the source text."
+  },
+  {
+    "interaction_key": "INT_CICLOSPORIN_GRAPEFRUIT_JUICE",
+    "source_key": "SRC_CMAJ_GRAPEFRUIT",
+    "note": "Catalogue review specifically about grapefruit–medication interactions; whole-fruit applicability should be checked against the source text."
+  },
+  {
+    "interaction_key": "INT_NIFEDIPINE_GRAPEFRUIT_JUICE",
+    "source_key": "SRC_BAILEY_GFJ_1998",
+    "note": "Review specifically about grapefruit juice–drug interactions; confirm that the named medicine is discussed in the full text before treating this as supporting evidence."
+  },
+  {
+    "interaction_key": "INT_CARBAMAZEPINE_GRAPEFRUIT_JUICE",
+    "source_key": "SRC_BAILEY_GFJ_1998",
+    "note": "Review specifically about grapefruit juice–drug interactions; confirm that the named medicine is discussed in the full text before treating this as supporting evidence."
+  },
+  {
+    "interaction_key": "INT_ATORVASTATIN_GRAPEFRUIT_JUICE",
+    "source_key": "SRC_BAILEY_GFJ_1998",
+    "note": "Review specifically about grapefruit juice–drug interactions; confirm that the named medicine is discussed in the full text before treating this as supporting evidence."
+  },
+  {
+    "interaction_key": "INT_VERAPAMIL_GRAPEFRUIT_JUICE",
+    "source_key": "SRC_BAILEY_GFJ_1998",
+    "note": "Review specifically about grapefruit juice–drug interactions; confirm that the named medicine is discussed in the full text before treating this as supporting evidence."
+  },
+  {
+    "interaction_key": "INT_COLCHICINE_GRAPEFRUIT_JUICE",
+    "source_key": "SRC_BAILEY_GFJ_1998",
+    "note": "Review specifically about grapefruit juice–drug interactions; confirm that the named medicine is discussed in the full text before treating this as supporting evidence."
+  },
+  {
+    "interaction_key": "INT_COLCHICINE_GRAPEFRUIT",
+    "source_key": "SRC_BAILEY_GFJ_1998",
+    "note": "Review specifically about grapefruit juice–drug interactions; confirm that the named medicine is discussed in the full text before treating this as supporting evidence."
+  },
+  {
+    "interaction_key": "INT_FEXOFENADINE_GRAPEFRUIT_JUICE",
+    "source_key": "SRC_BAILEY_UPTAKE_2010",
+    "note": "Review specifically addresses fruit-juice inhibition of uptake transport; verify the drug/juice details in the full text."
+  },
+  {
+    "interaction_key": "INT_FEXOFENADINE_ORANGE_JUICE",
+    "source_key": "SRC_BAILEY_UPTAKE_2010",
+    "note": "Review specifically addresses fruit-juice inhibition of uptake transport; verify the drug/juice details in the full text."
+  },
+  {
+    "interaction_key": "INT_LEVOTHYROXINE_GRAPEFRUIT_JUICE",
+    "source_key": "SRC_LILJA_GFJ_LT4_2005",
+    "note": "Specific clinical study on grapefruit juice and levothyroxine absorption; source record is a citation lead and has not been retrieved here."
+  },
+  {
+    "interaction_key": "INT_LEVOTHYROXINE_GRAPEFRUIT_JUICE",
+    "source_key": "SRC_LT4_FOOD_SR_2021",
+    "note": "Systematic review specifically on levothyroxine interactions with food and dietary supplements; check the exact food/component and formulation in the review."
+  },
+  {
+    "interaction_key": "INT_LEVOTHYROXINE_BLACK_COFFEE",
+    "source_key": "SRC_LT4_FOOD_SR_2021",
+    "note": "Systematic review specifically on levothyroxine interactions with food and dietary supplements; check the exact food/component and formulation in the review."
+  },
+  {
+    "interaction_key": "INT_LEVOTHYROXINE_DIETARY_FIBRE",
+    "source_key": "SRC_LT4_FOOD_SR_2021",
+    "note": "Systematic review specifically on levothyroxine interactions with food and dietary supplements; check the exact food/component and formulation in the review."
+  },
+  {
+    "interaction_key": "INT_LEVOTHYROXINE_CALCIUM",
+    "source_key": "SRC_LT4_FOOD_SR_2021",
+    "note": "Systematic review specifically on levothyroxine interactions with food and dietary supplements; check the exact food/component and formulation in the review."
+  },
+  {
+    "interaction_key": "INT_WARFARIN_VITAMIN_K",
+    "source_key": "SRC_ODS_VITAMINK_HP",
+    "note": "NIH fact sheet on vitamin K; relevant to vitamin K intake and warfarin, but food-specific composition and clinical implications require separate confirmation."
+  },
+  {
+    "interaction_key": "INT_WARFARIN_SPINACH",
+    "source_key": "SRC_ODS_VITAMINK_HP",
+    "note": "NIH fact sheet on vitamin K; relevant to vitamin K intake and warfarin, but food-specific composition and clinical implications require separate confirmation."
+  },
+  {
+    "interaction_key": "INT_WARFARIN_MUSTARD_GREENS",
+    "source_key": "SRC_ODS_VITAMINK_HP",
+    "note": "NIH fact sheet on vitamin K; relevant to vitamin K intake and warfarin, but food-specific composition and clinical implications require separate confirmation."
+  },
+  {
+    "interaction_key": "INT_METFORMIN_VITAMIN_B12",
+    "source_key": "SRC_PNS_DRUG_NUTRIENT",
+    "note": "General drug–nutrient interaction review; exact medicine/nutrient coverage must be confirmed in the source text."
+  },
+  {
+    "interaction_key": "INT_METFORMIN_VITAMIN_B12",
+    "source_key": "SRC_MERCK_NUTRIENT_DRUG",
+    "note": "General nutrient–drug interaction reference; exact medicine/nutrient coverage must be confirmed in the source text."
+  },
+  {
+    "interaction_key": "INT_OMEPRAZOLE_VITAMIN_B12",
+    "source_key": "SRC_PNS_DRUG_NUTRIENT",
+    "note": "General drug–nutrient interaction review; exact medicine/nutrient coverage must be confirmed in the source text."
+  },
+  {
+    "interaction_key": "INT_OMEPRAZOLE_VITAMIN_B12",
+    "source_key": "SRC_MERCK_NUTRIENT_DRUG",
+    "note": "General nutrient–drug interaction reference; exact medicine/nutrient coverage must be confirmed in the source text."
+  },
+  {
+    "interaction_key": "INT_PANTOPRAZOLE_VITAMIN_B12",
+    "source_key": "SRC_PNS_DRUG_NUTRIENT",
+    "note": "General drug–nutrient interaction review; exact medicine/nutrient coverage must be confirmed in the source text."
+  },
+  {
+    "interaction_key": "INT_PANTOPRAZOLE_VITAMIN_B12",
+    "source_key": "SRC_MERCK_NUTRIENT_DRUG",
+    "note": "General nutrient–drug interaction reference; exact medicine/nutrient coverage must be confirmed in the source text."
+  },
+  {
+    "interaction_key": "INT_OMEPRAZOLE_MAGNESIUM",
+    "source_key": "SRC_PNS_DRUG_NUTRIENT",
+    "note": "General drug–nutrient interaction review; exact medicine/nutrient coverage must be confirmed in the source text."
+  },
+  {
+    "interaction_key": "INT_OMEPRAZOLE_MAGNESIUM",
+    "source_key": "SRC_MERCK_NUTRIENT_DRUG",
+    "note": "General nutrient–drug interaction reference; exact medicine/nutrient coverage must be confirmed in the source text."
+  },
+  {
+    "interaction_key": "INT_PANTOPRAZOLE_MAGNESIUM",
+    "source_key": "SRC_PNS_DRUG_NUTRIENT",
+    "note": "General drug–nutrient interaction review; exact medicine/nutrient coverage must be confirmed in the source text."
+  },
+  {
+    "interaction_key": "INT_PANTOPRAZOLE_MAGNESIUM",
+    "source_key": "SRC_MERCK_NUTRIENT_DRUG",
+    "note": "General nutrient–drug interaction reference; exact medicine/nutrient coverage must be confirmed in the source text."
+  },
+  {
+    "interaction_key": "INT_SULFASALAZINE_VITAMIN_B9",
+    "source_key": "SRC_PNS_DRUG_NUTRIENT",
+    "note": "General drug–nutrient interaction review; exact medicine/nutrient coverage must be confirmed in the source text."
+  },
+  {
+    "interaction_key": "INT_SULFASALAZINE_VITAMIN_B9",
+    "source_key": "SRC_MERCK_NUTRIENT_DRUG",
+    "note": "General nutrient–drug interaction reference; exact medicine/nutrient coverage must be confirmed in the source text."
+  },
+  {
+    "interaction_key": "INT_ISONIAZID_VITAMIN_B6",
+    "source_key": "SRC_PNS_DRUG_NUTRIENT",
+    "note": "General drug–nutrient interaction review; exact medicine/nutrient coverage must be confirmed in the source text."
+  },
+  {
+    "interaction_key": "INT_ISONIAZID_VITAMIN_B6",
+    "source_key": "SRC_MERCK_NUTRIENT_DRUG",
+    "note": "General nutrient–drug interaction reference; exact medicine/nutrient coverage must be confirmed in the source text."
+  },
+  {
+    "interaction_key": "INT_PREDNISOLONE_CALCIUM",
+    "source_key": "SRC_PNS_DRUG_NUTRIENT",
+    "note": "General drug–nutrient interaction review; exact medicine/nutrient coverage must be confirmed in the source text."
+  },
+  {
+    "interaction_key": "INT_PREDNISOLONE_CALCIUM",
+    "source_key": "SRC_MERCK_NUTRIENT_DRUG",
+    "note": "General nutrient–drug interaction reference; exact medicine/nutrient coverage must be confirmed in the source text."
+  }
+]
