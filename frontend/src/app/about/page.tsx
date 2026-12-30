@@ -9,7 +9,7 @@ export const metadata: Metadata = { title: "About" };
 
 export default function AboutPage() {
   return (
-    <div className="mx-auto max-w-4xl px-5 py-12 sm:px-8 sm:py-16">
+    <div className="mx-auto max-w-4xl px-4 py-10 sm:px-8 sm:py-16">
       <PageHeader
         eyebrow="About"
         title="Smarter Choices. Safer Health."
@@ -31,7 +31,7 @@ export default function AboutPage() {
 
       <section className="mt-12">
         <h2 className="font-serif text-2xl font-semibold text-forest">Objectives</h2>
-        <div className="mt-5 grid gap-5 md:grid-cols-3">
+        <div className="mt-5 grid grid-cols-1 gap-5 md:grid-cols-3">
           <FeatureCard icon={Languages} title="Speak the user's language" description="Use familiar Indian foods and both generic and brand medicine names." />
           <FeatureCard icon={Scale} title="Stay evidence-led" description="Classify every finding by evidence, and never treat missing data as safety." />
           <FeatureCard icon={Eye} title="Be transparent" description="Show mechanisms, precautions and sources, and label demonstration data clearly." />

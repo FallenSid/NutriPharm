@@ -43,7 +43,7 @@ const categories: { key: FindingCategory; text: string }[] = [
 
 export default function MethodologyPage() {
   return (
-    <div className="mx-auto max-w-4xl px-5 py-12 sm:px-8 sm:py-16">
+    <div className="mx-auto max-w-4xl px-4 py-10 sm:px-8 sm:py-16">
       <PageHeader
         eyebrow="Methodology"
         title="How NutriPharm detects and explains findings"
@@ -54,11 +54,11 @@ export default function MethodologyPage() {
         {steps.map((s, i) => {
           const Icon = s.icon;
           return (
-            <li key={s.title} className="flex gap-4 rounded-2xl border border-line bg-white p-5 sm:p-6">
+            <li key={s.title} className="flex gap-3.5 rounded-2xl border border-line bg-white p-4 sm:gap-4 sm:p-6">
               <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-leaf/50 text-forest">
                 <Icon className="h-5 w-5" aria-hidden="true" />
               </span>
-              <div>
+              <div className="min-w-0">
                 <h2 className="font-serif text-lg font-semibold text-forest">
                   <span className="mr-2 text-sage">{i + 1}.</span>
                   {s.title}
@@ -70,7 +70,7 @@ export default function MethodologyPage() {
         })}
       </ol>
 
-      <div className="mt-8 rounded-2xl border border-forest/20 bg-leaf/30 p-5 sm:p-6">
+      <div className="mt-8 rounded-2xl border border-forest/20 bg-leaf/30 p-4 sm:p-6">
         <p className="text-sm leading-relaxed text-forest">
           <strong className="font-semibold">The checker does not use AI.</strong> Demo mode does not contain reviewed
           interaction records. Every demo pair is reported as insufficient data, never as safe or as a clinical finding.
@@ -86,7 +86,7 @@ export default function MethodologyPage() {
             return (
               <li key={key} className={`flex items-start gap-3 rounded-xl border p-4 ${s.tile}`}>
                 <Icon className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
-                <div>
+                <div className="min-w-0">
                   <p className="text-sm font-semibold">{s.label}</p>
                   <p className="text-sm text-ink/75">{text}</p>
                 </div>

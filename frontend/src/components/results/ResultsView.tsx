@@ -79,8 +79,8 @@ export function ResultsView() {
         </div>
       )}
 
-      <section aria-label="Your selection" className="grid gap-5 rounded-2xl border border-line bg-white p-5 sm:grid-cols-2 sm:p-6">
-        <div>
+      <section aria-label="Your selection" className="grid grid-cols-1 gap-5 rounded-2xl border border-line bg-white p-4 sm:grid-cols-2 sm:p-6">
+        <div className="min-w-0">
           <p className="mb-2 text-xs font-medium uppercase tracking-wide text-muted">Medicines</p>
           <div className="flex flex-wrap gap-2">
             {data.medicines.map((m) => (
@@ -88,7 +88,7 @@ export function ResultsView() {
             ))}
           </div>
         </div>
-        <div>
+        <div className="min-w-0">
           <p className="mb-2 text-xs font-medium uppercase tracking-wide text-muted">Foods &amp; drinks</p>
           <div className="flex flex-wrap gap-2">
             {data.foods.map((f) => (
@@ -123,11 +123,11 @@ export function ResultsView() {
         );
       })}
 
-      <div className="flex flex-wrap gap-3">
-        <Link href={editHref} className="inline-flex items-center gap-2 rounded-xl border border-line bg-white px-4 py-2.5 text-sm font-medium text-forest hover:bg-leaf/30">
+      <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+        <Link href={editHref} className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-line bg-white px-4 py-2.5 text-sm font-medium text-forest hover:bg-leaf/30 sm:w-auto">
           <Pencil className="h-4 w-4" aria-hidden="true" /> Edit selection
         </Link>
-        <Link href="/checker" className="inline-flex items-center gap-2 rounded-xl bg-forest px-4 py-2.5 text-sm font-medium text-white hover:bg-forest-dark">
+        <Link href="/checker" className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-forest px-4 py-2.5 text-sm font-medium text-white hover:bg-forest-dark sm:w-auto">
           <ArrowLeft className="h-4 w-4" aria-hidden="true" /> New check
         </Link>
       </div>

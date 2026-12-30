@@ -9,8 +9,8 @@ export default function HomePage() {
     <>
       <HeroSection />
 
-      <section className="mx-auto max-w-6xl px-5 pb-20 sm:px-8">
-        <div className="grid gap-5 md:grid-cols-3">
+      <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-8 sm:pb-20">
+        <div className="grid grid-cols-1 gap-5 md:grid-cols-3">
           <FeatureCard
             icon={Salad}
             title="Built around Indian food"

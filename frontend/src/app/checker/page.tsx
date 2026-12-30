@@ -8,7 +8,7 @@ export const metadata: Metadata = { title: "Compatibility Checker" };
 export default function CheckerPage() {
   return (
     <div className="border-b border-line bg-gradient-to-b from-leaf/20 to-cream">
-      <div className="mx-auto max-w-6xl px-5 py-8 sm:px-8 sm:py-10">
+      <div className="mx-auto max-w-6xl px-4 py-6 sm:px-8 sm:py-10">
         <PageHeader eyebrow="Checker" title="Compatibility checker" />
         <div className="mt-6">
           <CheckerWorkspace />

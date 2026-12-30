@@ -38,15 +38,15 @@ export function FoodDetailsDialog({ food, category, selected, onToggle, onClose 
   }, [onClose]);
 
   return (
-    <div className="fixed inset-0 z-50 flex items-end justify-center bg-ink/30 p-4 sm:items-center" onClick={onClose}>
+    <div className="fixed inset-0 z-50 flex items-end justify-center bg-ink/30 p-3 sm:items-center sm:p-4" onClick={onClose}>
       <div
         role="dialog"
         aria-modal="true"
         aria-label={`${food.name} details`}
         onClick={(e) => e.stopPropagation()}
-        className="scroll-thin max-h-[85vh] w-full max-w-md overflow-y-auto rounded-2xl border border-line bg-white p-6 shadow-soft"
+        className="scroll-thin max-h-[85vh] w-full max-w-md overflow-y-auto rounded-2xl border border-line bg-white p-5 shadow-soft sm:p-6"
       >
-        <div className="flex items-start gap-4">
+        <div className="flex items-start gap-3 sm:gap-4">
           <FoodThumb food={food} size="lg" />
           <div className="min-w-0 flex-1">
             <h2 className="font-serif text-xl font-semibold text-forest">{food.name}</h2>
@@ -55,7 +55,7 @@ export function FoodDetailsDialog({ food, category, selected, onToggle, onClose 
               {food.aliases.length > 0 && ` · Also: ${food.aliases.join(", ")}`}
             </p>
           </div>
-          <button type="button" onClick={onClose} aria-label="Close" className="rounded-full p-1.5 text-muted hover:bg-leaf/40 hover:text-forest">
+          <button type="button" onClick={onClose} aria-label="Close" className="shrink-0 rounded-full p-1.5 text-muted hover:bg-leaf/40 hover:text-forest">
             <X className="h-4 w-4" />
           </button>
         </div>

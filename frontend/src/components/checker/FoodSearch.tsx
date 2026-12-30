@@ -68,7 +68,7 @@ export function FoodSearch({ foods, categories, loading, error, selected, onTogg
   };
 
   return (
-    <div>
+    <div className="min-w-0">
       <div className="relative">
         <label htmlFor="food-search" className="sr-only">
           Search Indian foods
@@ -81,7 +81,7 @@ export function FoodSearch({ foods, categories, loading, error, selected, onTogg
           onChange={(e) => setQuery(e.target.value)}
           placeholder="Search foods, e.g. dal, chai, idli…"
           autoComplete="off"
-          className="w-full rounded-xl border border-line bg-cream py-3 pl-10 pr-10 text-sm text-ink placeholder:text-muted focus:border-sage focus:bg-white focus:outline-none focus:ring-2 focus:ring-leaf"
+          className="w-full rounded-xl border border-line bg-cream py-3 pl-10 pr-10 text-base text-ink placeholder:text-muted focus:border-sage focus:bg-white focus:outline-none focus:ring-2 focus:ring-leaf sm:text-sm"
         />
         {query && (
           <button
@@ -95,13 +95,13 @@ export function FoodSearch({ foods, categories, loading, error, selected, onTogg
         )}
       </div>
 
-      <div className="mt-3">
+      <div className="mt-3 min-w-0">
         <FoodCategoryTabs categories={categories} counts={counts} active={category} onChange={setCategory} />
       </div>
 
-      <div className="scroll-thin mt-3 max-h-[26rem] overflow-y-auto rounded-xl border border-line bg-cream/60 p-2.5">
+      <div className="scroll-thin mt-3 max-h-[22rem] overflow-y-auto rounded-xl border border-line bg-cream/60 p-2 sm:max-h-[26rem] sm:p-2.5">
         {loading || searchLoading ? (
-          <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+          <div className="grid grid-cols-1 gap-2 min-[420px]:grid-cols-2 xl:grid-cols-3">
             {Array.from({ length: 9 }).map((_, i) => (
               <div key={i} className="h-16 animate-pulse rounded-xl bg-leaf/30" />
             ))}
@@ -129,10 +129,10 @@ export function FoodSearch({ foods, categories, loading, error, selected, onTogg
       </div>
 
       <div className="mt-4">
-        <div className="mb-2 flex items-center justify-between">
+        <div className="mb-2 flex items-center justify-between gap-2">
           <p className="text-xs font-medium uppercase tracking-wide text-muted">Selected foods ({selected.length})</p>
           {selected.length > 0 && (
-            <button type="button" onClick={onClear} className="text-xs font-medium text-forest underline-offset-2 hover:underline">
+            <button type="button" onClick={onClear} className="shrink-0 text-xs font-medium text-forest underline-offset-2 hover:underline">
               Clear all
             </button>
           )}

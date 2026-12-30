@@ -91,7 +91,7 @@ export function MedicineSearch({ selected, onAdd, onRemove, onClear }: Props) {
   const showPanel = open && trimmed.length > 0;
 
   return (
-    <div>
+    <div className="min-w-0">
       <div ref={boxRef} className="relative">
         <label htmlFor={`${listId}-input`} className="sr-only">
           Search medicines
@@ -119,7 +119,7 @@ export function MedicineSearch({ selected, onAdd, onRemove, onClear }: Props) {
           }}
           onFocus={() => setOpen(true)}
           onKeyDown={onKeyDown}
-          className="w-full rounded-xl border border-line bg-cream py-3 pl-10 pr-10 text-sm text-ink placeholder:text-muted focus:border-sage focus:bg-white focus:outline-none focus:ring-2 focus:ring-leaf"
+          className="w-full rounded-xl border border-line bg-cream py-3 pl-10 pr-10 text-base text-ink placeholder:text-muted focus:border-sage focus:bg-white focus:outline-none focus:ring-2 focus:ring-leaf sm:text-sm"
         />
         {loading && trimmed && <Loader2 className="absolute right-3.5 top-1/2 h-4 w-4 -translate-y-1/2 animate-spin text-muted" aria-hidden="true" />}
 
@@ -127,7 +127,7 @@ export function MedicineSearch({ selected, onAdd, onRemove, onClear }: Props) {
           <ul
             id={listId}
             role="listbox"
-            className="scroll-thin absolute z-20 mt-2 max-h-72 w-full overflow-y-auto rounded-xl border border-line bg-white p-1.5 shadow-soft"
+            className="scroll-thin absolute z-20 mt-2 max-h-60 w-full max-w-full overflow-y-auto rounded-xl border border-line bg-white p-1.5 shadow-soft sm:max-h-72"
           >
             {error && <li className="px-3 py-3 text-sm text-danger">{error}</li>}
             {!error && results.length === 0 && !loading && (
@@ -142,7 +142,7 @@ export function MedicineSearch({ selected, onAdd, onRemove, onClear }: Props) {
                     onMouseEnter={() => setActive(i)}
                     onClick={() => choose(r)}
                     disabled={isSelected}
-                    className={`flex w-full items-start gap-3 rounded-lg px-3 py-2.5 text-left transition-colors ${
+                    className={`flex w-full min-w-0 items-start gap-3 rounded-lg px-3 py-2.5 text-left transition-colors ${
                       i === active ? "bg-leaf/40" : ""
                     } ${isSelected ? "opacity-60" : ""}`}
                   >
@@ -160,7 +160,7 @@ export function MedicineSearch({ selected, onAdd, onRemove, onClear }: Props) {
                         <span className="block truncate text-xs text-muted/90">Brands: {r.medicine.brands.join(", ")}</span>
                       )}
                     </span>
-                    {isSelected && <Check className="mt-0.5 h-4 w-4 text-forest" aria-label="Already selected" />}
+                    {isSelected && <Check className="mt-0.5 h-4 w-4 shrink-0 text-forest" aria-label="Already selected" />}
                   </button>
                 </li>
               );
@@ -170,7 +170,7 @@ export function MedicineSearch({ selected, onAdd, onRemove, onClear }: Props) {
       </div>
 
       {selected.length === 0 && (
-        <p className="mt-3 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-muted">
+        <p className="mt-3 flex flex-wrap items-center gap-x-2 gap-y-1.5 text-xs text-muted">
           Try:
           {QUICK_TRIES.map((t) => (
             <button
@@ -181,7 +181,7 @@ export function MedicineSearch({ selected, onAdd, onRemove, onClear }: Props) {
                 setOpen(true);
                 inputRef.current?.focus();
               }}
-              className="rounded-full border border-line px-2.5 py-0.5 text-forest transition-colors hover:bg-leaf/40"
+              className="rounded-full border border-line px-2.5 py-1 text-forest transition-colors hover:bg-leaf/40 sm:py-0.5"
             >
               {t}
             </button>
@@ -190,10 +190,10 @@ export function MedicineSearch({ selected, onAdd, onRemove, onClear }: Props) {
       )}
 
       <div className="mt-4">
-        <div className="mb-2 flex items-center justify-between">
+        <div className="mb-2 flex items-center justify-between gap-2">
           <p className="text-xs font-medium uppercase tracking-wide text-muted">Selected medicines ({selected.length})</p>
           {selected.length > 0 && (
-            <button type="button" onClick={onClear} className="text-xs font-medium text-forest underline-offset-2 hover:underline">
+            <button type="button" onClick={onClear} className="shrink-0 text-xs font-medium text-forest underline-offset-2 hover:underline">
               Clear all
             </button>
           )}

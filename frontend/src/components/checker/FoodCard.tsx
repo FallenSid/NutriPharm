@@ -27,7 +27,7 @@ export function FoodThumb({ food, size = "md" }: { food: Food; size?: "md" | "lg
 export function FoodCard({ food, selected, onToggle, onInfo }: Props) {
   return (
     <div
-      className={`relative rounded-xl border transition-colors ${
+      className={`relative min-w-0 rounded-xl border transition-colors ${
         selected ? "border-forest bg-leaf/30" : "border-line bg-white hover:border-sage"
       }`}
     >
@@ -36,10 +36,10 @@ export function FoodCard({ food, selected, onToggle, onInfo }: Props) {
         onClick={() => onToggle(food)}
         aria-pressed={selected}
         aria-label={`${selected ? "Remove" : "Add"} ${food.name}`}
-        className="flex w-full items-center gap-3 rounded-xl p-2.5 pr-9 text-left"
+        className="flex w-full min-w-0 items-center gap-3 rounded-xl p-2.5 pr-10 text-left sm:pr-9"
       >
         <FoodThumb food={food} />
-        <span className="min-w-0">
+        <span className="min-w-0 flex-1">
           <span className="block truncate text-sm font-medium text-ink">{food.name}</span>
           <span className="block truncate text-xs text-muted">{food.aliases[0] ?? "\u00A0"}</span>
         </span>
@@ -54,7 +54,7 @@ export function FoodCard({ food, selected, onToggle, onInfo }: Props) {
         type="button"
         onClick={() => onInfo(food)}
         aria-label={`About ${food.name}`}
-        className="absolute bottom-1.5 right-1.5 rounded-full p-1 text-muted transition-colors hover:bg-leaf/50 hover:text-forest"
+        className="absolute bottom-1 right-1 rounded-full p-1.5 text-muted transition-colors hover:bg-leaf/50 hover:text-forest sm:bottom-1.5 sm:right-1.5 sm:p-1"
       >
         <Info className="h-3.5 w-3.5" />
       </button>

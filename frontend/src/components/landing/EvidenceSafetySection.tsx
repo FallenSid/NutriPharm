@@ -11,9 +11,9 @@ const categories: { key: FindingCategory; text: string }[] = [
 
 export function EvidenceSafetySection() {
   return (
-    <section className="mx-auto max-w-6xl px-5 py-16 sm:px-8 md:py-20">
-      <div className="grid gap-10 md:grid-cols-[0.9fr_1.1fr]">
-        <div>
+    <section className="mx-auto max-w-6xl px-4 py-14 sm:px-8 sm:py-16 md:py-20">
+      <div className="grid grid-cols-1 gap-10 md:grid-cols-[0.9fr_1.1fr]">
+        <div className="min-w-0">
           <h2 className="font-serif text-3xl font-semibold tracking-tight text-forest">Evidence and safety first</h2>
           <p className="mt-4 text-base leading-relaxed text-ink/75">
             Every result is labelled by its evidence status. Demo mode uses catalog data only and reports insufficient
@@ -24,7 +24,7 @@ export function EvidenceSafetySection() {
           </Link>
         </div>
 
-        <ul className="space-y-3">
+        <ul className="min-w-0 space-y-3">
           {categories.map(({ key, text }) => {
             const s = findingStyles[key];
             const Icon = s.icon;
@@ -33,7 +33,7 @@ export function EvidenceSafetySection() {
                 <span className={`mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg ${s.iconWrap}`}>
                   <Icon className="h-4 w-4" aria-hidden="true" />
                 </span>
-                <div>
+                <div className="min-w-0">
                   <p className="text-sm font-semibold text-ink">{s.label}</p>
                   <p className="text-sm text-ink/70">{text}</p>
                 </div>

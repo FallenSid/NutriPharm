@@ -25,14 +25,14 @@ export function InteractionCard({ result, defaultOpen = false }: Props) {
         onClick={() => setOpen((v) => !v)}
         aria-expanded={open}
         aria-controls={bodyId}
-        className="flex w-full items-start gap-4 p-5 text-left transition-colors hover:bg-cream/60"
+        className="flex w-full items-start gap-3 p-4 text-left transition-colors hover:bg-cream/60 sm:gap-4 sm:p-5"
       >
         <span className={`mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-xl ${style.iconWrap}`}>
           <Icon className="h-4 w-4" aria-hidden="true" />
         </span>
         <span className="min-w-0 flex-1">
           <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
-            <span className="font-serif text-lg font-semibold text-forest">
+            <span className="break-words font-serif text-lg font-semibold text-forest">
               {result.medicine.genericName} <span className="text-muted">+</span> {result.food.name}
             </span>
           </span>
@@ -49,7 +49,7 @@ export function InteractionCard({ result, defaultOpen = false }: Props) {
       </button>
 
       {open && (
-        <div id={bodyId} className="space-y-4 border-t border-line px-5 pb-5 pt-4">
+        <div id={bodyId} className="space-y-4 border-t border-line px-4 pb-4 pt-3.5 sm:px-5 sm:pb-5 sm:pt-4">
           <section>
             <h4 className="text-sm font-semibold text-forest">Mechanism and explanation</h4>
             <p className="mt-1.5 text-sm leading-relaxed text-ink/80">{result.explanation}</p>
@@ -66,18 +66,18 @@ export function InteractionCard({ result, defaultOpen = false }: Props) {
 
           <section>
             <h4 className="flex items-center gap-2 text-sm font-semibold text-forest">
-              <FileText className="h-4 w-4" aria-hidden="true" />
+              <FileText className="h-4 w-4 shrink-0" aria-hidden="true" />
               Evidence references
             </h4>
             {result.references.length === 0 ? (
               <p className="mt-1.5 text-sm text-muted">No references. There is no record for this combination.</p>
             ) : (
-              <ul className="mt-1.5 space-y-1.5 text-sm">
+              <ul className="mt-1.5 space-y-1.5 break-words text-sm">
                 {result.references.map((ref) => (
                   <li key={ref.title} className="text-ink/80">
                     {ref.title} <span className="text-muted">— {ref.source}</span>
                     {!ref.verified && (
-                      <span className="ml-2 rounded-full border border-warn-border bg-warn-bg px-2 py-0.5 text-[11px] text-warn">
+                      <span className="mt-1 inline-block rounded-full border border-warn-border bg-warn-bg px-2 py-0.5 text-[11px] text-warn sm:ml-2 sm:mt-0">
                         Placeholder: verify before use
                       </span>
                     )}

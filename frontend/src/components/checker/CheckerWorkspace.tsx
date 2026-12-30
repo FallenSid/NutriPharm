@@ -13,12 +13,12 @@ const EXAMPLE = { medicines: ["warfarin", "aspirin"], foods: ["spinach", "grapef
 
 function Panel({ icon: Icon, step, title, hint, children }: { icon: typeof Pill; step: number; title: string; hint: string; children: React.ReactNode }) {
   return (
-    <section className="rounded-2xl border border-line bg-white p-5 shadow-soft sm:p-6">
-      <header className="mb-5 flex items-start gap-3">
+    <section className="min-w-0 rounded-2xl border border-line bg-white p-4 shadow-soft sm:p-6">
+      <header className="mb-4 flex items-start gap-3 sm:mb-5">
         <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-leaf/50 text-forest">
           <Icon className="h-4 w-4" aria-hidden="true" />
         </span>
-        <div>
+        <div className="min-w-0 flex-1">
           <h2 className="font-serif text-lg font-semibold text-forest">
             {step}. {title}
           </h2>
@@ -119,7 +119,7 @@ export function CheckerWorkspace() {
   };
 
   return (
-    <div>
+    <div className="min-w-0">
       <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
         <p className="text-sm text-muted">Select what you take and what you eat, then check each combination.</p>
         <button
@@ -144,16 +144,16 @@ export function CheckerWorkspace() {
             }
           }}
           disabled={loadingFoods || foods.length === 0}
-          className="inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-3.5 py-1.5 text-sm text-forest transition-colors hover:bg-leaf/40 disabled:opacity-50"
+          className="inline-flex max-w-full items-start gap-1.5 rounded-2xl border border-line bg-white px-3.5 py-2 text-left text-xs text-forest transition-colors hover:bg-leaf/40 disabled:opacity-50 sm:items-center sm:rounded-full sm:py-1.5 sm:text-sm"
         >
-          <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-          Load example: Warfarin, Aspirin × Spinach, Grapefruit
+          <Sparkles className="mt-0.5 h-3.5 w-3.5 shrink-0 sm:mt-0" aria-hidden="true" />
+          <span className="min-w-0">Load example: Warfarin, Aspirin × Spinach, Grapefruit</span>
         </button>
       </div>
 
       {restoreWarning && <p role="status" className="mb-4 rounded-xl border border-warn-border bg-warn-bg px-3.5 py-2.5 text-sm text-warn">{restoreWarning}</p>}
 
-      <div className="grid gap-5 lg:grid-cols-2">
+      <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
         <Panel icon={Pill} step={1} title="Medicines" hint="Search by generic or brand name. Add as many as you need.">
           <MedicineSearch
             selected={medicines}
@@ -177,10 +177,10 @@ export function CheckerWorkspace() {
         </Panel>
       </div>
 
-      <div className="sticky bottom-3 z-30 mt-6">
-        <div className="rounded-2xl border border-line bg-white/95 p-3 shadow-soft backdrop-blur sm:p-4">
+      <div className="sticky bottom-2 z-30 mt-5 sm:bottom-3 sm:mt-6">
+        <div className="rounded-2xl border border-line bg-white/95 px-3.5 py-2.5 shadow-soft backdrop-blur sm:p-4">
           {errors.length > 0 && (
-            <div role="alert" className="mb-3 flex items-start gap-2 rounded-xl border border-warn-border bg-warn-bg px-3.5 py-2.5 text-sm text-warn">
+            <div role="alert" className="mb-2.5 flex items-start gap-2 rounded-xl border border-warn-border bg-warn-bg px-3 py-2 text-xs text-warn sm:mb-3 sm:px-3.5 sm:py-2.5 sm:text-sm">
               <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
               <ul>
                 {errors.map((e) => (
@@ -189,8 +189,8 @@ export function CheckerWorkspace() {
               </ul>
             </div>
           )}
-          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-            <p className="text-sm text-ink/80">
+          <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
+            <p className="text-xs text-ink/80 sm:text-sm">
               <span className="font-medium text-forest">{medicines.length}</span> medicine{medicines.length === 1 ? "" : "s"} ·{" "}
               <span className="font-medium text-forest">{selectedFoods.length}</span> food{selectedFoods.length === 1 ? "" : "s"} ·{" "}
               <span className="font-medium text-forest">{pairCount}</span> combination{pairCount === 1 ? "" : "s"} to check

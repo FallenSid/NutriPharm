@@ -7,9 +7,9 @@ const steps = [
 export function HowItWorks() {
   return (
     <section id="how-it-works" className="scroll-mt-20 border-y border-line bg-white">
-      <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8 md:py-20">
+      <div className="mx-auto max-w-6xl px-4 py-14 sm:px-8 sm:py-16 md:py-20">
         <h2 className="font-serif text-3xl font-semibold tracking-tight text-forest">How it works</h2>
-        <ol className="mt-10 grid gap-8 md:grid-cols-3">
+        <ol className="mt-8 grid grid-cols-1 gap-8 sm:mt-10 md:grid-cols-3">
           {steps.map((s, i) => (
             <li key={s.title} className="relative">
               <span className="font-serif text-4xl font-semibold text-leaf">0{i + 1}</span>
